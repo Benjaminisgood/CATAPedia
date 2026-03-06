@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-03-04T11:46:58",
+  "total": 1,
+  "ok": 0,
+  "partial_ok": 0,
+  "provider_failed": 0,
+  "no_data": 0,
+  "error": 0,
+  "dry_run": 1,
+  "results": [
+    {
+      "global_index": 4,
+      "first_row_number": 4,
+      "tag": "U3O8",
+      "source_levels": "[\"Level3\"]",
+      "occurrence_count": 1,
+      "query": "U3O8",
+      "save_tags": "[\"U3O8\"]",
+      "status": "dry_run",
+      "inserted": 0,
+      "updated": 0,
+      "skipped": 0,
+      "merged_unique": 0,
+      "elapsed_seconds": 0.0,
+      "attempts": 1,
+      "provider_errors": "",
+      "error": ""
+    }
+  ]
+}

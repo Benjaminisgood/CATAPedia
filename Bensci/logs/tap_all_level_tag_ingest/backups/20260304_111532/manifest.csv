@@ -1,0 +1,246 @@
+global_index,first_row_number,tag,source_levels,occurrence_count,query_contexts,save_tags,query
+1,3,Environment catalysis,"[""Level1""]",54,[],"[""Environment catalysis""]",Environment catalysis
+2,3,VOCs,"[""Level2""]",6,[],"[""VOCs""]",VOCs
+3,3,Au/SBA-15,"[""Level3""]",1,[],"[""Au/SBA-15""]",Au/SBA-15
+4,4,U3O8,"[""Level3""]",1,[],"[""U3O8""]",U3O8
+5,5,U3O8/SiO2,"[""Level3""]",1,[],"[""U3O8/SiO2""]",U3O8/SiO2
+6,6,Au/CoOx,"[""Level3""]",1,[],"[""Au/CoOx""]",Au/CoOx
+7,7,Au/Ti(OH),"[""Level3""]",1,[],"[""Au/Ti(OH)""]",Au/Ti(OH)
+8,8,vanadia catalysts,"[""Level3""]",1,[],"[""vanadia catalysts""]",vanadia catalysts
+9,9,NOx reduction,"[""Level2""]",31,[],"[""NOx reduction""]",NOx reduction
+10,9,Rh/CeO2-ZrO2,"[""Level3""]",1,[],"[""Rh/CeO2-ZrO2""]",Rh/CeO2-ZrO2
+11,10,Fe-silicalite,"[""Level3""]",2,[],"[""Fe-silicalite""]",Fe-silicalite
+12,11,acidic mordenite,"[""Level3""]",1,[],"[""acidic mordenite""]",acidic mordenite
+13,12,RuO2,"[""Level3""]",2,[],"[""RuO2""]",RuO2
+14,13,CeO2,"[""Level3""]",7,[],"[""CeO2""]",CeO2
+15,14,low metal content fiberglass,"[""Level3""]",1,[],"[""low metal content fiberglass""]",low metal content fiberglass
+16,15,Rh/CeO2,"[""Level3""]",1,[],"[""Rh/CeO2""]",Rh/CeO2
+17,16,Pd/CeO2,"[""Level3""]",1,[],"[""Pd/CeO2""]",Pd/CeO2
+18,17,Pt/CeO2,"[""Level3""]",3,[],"[""Pt/CeO2""]",Pt/CeO2
+19,18,Ag/Al2O3,"[""Level3""]",2,[],"[""Ag/Al2O3""]",Ag/Al2O3
+20,19,polycrystalline platinum,"[""Level3""]",1,[],"[""polycrystalline platinum""]",polycrystalline platinum
+21,20,Pt-based catalysts,"[""Level3""]",1,[],"[""Pt-based catalysts""]",Pt-based catalysts
+22,21,Pt/ZSM-5,"[""Level3""]",1,[],"[""Pt/ZSM-5""]",Pt/ZSM-5
+23,22,Pt-Rh gauze,"[""Level3""]",3,[],"[""Pt-Rh gauze""]",Pt-Rh gauze
+24,24,NO-C catalyst,"[""Level3""]",1,[],"[""NO-C catalyst""]",NO-C catalyst
+25,25,Pt/SiO2,"[""Level3""]",2,[],"[""Pt/SiO2""]",Pt/SiO2
+26,26,Pt/Al2O3,"[""Level3""]",5,[],"[""Pt/Al2O3""]",Pt/Al2O3
+27,27,Pt/BaO/Al2O3,"[""Level3""]",2,[],"[""Pt/BaO/Al2O3""]",Pt/BaO/Al2O3
+28,28,Pt/Ba/Al2O3,"[""Level3""]",1,[],"[""Pt/Ba/Al2O3""]",Pt/Ba/Al2O3
+29,29,Pt/K/Al2O3,"[""Level3""]",1,[],"[""Pt/K/Al2O3""]",Pt/K/Al2O3
+30,30,Rh/La-Ce-Zr,"[""Level3""]",1,[],"[""Rh/La-Ce-Zr""]",Rh/La-Ce-Zr
+31,31,V2O5-WO3/TiO2,"[""Level3""]",1,[],"[""V2O5-WO3/TiO2""]",V2O5-WO3/TiO2
+32,32,Rh/CeO2-ZrO2 (CZ),"[""Level3""]",1,[],"[""Rh/CeO2-ZrO2 (CZ)""]",Rh/CeO2-ZrO2 (CZ)
+33,33,Pt/CeO2-ZrO2 (CZ),"[""Level3""]",1,[],"[""Pt/CeO2-ZrO2 (CZ)""]",Pt/CeO2-ZrO2 (CZ)
+34,34,Pt-based catalysts (general),"[""Level3""]",1,[],"[""Pt-based catalysts (general)""]",Pt-based catalysts (general)
+35,35,Cu/ZSM-5,"[""Level3""]",1,[],"[""Cu/ZSM-5""]",Cu/ZSM-5
+36,37,Zr and La-doped CeO2,"[""Level3""]",1,[],"[""Zr and La-doped CeO2""]",Zr and La-doped CeO2
+37,38,Pd–Rh/Al2O3,"[""Level3""]",1,[],"[""Pd–Rh/Al2O3""]",Pd–Rh/Al2O3
+38,39,Pd/Al2O3,"[""Level3""]",5,[],"[""Pd/Al2O3""]",Pd/Al2O3
+39,40,Soot oxidation,"[""Level2""]",8,[],"[""Soot oxidation""]",Soot oxidation
+40,42,Pt-containing La3+-doped CeO2,"[""Level3""]",1,[],"[""Pt-containing La3+-doped CeO2""]",Pt-containing La3+-doped CeO2
+41,44,Al2O3,"[""Level3""]",1,[],"[""Al2O3""]",Al2O3
+42,45,MgAl2O4,"[""Level3""]",1,[],"[""MgAl2O4""]",MgAl2O4
+43,46,MgFeAl2O4,"[""Level3""]",1,[],"[""MgFeAl2O4""]",MgFeAl2O4
+44,47,CeZrO2,"[""Level3""]",1,[],"[""CeZrO2""]",CeZrO2
+45,48,N2O reduction,"[""Level2""]",9,[],"[""N2O reduction""]",N2O reduction
+46,48,Na-CaO,"[""Level3""]",1,[],"[""Na-CaO""]",Na-CaO
+47,49,CaO-based catalysts,"[""Level3""]",1,[],"[""CaO-based catalysts""]",CaO-based catalysts
+48,50,BaFeAl11O19,"[""Level3""]",1,[],"[""BaFeAl11O19""]",BaFeAl11O19
+49,51,Fe-ZSM-5,"[""Level3""]",1,[],"[""Fe-ZSM-5""]",Fe-ZSM-5
+50,52,Rh-ZSM-5,"[""Level3""]",1,[],"[""Rh-ZSM-5""]",Rh-ZSM-5
+51,53,Fe-MFI zeolites,"[""Level3""]",1,[],"[""Fe-MFI zeolites""]",Fe-MFI zeolites
+52,55,Pt gauze,"[""Level3""]",2,[],"[""Pt gauze""]",Pt gauze
+53,57,RWGS,"[""Level1""]",5,[],"[""RWGS""]",RWGS
+54,57,Reverse Water–Gas Shift (RWGS),"[""Level2""]",5,[],"[""Reverse Water–Gas Shift (RWGS)""]",Reverse Water–Gas Shift (RWGS)
+55,57,Au/TiO2,"[""Level3""]",3,[],"[""Au/TiO2""]",Au/TiO2
+56,58,Au/ZrO2,"[""Level3""]",2,[],"[""Au/ZrO2""]",Au/ZrO2
+57,60,Au/CeO2,"[""Level3""]",2,[],"[""Au/CeO2""]",Au/CeO2
+58,61,Gold and sodium on ZrO2,"[""Level3""]",1,[],"[""Gold and sodium on ZrO2""]",Gold and sodium on ZrO2
+59,62,(De)hydrogenation,"[""Level1""]",28,[],"[""(De)hydrogenation""]",(De)hydrogenation
+60,62,Dehydrogenation of alkanes,"[""Level2""]",21,[],"[""Dehydrogenation of alkanes""]",Dehydrogenation of alkanes
+61,62,vanadia-based catalysts,"[""Level3""]",1,[],"[""vanadia-based catalysts""]",vanadia-based catalysts
+62,63,ZnOx species,"[""Level3""]",1,[],"[""ZnOx species""]",ZnOx species
+63,64,V2O5/γ-Al2O3,"[""Level3""]",1,[],"[""V2O5/γ-Al2O3""]",V2O5/γ-Al2O3
+64,65,vanadia on ZrO2/SiO2,"[""Level3""]",1,[],"[""vanadia on ZrO2/SiO2""]",vanadia on ZrO2/SiO2
+65,66,vanadia on TiO2/ZrO2/SiO2,"[""Level3""]",1,[],"[""vanadia on TiO2/ZrO2/SiO2""]",vanadia on TiO2/ZrO2/SiO2
+66,67,VOx/MCM-41,"[""Level3""]",1,[],"[""VOx/MCM-41""]",VOx/MCM-41
+67,68,VOx/MCM-48,"[""Level3""]",1,[],"[""VOx/MCM-48""]",VOx/MCM-48
+68,69,VOx/SiO2,"[""Level3""]",1,[],"[""VOx/SiO2""]",VOx/SiO2
+69,70,VOx/γ-Al2O3,"[""Level3""]",1,[],"[""VOx/γ-Al2O3""]",VOx/γ-Al2O3
+70,71,Mg-Ga/α-Al2O3,"[""Level3""]",1,[],"[""Mg-Ga/α-Al2O3""]",Mg-Ga/α-Al2O3
+71,72,V–Ga/α-Al2O3,"[""Level3""]",1,[],"[""V–Ga/α-Al2O3""]",V–Ga/α-Al2O3
+72,73,Mn0.18V0.3Cr0.23W0.26Ox–Al2O3,"[""Level3""]",1,[],"[""Mn0.18V0.3Cr0.23W0.26Ox–Al2O3""]",Mn0.18V0.3Cr0.23W0.26Ox–Al2O3
+73,74,ZrP2O7,"[""Level3""]",1,[],"[""ZrP2O7""]",ZrP2O7
+74,75,TiP2O7,"[""Level3""]",1,[],"[""TiP2O7""]",TiP2O7
+75,76,Na2O/CaO,"[""Level3""]",3,[],"[""Na2O/CaO""]",Na2O/CaO
+76,77,Sm2O3/CaO,"[""Level3""]",1,[],"[""Sm2O3/CaO""]",Sm2O3/CaO
+77,78,Sm2O3,"[""Level3""]",2,[],"[""Sm2O3""]",Sm2O3
+78,80,ZSM-22 zeolite,"[""Level3""]",1,[],"[""ZSM-22 zeolite""]",ZSM-22 zeolite
+79,82,H-ZSM-5,"[""Level3""]",1,[],"[""H-ZSM-5""]",H-ZSM-5
+80,83,Oxygenate dehydrogenation,"[""Level2""]",4,[],"[""Oxygenate dehydrogenation""]",Oxygenate dehydrogenation
+81,83,Pt/C,"[""Level3""]",1,[],"[""Pt/C""]",Pt/C
+82,84,Ir/C,"[""Level3""]",1,[],"[""Ir/C""]",Ir/C
+83,85,Cu/C,"[""Level3""]",1,[],"[""Cu/C""]",Cu/C
+84,86,Polycrystalline silver,"[""Level3""]",1,[],"[""Polycrystalline silver""]",Polycrystalline silver
+85,87,Ethyne hydrogenation,"[""Level2""]",1,[],"[""Ethyne hydrogenation""]",Ethyne hydrogenation
+86,88,Hydrogenation of acrolein,"[""Level2""]",2,[],"[""Hydrogenation of acrolein""]",Hydrogenation of acrolein
+87,88,Ag/SiO2,"[""Level3""]",1,[],"[""Ag/SiO2""]",Ag/SiO2
+88,89,Silver catalysts,"[""Level3""]",2,[],"[""Silver catalysts""]",Silver catalysts
+89,90,Surface chemistry,"[""Level1""]",23,[],"[""Surface chemistry""]",Surface chemistry
+90,90,Surface oxygen species,"[""Level2""]",9,[],"[""Surface oxygen species""]",Surface oxygen species
+91,90,Pt/Mg(Al)Ox,"[""Level3""]",1,[],"[""Pt/Mg(Al)Ox""]",Pt/Mg(Al)Ox
+92,92,CuO–CeO2/γ-Al2O3,"[""Level3""]",1,[],"[""CuO–CeO2/γ-Al2O3""]",CuO–CeO2/γ-Al2O3
+93,93,Nanoporous Au,"[""Level3""]",1,[],"[""Nanoporous Au""]",Nanoporous Au
+94,94,BIMEVOX membrane,"[""Level3""]",1,[],"[""BIMEVOX membrane""]",BIMEVOX membrane
+95,95,Pt-Rh/CeO2,"[""Level3""]",2,[],"[""Pt-Rh/CeO2""]",Pt-Rh/CeO2
+96,96,Ce–Pr oxides,"[""Level3""]",1,[],"[""Ce–Pr oxides""]",Ce–Pr oxides
+97,97,Pt/CeO2-ZrO2,"[""Level3""]",1,[],"[""Pt/CeO2-ZrO2""]",Pt/CeO2-ZrO2
+98,99,H2 adsorption,"[""Level2""]",2,[],"[""H2 adsorption""]",H2 adsorption
+99,99,Pt-Rh/ceria,"[""Level3""]",1,[],"[""Pt-Rh/ceria""]",Pt-Rh/ceria
+100,100,Au catalysts,"[""Level3""]",1,[],"[""Au catalysts""]",Au catalysts
+101,101,H2 and CO adsorption,"[""Level2""]",1,[],"[""H2 and CO adsorption""]",H2 and CO adsorption
+102,101,Co/SiO2,"[""Level3""]",1,[],"[""Co/SiO2""]",Co/SiO2
+103,102,CO adsorption,"[""Level2""]",8,[],"[""CO adsorption""]",CO adsorption
+104,102,Pt/Mo2C nanotube,"[""Level3""]",1,[],"[""Pt/Mo2C nanotube""]",Pt/Mo2C nanotube
+105,103,Au/SiO2,"[""Level3""]",1,[],"[""Au/SiO2""]",Au/SiO2
+106,104,Ag-doped catalysts,"[""Level3""]",1,[],"[""Ag-doped catalysts""]",Ag-doped catalysts
+107,105,NaX zeolites,"[""Level3""]",1,[],"[""NaX zeolites""]",NaX zeolites
+108,106,Pd,"[""Level3""]",1,[],"[""Pd""]",Pd
+109,107,Au/Ti(OH)4*,"[""Level3""]",2,[],"[""Au/Ti(OH)4*""]",Au/Ti(OH)4*
+110,108,Ag/MnOx,"[""Level3""]",2,[],"[""Ag/MnOx""]",Ag/MnOx
+111,109,γ-Al2O3,"[""Level3""]",2,[],"[""γ-Al2O3""]",γ-Al2O3
+112,110,Adsorption of C4-hydrocarbons,"[""Level2""]",1,[],"[""Adsorption of C4-hydrocarbons""]",Adsorption of C4-hydrocarbons
+113,111,Synthesis of Co-MOF,"[""Level2""]",1,[],"[""Synthesis of Co-MOF""]",Synthesis of Co-MOF
+114,111,Co-MOF,"[""Level3""]",1,[],"[""Co-MOF""]",Co-MOF
+115,112,Sorption of n-butane,"[""Level2""]",1,[],"[""Sorption of n-butane""]",Sorption of n-butane
+116,112,Sulfated zirconia,"[""Level3""]",2,[],"[""Sulfated zirconia""]",Sulfated zirconia
+117,113,Methane/CO2/CO/C1 chemistry,"[""Level1""]",57,[],"[""Methane/CO2/CO/C1 chemistry""]",Methane/CO2/CO/C1 chemistry
+118,113,CO2 methanation,"[""Level2""]",7,[],"[""CO2 methanation""]",CO2 methanation
+119,113,Ni,"[""Level3""]",1,[],"[""Ni""]",Ni
+120,114,Ru/Al2O3,"[""Level3""]",1,[],"[""Ru/Al2O3""]",Ru/Al2O3
+121,115,Ru/zeolite,"[""Level3""]",1,[],"[""Ru/zeolite""]",Ru/zeolite
+122,116,Fe-based catalysts,"[""Level3""]",2,[],"[""Fe-based catalysts""]",Fe-based catalysts
+123,117,Bulk Fe2O3,"[""Level3""]",1,[],"[""Bulk Fe2O3""]",Bulk Fe2O3
+124,118,Au/ZnO,"[""Level3""]",2,[],"[""Au/ZnO""]",Au/ZnO
+125,119,Cs-Au/SiO2,"[""Level3""]",2,[],"[""Cs-Au/SiO2""]",Cs-Au/SiO2
+126,120,CO2 hydrogenation,"[""Level2""]",3,[],"[""CO2 hydrogenation""]",CO2 hydrogenation
+127,122,Mn/Na2WO4/SiO2,"[""Level3""]",1,[],"[""Mn/Na2WO4/SiO2""]",Mn/Na2WO4/SiO2
+128,123,OCM--CH4,"[""Level2""]",6,[],"[""OCM--CH4""]",OCM--CH4
+129,123,M2WO4/SiO2 (M=Na,"[""Level3""]",1,[],"[""M2WO4/SiO2 (M=Na""]",M2WO4/SiO2 (M=Na
+130,124,Mn-Na2WO4/SiO2,"[""Level3""]",1,[],"[""Mn-Na2WO4/SiO2""]",Mn-Na2WO4/SiO2
+131,125,Na2WO4/SiO2,"[""Level3""]",1,[],"[""Na2WO4/SiO2""]",Na2WO4/SiO2
+132,126,Lanthana catalysts,"[""Level3""]",1,[],"[""Lanthana catalysts""]",Lanthana catalysts
+133,127,MgO,"[""Level3""]",1,[],"[""MgO""]",MgO
+134,129,Methane oxidation,"[""Level2""]",8,[],"[""Methane oxidation""]",Methane oxidation
+135,129,Au single crystal catalysts,"[""Level3""]",1,[],"[""Au single crystal catalysts""]",Au single crystal catalysts
+136,130,Ba/Sr/Sm2O3,"[""Level3""]",1,[],"[""Ba/Sr/Sm2O3""]",Ba/Sr/Sm2O3
+137,132,Pd/γ-Al2O3,"[""Level3""]",1,[],"[""Pd/γ-Al2O3""]",Pd/γ-Al2O3
+138,133,NiO/Al2O3,"[""Level3""]",1,[],"[""NiO/Al2O3""]",NiO/Al2O3
+139,134,Pt/CeZrO2,"[""Level3""]",1,[],"[""Pt/CeZrO2""]",Pt/CeZrO2
+140,135,V2O5/SiO2,"[""Level3""]",1,[],"[""V2O5/SiO2""]",V2O5/SiO2
+141,136,Rh/γ-Al2O3,"[""Level3""]",1,[],"[""Rh/γ-Al2O3""]",Rh/γ-Al2O3
+142,137,Methane Reforming,"[""Level2""]",7,[],"[""Methane Reforming""]",Methane Reforming
+143,137,MgFexAl2−xO4,"[""Level3""]",1,[],"[""MgFexAl2−xO4""]",MgFexAl2−xO4
+144,138,Methane dry reforming,"[""Level2""]",1,[],"[""Methane dry reforming""]",Methane dry reforming
+145,138,Fe–Ni/ MgAl2O4,"[""Level3""]",1,[],"[""Fe–Ni/ MgAl2O4""]",Fe–Ni/ MgAl2O4
+146,139,"Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)","[""Level3""]",1,[],"[""Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)""]","Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)"
+147,140,Pt/ZrO2,"[""Level3""]",1,[],"[""Pt/ZrO2""]",Pt/ZrO2
+148,143,Pt,"[""Level3""]",1,[],"[""Pt""]",Pt
+149,145,CO oxidation,"[""Level2""]",24,[],"[""CO oxidation""]",CO oxidation
+150,146,CuO–CeO2,"[""Level3""]",1,[],"[""CuO–CeO2""]",CuO–CeO2
+151,147,Pd/PdO,"[""Level3""]",2,[],"[""Pd/PdO""]",Pd/PdO
+152,148,Pt/MgAl2O4,"[""Level3""]",1,[],"[""Pt/MgAl2O4""]",Pt/MgAl2O4
+153,151,CuMnOx,"[""Level3""]",1,[],"[""CuMnOx""]",CuMnOx
+154,152,Au/CuMnOx,"[""Level3""]",1,[],"[""Au/CuMnOx""]",Au/CuMnOx
+155,153,Au/Al2O3,"[""Level3""]",1,[],"[""Au/Al2O3""]",Au/Al2O3
+156,159,Au/Ti(OH)*4,"[""Level3""]",1,[],"[""Au/Ti(OH)*4""]",Au/Ti(OH)*4
+157,160,Au/Fe(OH)*3,"[""Level3""]",1,[],"[""Au/Fe(OH)*3""]",Au/Fe(OH)*3
+158,161,Au/Ti(OH)4,"[""Level3""]",1,[],"[""Au/Ti(OH)4""]",Au/Ti(OH)4
+159,165,La1-xSrxFe(Pd)O3±δ perovskites,"[""Level3""]",1,[],"[""La1-xSrxFe(Pd)O3±δ perovskites""]",La1-xSrxFe(Pd)O3±δ perovskites
+160,166,supported Ru catalysts （MgO and SiO2）,"[""Level3""]",1,[],"[""supported Ru catalysts （MgO and SiO2）""]",supported Ru catalysts （MgO and SiO2）
+161,167,Au/Fe2O3,"[""Level3""]",1,[],"[""Au/Fe2O3""]",Au/Fe2O3
+162,169,Formation of CHO,"[""Level2""]",1,[],"[""Formation of CHO""]",Formation of CHO
+163,170,Nitrogen chemistry,"[""Level1""]",18,[],"[""Nitrogen chemistry""]",Nitrogen chemistry
+164,170,N2O synthesis,"[""Level2""]",1,[],"[""N2O synthesis""]",N2O synthesis
+165,170,Cr/CeO2,"[""Level3""]",1,[],"[""Cr/CeO2""]",Cr/CeO2
+166,171,NH3 decomposition,"[""Level2""]",4,[],"[""NH3 decomposition""]",NH3 decomposition
+167,171,CoFe alloy catalysts,"[""Level3""]",1,[],"[""CoFe alloy catalysts""]",CoFe alloy catalysts
+168,172,Ru/AC,"[""Level3""]",1,[],"[""Ru/AC""]",Ru/AC
+169,173,Ru/α-Al2O3,"[""Level3""]",1,[],"[""Ru/α-Al2O3""]",Ru/α-Al2O3
+170,174,Ru/CeO2-TiO2,"[""Level3""]",1,[],"[""Ru/CeO2-TiO2""]",Ru/CeO2-TiO2
+171,175,Formation of HCN,"[""Level2""]",2,[],"[""Formation of HCN""]",Formation of HCN
+172,177,Activation of dihydrogen,"[""Level2""]",6,[],"[""Activation of dihydrogen""]",Activation of dihydrogen
+173,178,Pt/α-Al2O3,"[""Level3""]",1,[],"[""Pt/α-Al2O3""]",Pt/α-Al2O3
+174,179,Pt/γ-Al2O3,"[""Level3""]",1,[],"[""Pt/γ-Al2O3""]",Pt/γ-Al2O3
+175,180,Pt/CeO2-TiO2,"[""Level3""]",1,[],"[""Pt/CeO2-TiO2""]",Pt/CeO2-TiO2
+176,181,LaCoO3,"[""Level3""]",1,[],"[""LaCoO3""]",LaCoO3
+177,182,PGM wires (Pt-Pd-Rh),"[""Level3""]",1,[],"[""PGM wires (Pt-Pd-Rh)""]",PGM wires (Pt-Pd-Rh)
+178,183,Ammonia oxidation,"[""Level2""]",3,[],"[""Ammonia oxidation""]",Ammonia oxidation
+179,183,Pt catalysts,"[""Level3""]",1,[],"[""Pt catalysts""]",Pt catalysts
+180,184,Fe2O3/Cr2O3/CeO2 multi-oxide,"[""Level3""]",1,[],"[""Fe2O3/Cr2O3/CeO2 multi-oxide""]",Fe2O3/Cr2O3/CeO2 multi-oxide
+181,185,PGM gauze,"[""Level3""]",1,[],"[""PGM gauze""]",PGM gauze
+182,186,Hydrogenation of amides and imides,"[""Level2""]",2,[],"[""Hydrogenation of amides and imides""]",Hydrogenation of amides and imides
+183,186,Pt/TiO2,"[""Level3""]",1,[],"[""Pt/TiO2""]",Pt/TiO2
+184,187,Pt-MoOx/TiO2,"[""Level3""]",1,[],"[""Pt-MoOx/TiO2""]",Pt-MoOx/TiO2
+185,188,Oxidation & reforming,"[""Level1""]",26,[],"[""Oxidation & reforming""]",Oxidation & reforming
+186,188,Propane oxidation,"[""Level2""]",1,[],"[""Propane oxidation""]",Propane oxidation
+187,188,MoVTeNb oxide,"[""Level3""]",1,[],"[""MoVTeNb oxide""]",MoVTeNb oxide
+188,189,Propane ammoxidation,"[""Level2""]",1,[],"[""Propane ammoxidation""]",Propane ammoxidation
+189,189,VAlONs,"[""Level3""]",1,[],"[""VAlONs""]",VAlONs
+190,190,Butane oxidation,"[""Level2""]",2,[],"[""Butane oxidation""]",Butane oxidation
+191,190,VOPO4,"[""Level3""]",1,[],"[""VOPO4""]",VOPO4
+192,191,(VO)2P2O7,"[""Level3""]",1,[],"[""(VO)2P2O7""]",(VO)2P2O7
+193,192,Alkane selective oxidation,"[""Level2""]",1,[],"[""Alkane selective oxidation""]",Alkane selective oxidation
+194,192,Vanadyl pyrophosphate (VPP),"[""Level3""]",1,[],"[""Vanadyl pyrophosphate (VPP)""]",Vanadyl pyrophosphate (VPP)
+195,193,Toluene oxidation,"[""Level2""]",3,[],"[""Toluene oxidation""]",Toluene oxidation
+196,193,CuO-CeO2/Al2O3,"[""Level3""]",1,[],"[""CuO-CeO2/Al2O3""]",CuO-CeO2/Al2O3
+197,194,Co3O4/La-CeO2,"[""Level3""]",1,[],"[""Co3O4/La-CeO2""]",Co3O4/La-CeO2
+198,195,Ni/Mg(Al)O hydrotalcite,"[""Level3""]",1,[],"[""Ni/Mg(Al)O hydrotalcite""]",Ni/Mg(Al)O hydrotalcite
+199,196,Reforming,"[""Level2""]",4,[],"[""Reforming""]",Reforming
+200,196,Pt/MgAl2O,"[""Level3""]",1,[],"[""Pt/MgAl2O""]",Pt/MgAl2O
+201,197,Pt/K-L,"[""Level3""]",1,[],"[""Pt/K-L""]",Pt/K-L
+202,198,Pd/Mg(Al)O,"[""Level3""]",1,[],"[""Pd/Mg(Al)O""]",Pd/Mg(Al)O
+203,199,Pt-Re/Al2O3,"[""Level3""]",1,[],"[""Pt-Re/Al2O3""]",Pt-Re/Al2O3
+204,200,Ethylene oxidation,"[""Level2""]",1,[],"[""Ethylene oxidation""]",Ethylene oxidation
+205,200,Ag,"[""Level3""]",1,[],"[""Ag""]",Ag
+206,201,oxidation of propylene,"[""Level2""]",1,[],"[""oxidation of propylene""]",oxidation of propylene
+207,201,Co10Mo12Fe1Bi1Oy,"[""Level3""]",1,[],"[""Co10Mo12Fe1Bi1Oy""]",Co10Mo12Fe1Bi1Oy
+208,202,Oxidation of o-Xylene,"[""Level2""]",1,[],"[""Oxidation of o-Xylene""]",Oxidation of o-Xylene
+209,202,V2O5/TiO2,"[""Level3""]",1,[],"[""V2O5/TiO2""]",V2O5/TiO2
+210,203,Oxidation of butan-2-one,"[""Level2""]",1,[],"[""Oxidation of butan-2-one""]",Oxidation of butan-2-one
+211,203,V2O5,"[""Level3""]",1,[],"[""V2O5""]",V2O5
+212,204,Ethane & ethene oxychlorination,"[""Level2""]",5,[],"[""Ethane & ethene oxychlorination""]",Ethane & ethene oxychlorination
+213,204,FePO4,"[""Level3""]",1,[],"[""FePO4""]",FePO4
+214,206,EuOCl,"[""Level3""]",1,[],"[""EuOCl""]",EuOCl
+215,207,LaOCl,"[""Level3""]",1,[],"[""LaOCl""]",LaOCl
+216,208,CuCl2-KCl-LaCl3/Al2O3,"[""Level3""]",1,[],"[""CuCl2-KCl-LaCl3/Al2O3""]",CuCl2-KCl-LaCl3/Al2O3
+217,209,HCl oxidation,"[""Level2""]",5,[],"[""HCl oxidation""]",HCl oxidation
+218,209,RuO2/ZrO2-Al2O3,"[""Level3""]",1,[],"[""RuO2/ZrO2-Al2O3""]",RuO2/ZrO2-Al2O3
+219,210,CuO/CuCl/CuCl2/RuO2,"[""Level3""]",1,[],"[""CuO/CuCl/CuCl2/RuO2""]",CuO/CuCl/CuCl2/RuO2
+220,211,Cr2O3,"[""Level3""]",1,[],"[""Cr2O3""]",Cr2O3
+221,213,MnO2,"[""Level3""]",1,[],"[""MnO2""]",MnO2
+222,214,Refining chemistry,"[""Level1""]",11,[],"[""Refining chemistry""]",Refining chemistry
+223,214,Butanol synthesis,"[""Level2""]",3,[],"[""Butanol synthesis""]",Butanol synthesis
+224,214,Dy2O3/C,"[""Level3""]",1,[],"[""Dy2O3/C""]",Dy2O3/C
+225,215,Eu2O3/C,"[""Level3""]",1,[],"[""Eu2O3/C""]",Eu2O3/C
+226,216,Er2O3/C,"[""Level3""]",1,[],"[""Er2O3/C""]",Er2O3/C
+227,217,Methanol-to-olefin,"[""Level2""]",1,[],"[""Methanol-to-olefin""]",Methanol-to-olefin
+228,217,ZSM-5,"[""Level3""]",2,[],"[""ZSM-5""]",ZSM-5
+229,218,Ethylene oxychlorination,"[""Level2""]",1,[],"[""Ethylene oxychlorination""]",Ethylene oxychlorination
+230,219,Production of H2O2,"[""Level2""]",1,[],"[""Production of H2O2""]",Production of H2O2
+231,219,AuPd,"[""Level3""]",1,[],"[""AuPd""]",AuPd
+232,220,Isomerization,"[""Level2""]",1,[],"[""Isomerization""]",Isomerization
+233,221,Conversion of dimethyl ether,"[""Level2""]",1,[],"[""Conversion of dimethyl ether""]",Conversion of dimethyl ether
+234,222,Linear and branched hexanes,"[""Level2""]",2,[],"[""Linear and branched hexanes""]",Linear and branched hexanes
+235,222,FCC catalyst,"[""Level3""]",1,[],"[""FCC catalyst""]",FCC catalyst
+236,223,Nanoporous gold,"[""Level3""]",1,[],"[""Nanoporous gold""]",Nanoporous gold
+237,224,Methanol oxidation,"[""Level2""]",1,[],"[""Methanol oxidation""]",Methanol oxidation
+238,224,Fe-Cr-Mo oxide,"[""Level3""]",1,[],"[""Fe-Cr-Mo oxide""]",Fe-Cr-Mo oxide
+239,225,Theory and model,"[""Level1""]",3,[],"[""Theory and model""]",Theory and model
+240,225,Hydrocarbon transport,"[""Level2""]",1,[],"[""Hydrocarbon transport""]",Hydrocarbon transport
+241,225,Zeolites,"[""Level3""]",1,[],"[""Zeolites""]",Zeolites
+242,226,N-butane to maleic anhydride,"[""Level2""]",1,[],"[""N-butane to maleic anhydride""]",N-butane to maleic anhydride
+243,226,VPP,"[""Level3""]",1,[],"[""VPP""]",VPP
+244,227,CH4 reaction,"[""Level2""]",1,[],"[""CH4 reaction""]",CH4 reaction
+245,227,Oxidised Pd/Al2O3,"[""Level3""]",1,[],"[""Oxidised Pd/Al2O3""]",Oxidised Pd/Al2O3

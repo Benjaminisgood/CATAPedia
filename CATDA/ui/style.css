@@ -1,0 +1,90 @@
+/* CATDA Gradio UI tweaks */
+
+/*
+Ensure good text/background contrast inside chat bubbles.
+Some Gradio themes (and OS dark-mode) can yield low-contrast defaults.
+*/
+
+:root {
+  --catda-user-bg: #fff1bf;
+  --catda-user-fg: #111827;
+  --catda-bot-bg: #daf3dd;
+  --catda-bot-fg: #0b1220;
+
+  --catda-msg-border: rgba(15, 23, 42, 0.10);
+  --catda-code-bg: rgba(15, 23, 42, 0.06);
+  --catda-code-border: rgba(15, 23, 42, 0.12);
+  --catda-link: #0b5fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --catda-user-bg: #3a2a00;
+    --catda-user-fg: #f8fafc;
+    --catda-bot-bg: #0f2f1f;
+    --catda-bot-fg: #f8fafc;
+
+    --catda-msg-border: rgba(248, 250, 252, 0.14);
+    --catda-code-bg: rgba(248, 250, 252, 0.08);
+    --catda-code-border: rgba(248, 250, 252, 0.14);
+    --catda-link: #7ab7ff;
+  }
+}
+
+/*
+Gradio 6 message wrappers use `.user.message` / `.bot.message`
+(order can vary, so keep both selector styles).
+*/
+.gradio-container .user.message,
+.gradio-container .message.user,
+.gradio-container .gr-chat-message-user {
+  background-color: var(--catda-user-bg) !important;
+  color: var(--catda-user-fg) !important;
+  border: 1px solid var(--catda-msg-border) !important;
+}
+
+.gradio-container .bot.message,
+.gradio-container .message.bot,
+.gradio-container .gr-chat-message-ai {
+  background-color: var(--catda-bot-bg) !important;
+  color: var(--catda-bot-fg) !important;
+  border: 1px solid var(--catda-msg-border) !important;
+}
+
+/* Force markdown/content to inherit the bubble color. */
+.gradio-container :is(.user.message, .message.user, .bot.message, .message.bot) :is(
+  .prose,
+  .message-content,
+  [data-testid="user"],
+  [data-testid="bot"],
+  p,
+  li,
+  blockquote,
+  strong,
+  em
+) {
+  color: inherit !important;
+}
+
+/* Links and code blocks inside bubbles. */
+.gradio-container :is(.user.message, .message.user, .bot.message, .message.bot) a {
+  color: var(--catda-link) !important;
+}
+
+.gradio-container :is(.user.message, .message.user, .bot.message, .message.bot) :is(code, pre) {
+  background-color: var(--catda-code-bg) !important;
+  border: 1px solid var(--catda-code-border) !important;
+  color: inherit !important;
+}
+
+.gradio-container :is(.user.message, .message.user, .bot.message, .message.bot) pre {
+  padding: 0.75rem 0.9rem !important;
+  border-radius: 0.5rem !important;
+}
+
+/* Tool result blocks: we render them as assistant messages; make separators visible. */
+.gradio-container :is(.bot.message, .message.bot) hr {
+  border: none !important;
+  border-top: 1px solid var(--catda-msg-border) !important;
+  margin: 0.75rem 0 !important;
+}

@@ -1,0 +1,2452 @@
+[
+  {
+    "global_index": 1,
+    "first_row_number": 3,
+    "tag": "Environment catalysis",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 54,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、SBA-15 介孔硅 (SBA-15) 催化体系（化学式/英文 Au/SBA-15） 的相关文献\", \"Environment catalysis\", \"VOCs\", \"Au/SBA-15\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 三氧化二铀 (U3O8) 催化体系（化学式/英文 U3O8） 的相关文献\", \"U3O8\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 三氧化二铀 (U3O8)、二氧化硅 (SiO2) 催化体系（化学式/英文 U3O8/SiO2） 的相关文献\", \"U3O8/SiO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、CoOx 催化体系（化学式/英文 Au/CoOx） 的相关文献\", \"Au/CoOx\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、Ti(OH) 催化体系（化学式/英文 Au/Ti(OH)） 的相关文献\", \"Au/Ti(OH)\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 vanadia catalysts 催化体系（化学式/英文 vanadia catalysts） 的相关文献\", \"vanadia catalysts\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、铈锆复合氧化物 (CeO2-ZrO2) 催化体系（化学式/英文 Rh/CeO2-ZrO2） 的相关文献\", \"NOx reduction\", \"Rh/CeO2-ZrO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铁 (Fe)、硅胶分子筛 (silicalite) 催化体系（化学式/英文 Fe-silicalite） 的相关文献\", \"Fe-silicalite\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 acidic mordenite 催化体系（化学式/英文 acidic mordenite） 的相关文献\", \"acidic mordenite\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 二氧化钌 (RuO2) 催化体系（化学式/英文 RuO2） 的相关文献\", \"RuO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 low metal content fiberglass 催化体系（化学式/英文 low metal content fiberglass） 的相关文献\", \"low metal content fiberglass\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Rh/CeO2） 的相关文献\", \"Rh/CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pd/CeO2） 的相关文献\", \"Pd/CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"Pt/CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 银 (Ag)、氧化铝 (Al2O3) 催化体系（化学式/英文 Ag/Al2O3） 的相关文献\", \"Ag/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 polycrystalline platinum 催化体系（化学式/英文 polycrystalline platinum） 的相关文献\", \"polycrystalline platinum\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-based catalysts 催化体系（化学式/英文 Pt-based catalysts） 的相关文献\", \"Pt-based catalysts\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 Pt/ZSM-5） 的相关文献\", \"Pt/ZSM-5\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\", \"Pt-Rh gauze\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 NO-C catalyst 催化体系（化学式/英文 NO-C catalyst） 的相关文献\", \"NO-C catalyst\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、二氧化硅 (SiO2) 催化体系（化学式/英文 Pt/SiO2） 的相关文献\", \"Pt/SiO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、BaO、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/BaO/Al2O3） 的相关文献\", \"Pt/BaO/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、Ba、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Ba/Al2O3） 的相关文献\", \"Pt/Ba/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、K、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/K/Al2O3） 的相关文献\", \"Pt/K/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、镧 (La)、铈 (Ce)、锆 (Zr) 催化体系（化学式/英文 Rh/La-Ce-Zr） 的相关文献\", \"Rh/La-Ce-Zr\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 五氧化二钒 (V2O5)、三氧化钨 (WO3)、二氧化钛 (TiO2) 催化体系（化学式/英文 V2O5-WO3/TiO2） 的相关文献\", \"V2O5-WO3/TiO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、CeO2-ZrO2 (CZ) 催化体系（化学式/英文 Rh/CeO2-ZrO2 (CZ)） 的相关文献\", \"Rh/CeO2-ZrO2 (CZ)\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、CeO2-ZrO2 (CZ) 催化体系（化学式/英文 Pt/CeO2-ZrO2 (CZ)） 的相关文献\", \"Pt/CeO2-ZrO2 (CZ)\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-based catalysts (general) 催化体系（化学式/英文 Pt-based catalysts (general)） 的相关文献\", \"Pt-based catalysts (general)\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铜 (Cu)、ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 Cu/ZSM-5） 的相关文献\", \"Cu/ZSM-5\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Zr and La-doped CeO2 催化体系（化学式/英文 Zr and La-doped CeO2） 的相关文献\", \"Zr and La-doped CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、铑 (Rh)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd–Rh/Al2O3） 的相关文献\", \"Pd–Rh/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Pd/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Soot oxidation\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 Pt-containing La3+-doped CeO2 催化体系（化学式/英文 Pt-containing La3+-doped CeO2） 的相关文献\", \"Pt-containing La3+-doped CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 氧化铝 (Al2O3) 催化体系（化学式/英文 Al2O3） 的相关文献\", \"Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 MgAl2O4 催化体系（化学式/英文 MgAl2O4） 的相关文献\", \"MgAl2O4\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 MgFeAl2O4 催化体系（化学式/英文 MgFeAl2O4） 的相关文献\", \"MgFeAl2O4\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 CeZrO2 催化体系（化学式/英文 CeZrO2） 的相关文献\", \"CeZrO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Na-CaO 催化体系（化学式/英文 Na-CaO） 的相关文献\", \"N2O reduction\", \"Na-CaO\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 CaO-based catalysts 催化体系（化学式/英文 CaO-based catalysts） 的相关文献\", \"CaO-based catalysts\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 BaFeAl11O19 催化体系（化学式/英文 BaFeAl11O19） 的相关文献\", \"BaFeAl11O19\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Fe-ZSM-5 催化体系（化学式/英文 Fe-ZSM-5） 的相关文献\", \"Fe-ZSM-5\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Rh-ZSM-5 催化体系（化学式/英文 Rh-ZSM-5） 的相关文献\", \"Rh-ZSM-5\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Fe-MFI zeolites 催化体系（化学式/英文 Fe-MFI zeolites） 的相关文献\", \"Fe-MFI zeolites\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 铁 (Fe)、硅胶分子筛 (silicalite) 催化体系（化学式/英文 Fe-silicalite） 的相关文献\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Pt gauze 催化体系（化学式/英文 Pt gauze） 的相关文献\", \"Pt gauze\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\"]",
+    "save_tags": "[\"Environment catalysis\"]",
+    "query": "Environment catalysis"
+  },
+  {
+    "global_index": 2,
+    "first_row_number": 3,
+    "tag": "VOCs",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 6,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、SBA-15 介孔硅 (SBA-15) 催化体系（化学式/英文 Au/SBA-15） 的相关文献\", \"Environment catalysis\", \"VOCs\", \"Au/SBA-15\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 三氧化二铀 (U3O8) 催化体系（化学式/英文 U3O8） 的相关文献\", \"U3O8\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 三氧化二铀 (U3O8)、二氧化硅 (SiO2) 催化体系（化学式/英文 U3O8/SiO2） 的相关文献\", \"U3O8/SiO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、CoOx 催化体系（化学式/英文 Au/CoOx） 的相关文献\", \"Au/CoOx\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、Ti(OH) 催化体系（化学式/英文 Au/Ti(OH)） 的相关文献\", \"Au/Ti(OH)\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 vanadia catalysts 催化体系（化学式/英文 vanadia catalysts） 的相关文献\", \"vanadia catalysts\"]",
+    "save_tags": "[\"VOCs\"]",
+    "query": "VOCs"
+  },
+  {
+    "global_index": 3,
+    "first_row_number": 3,
+    "tag": "Au/SBA-15",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、SBA-15 介孔硅 (SBA-15) 催化体系（化学式/英文 Au/SBA-15） 的相关文献\", \"Environment catalysis\", \"VOCs\", \"Au/SBA-15\"]",
+    "save_tags": "[\"Au/SBA-15\"]",
+    "query": "Au/SBA-15"
+  },
+  {
+    "global_index": 4,
+    "first_row_number": 4,
+    "tag": "U3O8",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 三氧化二铀 (U3O8) 催化体系（化学式/英文 U3O8） 的相关文献\", \"Environment catalysis\", \"VOCs\", \"U3O8\"]",
+    "save_tags": "[\"U3O8\"]",
+    "query": "U3O8"
+  },
+  {
+    "global_index": 5,
+    "first_row_number": 5,
+    "tag": "U3O8/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 三氧化二铀 (U3O8)、二氧化硅 (SiO2) 催化体系（化学式/英文 U3O8/SiO2） 的相关文献\", \"Environment catalysis\", \"VOCs\", \"U3O8/SiO2\"]",
+    "save_tags": "[\"U3O8/SiO2\"]",
+    "query": "U3O8/SiO2"
+  },
+  {
+    "global_index": 6,
+    "first_row_number": 6,
+    "tag": "Au/CoOx",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、CoOx 催化体系（化学式/英文 Au/CoOx） 的相关文献\", \"Environment catalysis\", \"VOCs\", \"Au/CoOx\"]",
+    "save_tags": "[\"Au/CoOx\"]",
+    "query": "Au/CoOx"
+  },
+  {
+    "global_index": 7,
+    "first_row_number": 7,
+    "tag": "Au/Ti(OH)",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 金 (Au)、Ti(OH) 催化体系（化学式/英文 Au/Ti(OH)） 的相关文献\", \"Environment catalysis\", \"VOCs\", \"Au/Ti(OH)\"]",
+    "save_tags": "[\"Au/Ti(OH)\"]",
+    "query": "Au/Ti(OH)"
+  },
+  {
+    "global_index": 8,
+    "first_row_number": 8,
+    "tag": "vanadia catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 挥发性有机物 (VOCs, volatile organic compounds) 反应，涉及 vanadia catalysts 催化体系（化学式/英文 vanadia catalysts） 的相关文献\", \"Environment catalysis\", \"VOCs\", \"vanadia catalysts\"]",
+    "save_tags": "[\"vanadia catalysts\"]",
+    "query": "vanadia catalysts"
+  },
+  {
+    "global_index": 9,
+    "first_row_number": 9,
+    "tag": "NOx reduction",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 31,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、铈锆复合氧化物 (CeO2-ZrO2) 催化体系（化学式/英文 Rh/CeO2-ZrO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Rh/CeO2-ZrO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铁 (Fe)、硅胶分子筛 (silicalite) 催化体系（化学式/英文 Fe-silicalite） 的相关文献\", \"Fe-silicalite\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 acidic mordenite 催化体系（化学式/英文 acidic mordenite） 的相关文献\", \"acidic mordenite\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 二氧化钌 (RuO2) 催化体系（化学式/英文 RuO2） 的相关文献\", \"RuO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 low metal content fiberglass 催化体系（化学式/英文 low metal content fiberglass） 的相关文献\", \"low metal content fiberglass\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Rh/CeO2） 的相关文献\", \"Rh/CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pd/CeO2） 的相关文献\", \"Pd/CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"Pt/CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 银 (Ag)、氧化铝 (Al2O3) 催化体系（化学式/英文 Ag/Al2O3） 的相关文献\", \"Ag/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 polycrystalline platinum 催化体系（化学式/英文 polycrystalline platinum） 的相关文献\", \"polycrystalline platinum\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-based catalysts 催化体系（化学式/英文 Pt-based catalysts） 的相关文献\", \"Pt-based catalysts\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 Pt/ZSM-5） 的相关文献\", \"Pt/ZSM-5\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\", \"Pt-Rh gauze\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 NO-C catalyst 催化体系（化学式/英文 NO-C catalyst） 的相关文献\", \"NO-C catalyst\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、二氧化硅 (SiO2) 催化体系（化学式/英文 Pt/SiO2） 的相关文献\", \"Pt/SiO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、BaO、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/BaO/Al2O3） 的相关文献\", \"Pt/BaO/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、Ba、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Ba/Al2O3） 的相关文献\", \"Pt/Ba/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、K、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/K/Al2O3） 的相关文献\", \"Pt/K/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、镧 (La)、铈 (Ce)、锆 (Zr) 催化体系（化学式/英文 Rh/La-Ce-Zr） 的相关文献\", \"Rh/La-Ce-Zr\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 五氧化二钒 (V2O5)、三氧化钨 (WO3)、二氧化钛 (TiO2) 催化体系（化学式/英文 V2O5-WO3/TiO2） 的相关文献\", \"V2O5-WO3/TiO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、CeO2-ZrO2 (CZ) 催化体系（化学式/英文 Rh/CeO2-ZrO2 (CZ)） 的相关文献\", \"Rh/CeO2-ZrO2 (CZ)\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、CeO2-ZrO2 (CZ) 催化体系（化学式/英文 Pt/CeO2-ZrO2 (CZ)） 的相关文献\", \"Pt/CeO2-ZrO2 (CZ)\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-based catalysts (general) 催化体系（化学式/英文 Pt-based catalysts (general)） 的相关文献\", \"Pt-based catalysts (general)\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铜 (Cu)、ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 Cu/ZSM-5） 的相关文献\", \"Cu/ZSM-5\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Zr and La-doped CeO2 催化体系（化学式/英文 Zr and La-doped CeO2） 的相关文献\", \"Zr and La-doped CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、铑 (Rh)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd–Rh/Al2O3） 的相关文献\", \"Pd–Rh/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Pd/Al2O3\"]",
+    "save_tags": "[\"NOx reduction\"]",
+    "query": "NOx reduction"
+  },
+  {
+    "global_index": 10,
+    "first_row_number": 9,
+    "tag": "Rh/CeO2-ZrO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、铈锆复合氧化物 (CeO2-ZrO2) 催化体系（化学式/英文 Rh/CeO2-ZrO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Rh/CeO2-ZrO2\"]",
+    "save_tags": "[\"Rh/CeO2-ZrO2\"]",
+    "query": "Rh/CeO2-ZrO2"
+  },
+  {
+    "global_index": 11,
+    "first_row_number": 10,
+    "tag": "Fe-silicalite",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铁 (Fe)、硅胶分子筛 (silicalite) 催化体系（化学式/英文 Fe-silicalite） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Fe-silicalite\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 铁 (Fe)、硅胶分子筛 (silicalite) 催化体系（化学式/英文 Fe-silicalite） 的相关文献\", \"N2O reduction\"]",
+    "save_tags": "[\"Fe-silicalite\"]",
+    "query": "Fe-silicalite"
+  },
+  {
+    "global_index": 12,
+    "first_row_number": 11,
+    "tag": "acidic mordenite",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 acidic mordenite 催化体系（化学式/英文 acidic mordenite） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"acidic mordenite\"]",
+    "save_tags": "[\"acidic mordenite\"]",
+    "query": "acidic mordenite"
+  },
+  {
+    "global_index": 13,
+    "first_row_number": 12,
+    "tag": "RuO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 二氧化钌 (RuO2) 催化体系（化学式/英文 RuO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"RuO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 二氧化钌 (RuO2) 催化体系（化学式/英文 RuO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\"]",
+    "save_tags": "[\"RuO2\"]",
+    "query": "RuO2"
+  },
+  {
+    "global_index": 14,
+    "first_row_number": 13,
+    "tag": "CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 7,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"Soot oxidation\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"Oxidation & reforming\", \"Ethane & ethene oxychlorination\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"HCl oxidation\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 乙烯氧氯化 (ethylene oxychlorination) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"Refining chemistry\", \"Ethylene oxychlorination\"]",
+    "save_tags": "[\"CeO2\"]",
+    "query": "CeO2"
+  },
+  {
+    "global_index": 15,
+    "first_row_number": 14,
+    "tag": "low metal content fiberglass",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 low metal content fiberglass 催化体系（化学式/英文 low metal content fiberglass） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"low metal content fiberglass\"]",
+    "save_tags": "[\"low metal content fiberglass\"]",
+    "query": "low metal content fiberglass"
+  },
+  {
+    "global_index": 16,
+    "first_row_number": 15,
+    "tag": "Rh/CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Rh/CeO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Rh/CeO2\"]",
+    "save_tags": "[\"Rh/CeO2\"]",
+    "query": "Rh/CeO2"
+  },
+  {
+    "global_index": 17,
+    "first_row_number": 16,
+    "tag": "Pd/CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pd/CeO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pd/CeO2\"]",
+    "save_tags": "[\"Pd/CeO2\"]",
+    "query": "Pd/CeO2"
+  },
+  {
+    "global_index": 18,
+    "first_row_number": 17,
+    "tag": "Pt/CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt/CeO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"RWGS\", \"Reverse Water–Gas Shift (RWGS)\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\"]",
+    "save_tags": "[\"Pt/CeO2\"]",
+    "query": "Pt/CeO2"
+  },
+  {
+    "global_index": 19,
+    "first_row_number": 18,
+    "tag": "Ag/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 银 (Ag)、氧化铝 (Al2O3) 催化体系（化学式/英文 Ag/Al2O3） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Ag/Al2O3\"]",
+    "save_tags": "[\"Ag/Al2O3\"]",
+    "query": "Ag/Al2O3"
+  },
+  {
+    "global_index": 20,
+    "first_row_number": 19,
+    "tag": "polycrystalline platinum",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 polycrystalline platinum 催化体系（化学式/英文 polycrystalline platinum） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"polycrystalline platinum\"]",
+    "save_tags": "[\"polycrystalline platinum\"]",
+    "query": "polycrystalline platinum"
+  },
+  {
+    "global_index": 21,
+    "first_row_number": 20,
+    "tag": "Pt-based catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-based catalysts 催化体系（化学式/英文 Pt-based catalysts） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt-based catalysts\"]",
+    "save_tags": "[\"Pt-based catalysts\"]",
+    "query": "Pt-based catalysts"
+  },
+  {
+    "global_index": 22,
+    "first_row_number": 21,
+    "tag": "Pt/ZSM-5",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 Pt/ZSM-5） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt/ZSM-5\"]",
+    "save_tags": "[\"Pt/ZSM-5\"]",
+    "query": "Pt/ZSM-5"
+  },
+  {
+    "global_index": 23,
+    "first_row_number": 22,
+    "tag": "Pt-Rh gauze",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt-Rh gauze\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\", \"N2O reduction\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢氰酸生成 (formation of HCN) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\", \"Nitrogen chemistry\", \"Formation of HCN\"]",
+    "save_tags": "[\"Pt-Rh gauze\"]",
+    "query": "Pt-Rh gauze"
+  },
+  {
+    "global_index": 24,
+    "first_row_number": 24,
+    "tag": "NO-C catalyst",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 NO-C catalyst 催化体系（化学式/英文 NO-C catalyst） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"NO-C catalyst\"]",
+    "save_tags": "[\"NO-C catalyst\"]",
+    "query": "NO-C catalyst"
+  },
+  {
+    "global_index": 25,
+    "first_row_number": 25,
+    "tag": "Pt/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、二氧化硅 (SiO2) 催化体系（化学式/英文 Pt/SiO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、二氧化硅 (SiO2) 催化体系（化学式/英文 Pt/SiO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane Reforming\"]",
+    "save_tags": "[\"Pt/SiO2\"]",
+    "query": "Pt/SiO2"
+  },
+  {
+    "global_index": 26,
+    "first_row_number": 26,
+    "tag": "Pt/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 5,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Soot oxidation\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane Reforming\"]",
+    "save_tags": "[\"Pt/Al2O3\"]",
+    "query": "Pt/Al2O3"
+  },
+  {
+    "global_index": 27,
+    "first_row_number": 27,
+    "tag": "Pt/BaO/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、BaO、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/BaO/Al2O3） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt/BaO/Al2O3\"]",
+    "save_tags": "[\"Pt/BaO/Al2O3\"]",
+    "query": "Pt/BaO/Al2O3"
+  },
+  {
+    "global_index": 28,
+    "first_row_number": 28,
+    "tag": "Pt/Ba/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、Ba、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Ba/Al2O3） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt/Ba/Al2O3\"]",
+    "save_tags": "[\"Pt/Ba/Al2O3\"]",
+    "query": "Pt/Ba/Al2O3"
+  },
+  {
+    "global_index": 29,
+    "first_row_number": 29,
+    "tag": "Pt/K/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、K、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/K/Al2O3） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt/K/Al2O3\"]",
+    "save_tags": "[\"Pt/K/Al2O3\"]",
+    "query": "Pt/K/Al2O3"
+  },
+  {
+    "global_index": 30,
+    "first_row_number": 30,
+    "tag": "Rh/La-Ce-Zr",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、镧 (La)、铈 (Ce)、锆 (Zr) 催化体系（化学式/英文 Rh/La-Ce-Zr） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Rh/La-Ce-Zr\"]",
+    "save_tags": "[\"Rh/La-Ce-Zr\"]",
+    "query": "Rh/La-Ce-Zr"
+  },
+  {
+    "global_index": 31,
+    "first_row_number": 31,
+    "tag": "V2O5-WO3/TiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 五氧化二钒 (V2O5)、三氧化钨 (WO3)、二氧化钛 (TiO2) 催化体系（化学式/英文 V2O5-WO3/TiO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"V2O5-WO3/TiO2\"]",
+    "save_tags": "[\"V2O5-WO3/TiO2\"]",
+    "query": "V2O5-WO3/TiO2"
+  },
+  {
+    "global_index": 32,
+    "first_row_number": 32,
+    "tag": "Rh/CeO2-ZrO2 (CZ)",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铑 (Rh)、CeO2-ZrO2 (CZ) 催化体系（化学式/英文 Rh/CeO2-ZrO2 (CZ)） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Rh/CeO2-ZrO2 (CZ)\"]",
+    "save_tags": "[\"Rh/CeO2-ZrO2 (CZ)\"]",
+    "query": "Rh/CeO2-ZrO2 (CZ)"
+  },
+  {
+    "global_index": 33,
+    "first_row_number": 33,
+    "tag": "Pt/CeO2-ZrO2 (CZ)",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铂 (Pt)、CeO2-ZrO2 (CZ) 催化体系（化学式/英文 Pt/CeO2-ZrO2 (CZ)） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt/CeO2-ZrO2 (CZ)\"]",
+    "save_tags": "[\"Pt/CeO2-ZrO2 (CZ)\"]",
+    "query": "Pt/CeO2-ZrO2 (CZ)"
+  },
+  {
+    "global_index": 34,
+    "first_row_number": 34,
+    "tag": "Pt-based catalysts (general)",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Pt-based catalysts (general) 催化体系（化学式/英文 Pt-based catalysts (general)） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pt-based catalysts (general)\"]",
+    "save_tags": "[\"Pt-based catalysts (general)\"]",
+    "query": "Pt-based catalysts (general)"
+  },
+  {
+    "global_index": 35,
+    "first_row_number": 35,
+    "tag": "Cu/ZSM-5",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 铜 (Cu)、ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 Cu/ZSM-5） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Cu/ZSM-5\"]",
+    "save_tags": "[\"Cu/ZSM-5\"]",
+    "query": "Cu/ZSM-5"
+  },
+  {
+    "global_index": 36,
+    "first_row_number": 37,
+    "tag": "Zr and La-doped CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 Zr and La-doped CeO2 催化体系（化学式/英文 Zr and La-doped CeO2） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Zr and La-doped CeO2\"]",
+    "save_tags": "[\"Zr and La-doped CeO2\"]",
+    "query": "Zr and La-doped CeO2"
+  },
+  {
+    "global_index": 37,
+    "first_row_number": 38,
+    "tag": "Pd–Rh/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、铑 (Rh)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd–Rh/Al2O3） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pd–Rh/Al2O3\"]",
+    "save_tags": "[\"Pd–Rh/Al2O3\"]",
+    "query": "Pd–Rh/Al2O3"
+  },
+  {
+    "global_index": 38,
+    "first_row_number": 39,
+    "tag": "Pd/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 5,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 氮氧化物减排 (NOx reduction) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Environment catalysis\", \"NOx reduction\", \"Pd/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Soot oxidation\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 乙炔加氢 (ethyne hydrogenation) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"(De)hydrogenation\", \"Ethyne hydrogenation\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane Reforming\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲酰基 (CHO) 的形成 (formation of CHO) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Formation of CHO\"]",
+    "save_tags": "[\"Pd/Al2O3\"]",
+    "query": "Pd/Al2O3"
+  },
+  {
+    "global_index": 39,
+    "first_row_number": 40,
+    "tag": "Soot oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 8,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Environment catalysis\", \"Soot oxidation\", \"Pd/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 Pt-containing La3+-doped CeO2 催化体系（化学式/英文 Pt-containing La3+-doped CeO2） 的相关文献\", \"Pt-containing La3+-doped CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 氧化铝 (Al2O3) 催化体系（化学式/英文 Al2O3） 的相关文献\", \"Al2O3\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 MgAl2O4 催化体系（化学式/英文 MgAl2O4） 的相关文献\", \"MgAl2O4\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 MgFeAl2O4 催化体系（化学式/英文 MgFeAl2O4） 的相关文献\", \"MgFeAl2O4\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 CeZrO2 催化体系（化学式/英文 CeZrO2） 的相关文献\", \"CeZrO2\"]",
+    "save_tags": "[\"Soot oxidation\"]",
+    "query": "Soot oxidation"
+  },
+  {
+    "global_index": 40,
+    "first_row_number": 42,
+    "tag": "Pt-containing La3+-doped CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 Pt-containing La3+-doped CeO2 催化体系（化学式/英文 Pt-containing La3+-doped CeO2） 的相关文献\", \"Environment catalysis\", \"Soot oxidation\", \"Pt-containing La3+-doped CeO2\"]",
+    "save_tags": "[\"Pt-containing La3+-doped CeO2\"]",
+    "query": "Pt-containing La3+-doped CeO2"
+  },
+  {
+    "global_index": 41,
+    "first_row_number": 44,
+    "tag": "Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 氧化铝 (Al2O3) 催化体系（化学式/英文 Al2O3） 的相关文献\", \"Environment catalysis\", \"Soot oxidation\", \"Al2O3\"]",
+    "save_tags": "[\"Al2O3\"]",
+    "query": "Al2O3"
+  },
+  {
+    "global_index": 42,
+    "first_row_number": 45,
+    "tag": "MgAl2O4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 MgAl2O4 催化体系（化学式/英文 MgAl2O4） 的相关文献\", \"Environment catalysis\", \"Soot oxidation\", \"MgAl2O4\"]",
+    "save_tags": "[\"MgAl2O4\"]",
+    "query": "MgAl2O4"
+  },
+  {
+    "global_index": 43,
+    "first_row_number": 46,
+    "tag": "MgFeAl2O4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 MgFeAl2O4 催化体系（化学式/英文 MgFeAl2O4） 的相关文献\", \"Environment catalysis\", \"Soot oxidation\", \"MgFeAl2O4\"]",
+    "save_tags": "[\"MgFeAl2O4\"]",
+    "query": "MgFeAl2O4"
+  },
+  {
+    "global_index": 44,
+    "first_row_number": 47,
+    "tag": "CeZrO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 烟尘氧化 (soot oxidation) 反应，涉及 CeZrO2 催化体系（化学式/英文 CeZrO2） 的相关文献\", \"Environment catalysis\", \"Soot oxidation\", \"CeZrO2\"]",
+    "save_tags": "[\"CeZrO2\"]",
+    "query": "CeZrO2"
+  },
+  {
+    "global_index": 45,
+    "first_row_number": 48,
+    "tag": "N2O reduction",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 9,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Na-CaO 催化体系（化学式/英文 Na-CaO） 的相关文献\", \"Environment catalysis\", \"N2O reduction\", \"Na-CaO\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 CaO-based catalysts 催化体系（化学式/英文 CaO-based catalysts） 的相关文献\", \"CaO-based catalysts\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 BaFeAl11O19 催化体系（化学式/英文 BaFeAl11O19） 的相关文献\", \"BaFeAl11O19\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Fe-ZSM-5 催化体系（化学式/英文 Fe-ZSM-5） 的相关文献\", \"Fe-ZSM-5\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Rh-ZSM-5 催化体系（化学式/英文 Rh-ZSM-5） 的相关文献\", \"Rh-ZSM-5\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Fe-MFI zeolites 催化体系（化学式/英文 Fe-MFI zeolites） 的相关文献\", \"Fe-MFI zeolites\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 铁 (Fe)、硅胶分子筛 (silicalite) 催化体系（化学式/英文 Fe-silicalite） 的相关文献\", \"Fe-silicalite\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Pt gauze 催化体系（化学式/英文 Pt gauze） 的相关文献\", \"Pt gauze\", \"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\", \"Pt-Rh gauze\"]",
+    "save_tags": "[\"N2O reduction\"]",
+    "query": "N2O reduction"
+  },
+  {
+    "global_index": 46,
+    "first_row_number": 48,
+    "tag": "Na-CaO",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Na-CaO 催化体系（化学式/英文 Na-CaO） 的相关文献\", \"Environment catalysis\", \"N2O reduction\", \"Na-CaO\"]",
+    "save_tags": "[\"Na-CaO\"]",
+    "query": "Na-CaO"
+  },
+  {
+    "global_index": 47,
+    "first_row_number": 49,
+    "tag": "CaO-based catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 CaO-based catalysts 催化体系（化学式/英文 CaO-based catalysts） 的相关文献\", \"Environment catalysis\", \"N2O reduction\", \"CaO-based catalysts\"]",
+    "save_tags": "[\"CaO-based catalysts\"]",
+    "query": "CaO-based catalysts"
+  },
+  {
+    "global_index": 48,
+    "first_row_number": 50,
+    "tag": "BaFeAl11O19",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 BaFeAl11O19 催化体系（化学式/英文 BaFeAl11O19） 的相关文献\", \"Environment catalysis\", \"N2O reduction\", \"BaFeAl11O19\"]",
+    "save_tags": "[\"BaFeAl11O19\"]",
+    "query": "BaFeAl11O19"
+  },
+  {
+    "global_index": 49,
+    "first_row_number": 51,
+    "tag": "Fe-ZSM-5",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Fe-ZSM-5 催化体系（化学式/英文 Fe-ZSM-5） 的相关文献\", \"Environment catalysis\", \"N2O reduction\", \"Fe-ZSM-5\"]",
+    "save_tags": "[\"Fe-ZSM-5\"]",
+    "query": "Fe-ZSM-5"
+  },
+  {
+    "global_index": 50,
+    "first_row_number": 52,
+    "tag": "Rh-ZSM-5",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Rh-ZSM-5 催化体系（化学式/英文 Rh-ZSM-5） 的相关文献\", \"Environment catalysis\", \"N2O reduction\", \"Rh-ZSM-5\"]",
+    "save_tags": "[\"Rh-ZSM-5\"]",
+    "query": "Rh-ZSM-5"
+  },
+  {
+    "global_index": 51,
+    "first_row_number": 53,
+    "tag": "Fe-MFI zeolites",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Fe-MFI zeolites 催化体系（化学式/英文 Fe-MFI zeolites） 的相关文献\", \"Environment catalysis\", \"N2O reduction\", \"Fe-MFI zeolites\"]",
+    "save_tags": "[\"Fe-MFI zeolites\"]",
+    "query": "Fe-MFI zeolites"
+  },
+  {
+    "global_index": 52,
+    "first_row_number": 55,
+    "tag": "Pt gauze",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 环境催化 领域 (即 Environment catalysis) 研究 一氧化二氮还原 (N2O reduction) 反应，涉及 Pt gauze 催化体系（化学式/英文 Pt gauze） 的相关文献\", \"Environment catalysis\", \"N2O reduction\", \"Pt gauze\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢氰酸生成 (formation of HCN) 反应，涉及 Pt gauze 催化体系（化学式/英文 Pt gauze） 的相关文献\", \"Nitrogen chemistry\", \"Formation of HCN\"]",
+    "save_tags": "[\"Pt gauze\"]",
+    "query": "Pt gauze"
+  },
+  {
+    "global_index": 53,
+    "first_row_number": 57,
+    "tag": "RWGS",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 5,
+    "query_contexts": "[\"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化钛 (TiO2) 催化体系（化学式/英文 Au/TiO2） 的相关文献\", \"RWGS\", \"Reverse Water–Gas Shift (RWGS)\", \"Au/TiO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Au/ZrO2） 的相关文献\", \"Au/ZrO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"Pt/CeO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化铈 (CeO2) 催化体系（化学式/英文 Au/CeO2） 的相关文献\", \"Au/CeO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 Gold and sodium on ZrO2 催化体系（化学式/英文 Gold and sodium on ZrO2） 的相关文献\", \"Gold and sodium on ZrO2\"]",
+    "save_tags": "[\"RWGS\"]",
+    "query": "RWGS"
+  },
+  {
+    "global_index": 54,
+    "first_row_number": 57,
+    "tag": "Reverse Water–Gas Shift (RWGS)",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 5,
+    "query_contexts": "[\"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化钛 (TiO2) 催化体系（化学式/英文 Au/TiO2） 的相关文献\", \"RWGS\", \"Reverse Water–Gas Shift (RWGS)\", \"Au/TiO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Au/ZrO2） 的相关文献\", \"Au/ZrO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"Pt/CeO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化铈 (CeO2) 催化体系（化学式/英文 Au/CeO2） 的相关文献\", \"Au/CeO2\", \"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 Gold and sodium on ZrO2 催化体系（化学式/英文 Gold and sodium on ZrO2） 的相关文献\", \"Gold and sodium on ZrO2\"]",
+    "save_tags": "[\"Reverse Water–Gas Shift (RWGS)\"]",
+    "query": "Reverse Water–Gas Shift (RWGS)"
+  },
+  {
+    "global_index": 55,
+    "first_row_number": 57,
+    "tag": "Au/TiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化钛 (TiO2) 催化体系（化学式/英文 Au/TiO2） 的相关文献\", \"RWGS\", \"Reverse Water–Gas Shift (RWGS)\", \"Au/TiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化钛 (TiO2) 催化体系（化学式/英文 Au/TiO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\"]",
+    "save_tags": "[\"Au/TiO2\"]",
+    "query": "Au/TiO2"
+  },
+  {
+    "global_index": 56,
+    "first_row_number": 58,
+    "tag": "Au/ZrO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Au/ZrO2） 的相关文献\", \"RWGS\", \"Reverse Water–Gas Shift (RWGS)\", \"Au/ZrO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Au/ZrO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\"]",
+    "save_tags": "[\"Au/ZrO2\"]",
+    "query": "Au/ZrO2"
+  },
+  {
+    "global_index": 57,
+    "first_row_number": 60,
+    "tag": "Au/CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 金 (Au)、二氧化铈 (CeO2) 催化体系（化学式/英文 Au/CeO2） 的相关文献\", \"RWGS\", \"Reverse Water–Gas Shift (RWGS)\", \"Au/CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化铈 (CeO2) 催化体系（化学式/英文 Au/CeO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\"]",
+    "save_tags": "[\"Au/CeO2\"]",
+    "query": "Au/CeO2"
+  },
+  {
+    "global_index": 58,
+    "first_row_number": 61,
+    "tag": "Gold and sodium on ZrO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 逆水煤气变换反应 (RWGS) 领域 (即 RWGS) 研究 逆水煤气变换反应 (Reverse Water–Gas Shift, RWGS) 反应，涉及 Gold and sodium on ZrO2 催化体系（化学式/英文 Gold and sodium on ZrO2） 的相关文献\", \"RWGS\", \"Reverse Water–Gas Shift (RWGS)\", \"Gold and sodium on ZrO2\"]",
+    "save_tags": "[\"Gold and sodium on ZrO2\"]",
+    "query": "Gold and sodium on ZrO2"
+  },
+  {
+    "global_index": 59,
+    "first_row_number": 62,
+    "tag": "(De)hydrogenation",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 28,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia-based catalysts 催化体系（化学式/英文 vanadia-based catalysts） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"vanadia-based catalysts\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZnOx species 催化体系（化学式/英文 ZnOx species） 的相关文献\", \"ZnOx species\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 五氧化二钒 (V2O5)、γ-Al2O3 催化体系（化学式/英文 V2O5/γ-Al2O3） 的相关文献\", \"V2O5/γ-Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia on ZrO2、二氧化硅 (SiO2) 催化体系（化学式/英文 vanadia on ZrO2/SiO2） 的相关文献\", \"vanadia on ZrO2/SiO2\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia on TiO2、二氧化锆 (ZrO2)、二氧化硅 (SiO2) 催化体系（化学式/英文 vanadia on TiO2/ZrO2/SiO2） 的相关文献\", \"vanadia on TiO2/ZrO2/SiO2\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、MCM-41 介孔硅 (MCM-41) 催化体系（化学式/英文 VOx/MCM-41） 的相关文献\", \"VOx/MCM-41\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、MCM-48 催化体系（化学式/英文 VOx/MCM-48） 的相关文献\", \"VOx/MCM-48\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、二氧化硅 (SiO2) 催化体系（化学式/英文 VOx/SiO2） 的相关文献\", \"VOx/SiO2\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、γ-Al2O3 催化体系（化学式/英文 VOx/γ-Al2O3） 的相关文献\", \"VOx/γ-Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 镁 (Mg)、镓 (Ga)、α-Al2O3 催化体系（化学式/英文 Mg-Ga/α-Al2O3） 的相关文献\", \"Mg-Ga/α-Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 钒 (V)、镓 (Ga)、α-Al2O3 催化体系（化学式/英文 V–Ga/α-Al2O3） 的相关文献\", \"V–Ga/α-Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Mn0.18V0.3Cr0.23W0.26Ox-Al2O3 催化体系（化学式/英文 Mn0.18V0.3Cr0.23W0.26Ox–Al2O3） 的相关文献\", \"Mn0.18V0.3Cr0.23W0.26Ox–Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZrP2O7 催化体系（化学式/英文 ZrP2O7） 的相关文献\", \"ZrP2O7\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 TiP2O7 催化体系（化学式/英文 TiP2O7） 的相关文献\", \"TiP2O7\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Na2O、CaO 催化体系（化学式/英文 Na2O/CaO） 的相关文献\", \"Na2O/CaO\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Sm2O3、CaO 催化体系（化学式/英文 Sm2O3/CaO） 的相关文献\", \"Sm2O3/CaO\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Sm2O3 催化体系（化学式/英文 Sm2O3） 的相关文献\", \"Sm2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZSM-22 zeolite 催化体系（化学式/英文 ZSM-22 zeolite） 的相关文献\", \"ZSM-22 zeolite\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 H-ZSM-5 分子筛 (H-ZSM-5) 催化体系（化学式/英文 H-ZSM-5） 的相关文献\", \"H-ZSM-5\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铂 (Pt)、C 催化体系（化学式/英文 Pt/C） 的相关文献\", \"Oxygenate dehydrogenation\", \"Pt/C\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铱 (Ir)、C 催化体系（化学式/英文 Ir/C） 的相关文献\", \"Ir/C\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铜 (Cu)、C 催化体系（化学式/英文 Cu/C） 的相关文献\", \"Cu/C\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 Polycrystalline silver 催化体系（化学式/英文 Polycrystalline silver） 的相关文献\", \"Polycrystalline silver\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 乙炔加氢 (ethyne hydrogenation) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Ethyne hydrogenation\", \"Pd/Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 丙烯醛加氢 (hydrogenation of acrolein) 反应，涉及 银 (Ag)、二氧化硅 (SiO2) 催化体系（化学式/英文 Ag/SiO2） 的相关文献\", \"Hydrogenation of acrolein\", \"Ag/SiO2\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 丙烯醛加氢 (hydrogenation of acrolein) 反应，涉及 Silver catalysts 催化体系（化学式/英文 Silver catalysts） 的相关文献\", \"Silver catalysts\"]",
+    "save_tags": "[\"(De)hydrogenation\"]",
+    "query": "(De)hydrogenation"
+  },
+  {
+    "global_index": 60,
+    "first_row_number": 62,
+    "tag": "Dehydrogenation of alkanes",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 21,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia-based catalysts 催化体系（化学式/英文 vanadia-based catalysts） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"vanadia-based catalysts\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZnOx species 催化体系（化学式/英文 ZnOx species） 的相关文献\", \"ZnOx species\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 五氧化二钒 (V2O5)、γ-Al2O3 催化体系（化学式/英文 V2O5/γ-Al2O3） 的相关文献\", \"V2O5/γ-Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia on ZrO2、二氧化硅 (SiO2) 催化体系（化学式/英文 vanadia on ZrO2/SiO2） 的相关文献\", \"vanadia on ZrO2/SiO2\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia on TiO2、二氧化锆 (ZrO2)、二氧化硅 (SiO2) 催化体系（化学式/英文 vanadia on TiO2/ZrO2/SiO2） 的相关文献\", \"vanadia on TiO2/ZrO2/SiO2\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、MCM-41 介孔硅 (MCM-41) 催化体系（化学式/英文 VOx/MCM-41） 的相关文献\", \"VOx/MCM-41\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、MCM-48 催化体系（化学式/英文 VOx/MCM-48） 的相关文献\", \"VOx/MCM-48\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、二氧化硅 (SiO2) 催化体系（化学式/英文 VOx/SiO2） 的相关文献\", \"VOx/SiO2\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、γ-Al2O3 催化体系（化学式/英文 VOx/γ-Al2O3） 的相关文献\", \"VOx/γ-Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 镁 (Mg)、镓 (Ga)、α-Al2O3 催化体系（化学式/英文 Mg-Ga/α-Al2O3） 的相关文献\", \"Mg-Ga/α-Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 钒 (V)、镓 (Ga)、α-Al2O3 催化体系（化学式/英文 V–Ga/α-Al2O3） 的相关文献\", \"V–Ga/α-Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Mn0.18V0.3Cr0.23W0.26Ox-Al2O3 催化体系（化学式/英文 Mn0.18V0.3Cr0.23W0.26Ox–Al2O3） 的相关文献\", \"Mn0.18V0.3Cr0.23W0.26Ox–Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZrP2O7 催化体系（化学式/英文 ZrP2O7） 的相关文献\", \"ZrP2O7\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 TiP2O7 催化体系（化学式/英文 TiP2O7） 的相关文献\", \"TiP2O7\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Na2O、CaO 催化体系（化学式/英文 Na2O/CaO） 的相关文献\", \"Na2O/CaO\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Sm2O3、CaO 催化体系（化学式/英文 Sm2O3/CaO） 的相关文献\", \"Sm2O3/CaO\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Sm2O3 催化体系（化学式/英文 Sm2O3） 的相关文献\", \"Sm2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZSM-22 zeolite 催化体系（化学式/英文 ZSM-22 zeolite） 的相关文献\", \"ZSM-22 zeolite\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 H-ZSM-5 分子筛 (H-ZSM-5) 催化体系（化学式/英文 H-ZSM-5） 的相关文献\", \"H-ZSM-5\"]",
+    "save_tags": "[\"Dehydrogenation of alkanes\"]",
+    "query": "Dehydrogenation of alkanes"
+  },
+  {
+    "global_index": 61,
+    "first_row_number": 62,
+    "tag": "vanadia-based catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia-based catalysts 催化体系（化学式/英文 vanadia-based catalysts） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"vanadia-based catalysts\"]",
+    "save_tags": "[\"vanadia-based catalysts\"]",
+    "query": "vanadia-based catalysts"
+  },
+  {
+    "global_index": 62,
+    "first_row_number": 63,
+    "tag": "ZnOx species",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZnOx species 催化体系（化学式/英文 ZnOx species） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"ZnOx species\"]",
+    "save_tags": "[\"ZnOx species\"]",
+    "query": "ZnOx species"
+  },
+  {
+    "global_index": 63,
+    "first_row_number": 64,
+    "tag": "V2O5/γ-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 五氧化二钒 (V2O5)、γ-Al2O3 催化体系（化学式/英文 V2O5/γ-Al2O3） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"V2O5/γ-Al2O3\"]",
+    "save_tags": "[\"V2O5/γ-Al2O3\"]",
+    "query": "V2O5/γ-Al2O3"
+  },
+  {
+    "global_index": 64,
+    "first_row_number": 65,
+    "tag": "vanadia on ZrO2/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia on ZrO2、二氧化硅 (SiO2) 催化体系（化学式/英文 vanadia on ZrO2/SiO2） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"vanadia on ZrO2/SiO2\"]",
+    "save_tags": "[\"vanadia on ZrO2/SiO2\"]",
+    "query": "vanadia on ZrO2/SiO2"
+  },
+  {
+    "global_index": 65,
+    "first_row_number": 66,
+    "tag": "vanadia on TiO2/ZrO2/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 vanadia on TiO2、二氧化锆 (ZrO2)、二氧化硅 (SiO2) 催化体系（化学式/英文 vanadia on TiO2/ZrO2/SiO2） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"vanadia on TiO2/ZrO2/SiO2\"]",
+    "save_tags": "[\"vanadia on TiO2/ZrO2/SiO2\"]",
+    "query": "vanadia on TiO2/ZrO2/SiO2"
+  },
+  {
+    "global_index": 66,
+    "first_row_number": 67,
+    "tag": "VOx/MCM-41",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、MCM-41 介孔硅 (MCM-41) 催化体系（化学式/英文 VOx/MCM-41） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"VOx/MCM-41\"]",
+    "save_tags": "[\"VOx/MCM-41\"]",
+    "query": "VOx/MCM-41"
+  },
+  {
+    "global_index": 67,
+    "first_row_number": 68,
+    "tag": "VOx/MCM-48",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、MCM-48 催化体系（化学式/英文 VOx/MCM-48） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"VOx/MCM-48\"]",
+    "save_tags": "[\"VOx/MCM-48\"]",
+    "query": "VOx/MCM-48"
+  },
+  {
+    "global_index": 68,
+    "first_row_number": 69,
+    "tag": "VOx/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、二氧化硅 (SiO2) 催化体系（化学式/英文 VOx/SiO2） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"VOx/SiO2\"]",
+    "save_tags": "[\"VOx/SiO2\"]",
+    "query": "VOx/SiO2"
+  },
+  {
+    "global_index": 69,
+    "first_row_number": 70,
+    "tag": "VOx/γ-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 VOx、γ-Al2O3 催化体系（化学式/英文 VOx/γ-Al2O3） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"VOx/γ-Al2O3\"]",
+    "save_tags": "[\"VOx/γ-Al2O3\"]",
+    "query": "VOx/γ-Al2O3"
+  },
+  {
+    "global_index": 70,
+    "first_row_number": 71,
+    "tag": "Mg-Ga/α-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 镁 (Mg)、镓 (Ga)、α-Al2O3 催化体系（化学式/英文 Mg-Ga/α-Al2O3） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"Mg-Ga/α-Al2O3\"]",
+    "save_tags": "[\"Mg-Ga/α-Al2O3\"]",
+    "query": "Mg-Ga/α-Al2O3"
+  },
+  {
+    "global_index": 71,
+    "first_row_number": 72,
+    "tag": "V–Ga/α-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 钒 (V)、镓 (Ga)、α-Al2O3 催化体系（化学式/英文 V–Ga/α-Al2O3） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"V–Ga/α-Al2O3\"]",
+    "save_tags": "[\"V–Ga/α-Al2O3\"]",
+    "query": "V–Ga/α-Al2O3"
+  },
+  {
+    "global_index": 72,
+    "first_row_number": 73,
+    "tag": "Mn0.18V0.3Cr0.23W0.26Ox–Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Mn0.18V0.3Cr0.23W0.26Ox-Al2O3 催化体系（化学式/英文 Mn0.18V0.3Cr0.23W0.26Ox–Al2O3） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"Mn0.18V0.3Cr0.23W0.26Ox–Al2O3\"]",
+    "save_tags": "[\"Mn0.18V0.3Cr0.23W0.26Ox–Al2O3\"]",
+    "query": "Mn0.18V0.3Cr0.23W0.26Ox–Al2O3"
+  },
+  {
+    "global_index": 73,
+    "first_row_number": 74,
+    "tag": "ZrP2O7",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZrP2O7 催化体系（化学式/英文 ZrP2O7） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"ZrP2O7\"]",
+    "save_tags": "[\"ZrP2O7\"]",
+    "query": "ZrP2O7"
+  },
+  {
+    "global_index": 74,
+    "first_row_number": 75,
+    "tag": "TiP2O7",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 TiP2O7 催化体系（化学式/英文 TiP2O7） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"TiP2O7\"]",
+    "save_tags": "[\"TiP2O7\"]",
+    "query": "TiP2O7"
+  },
+  {
+    "global_index": 75,
+    "first_row_number": 76,
+    "tag": "Na2O/CaO",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Na2O、CaO 催化体系（化学式/英文 Na2O/CaO） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"Na2O/CaO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Na2O、CaO 催化体系（化学式/英文 Na2O/CaO） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\"]",
+    "save_tags": "[\"Na2O/CaO\"]",
+    "query": "Na2O/CaO"
+  },
+  {
+    "global_index": 76,
+    "first_row_number": 77,
+    "tag": "Sm2O3/CaO",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Sm2O3、CaO 催化体系（化学式/英文 Sm2O3/CaO） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"Sm2O3/CaO\"]",
+    "save_tags": "[\"Sm2O3/CaO\"]",
+    "query": "Sm2O3/CaO"
+  },
+  {
+    "global_index": 77,
+    "first_row_number": 78,
+    "tag": "Sm2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 Sm2O3 催化体系（化学式/英文 Sm2O3） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"Sm2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Sm2O3 催化体系（化学式/英文 Sm2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"OCM--CH4\"]",
+    "save_tags": "[\"Sm2O3\"]",
+    "query": "Sm2O3"
+  },
+  {
+    "global_index": 78,
+    "first_row_number": 80,
+    "tag": "ZSM-22 zeolite",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 ZSM-22 zeolite 催化体系（化学式/英文 ZSM-22 zeolite） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"ZSM-22 zeolite\"]",
+    "save_tags": "[\"ZSM-22 zeolite\"]",
+    "query": "ZSM-22 zeolite"
+  },
+  {
+    "global_index": 79,
+    "first_row_number": 82,
+    "tag": "H-ZSM-5",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 烷烃脱氢 (dehydrogenation of alkanes) 反应，涉及 H-ZSM-5 分子筛 (H-ZSM-5) 催化体系（化学式/英文 H-ZSM-5） 的相关文献\", \"(De)hydrogenation\", \"Dehydrogenation of alkanes\", \"H-ZSM-5\"]",
+    "save_tags": "[\"H-ZSM-5\"]",
+    "query": "H-ZSM-5"
+  },
+  {
+    "global_index": 80,
+    "first_row_number": 83,
+    "tag": "Oxygenate dehydrogenation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 4,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铂 (Pt)、C 催化体系（化学式/英文 Pt/C） 的相关文献\", \"(De)hydrogenation\", \"Oxygenate dehydrogenation\", \"Pt/C\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铱 (Ir)、C 催化体系（化学式/英文 Ir/C） 的相关文献\", \"Ir/C\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铜 (Cu)、C 催化体系（化学式/英文 Cu/C） 的相关文献\", \"Cu/C\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 Polycrystalline silver 催化体系（化学式/英文 Polycrystalline silver） 的相关文献\", \"Polycrystalline silver\"]",
+    "save_tags": "[\"Oxygenate dehydrogenation\"]",
+    "query": "Oxygenate dehydrogenation"
+  },
+  {
+    "global_index": 81,
+    "first_row_number": 83,
+    "tag": "Pt/C",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铂 (Pt)、C 催化体系（化学式/英文 Pt/C） 的相关文献\", \"(De)hydrogenation\", \"Oxygenate dehydrogenation\", \"Pt/C\"]",
+    "save_tags": "[\"Pt/C\"]",
+    "query": "Pt/C"
+  },
+  {
+    "global_index": 82,
+    "first_row_number": 84,
+    "tag": "Ir/C",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铱 (Ir)、C 催化体系（化学式/英文 Ir/C） 的相关文献\", \"(De)hydrogenation\", \"Oxygenate dehydrogenation\", \"Ir/C\"]",
+    "save_tags": "[\"Ir/C\"]",
+    "query": "Ir/C"
+  },
+  {
+    "global_index": 83,
+    "first_row_number": 85,
+    "tag": "Cu/C",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 铜 (Cu)、C 催化体系（化学式/英文 Cu/C） 的相关文献\", \"(De)hydrogenation\", \"Oxygenate dehydrogenation\", \"Cu/C\"]",
+    "save_tags": "[\"Cu/C\"]",
+    "query": "Cu/C"
+  },
+  {
+    "global_index": 84,
+    "first_row_number": 86,
+    "tag": "Polycrystalline silver",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 含氧化合物脱氢 (oxygenate dehydrogenation) 反应，涉及 Polycrystalline silver 催化体系（化学式/英文 Polycrystalline silver） 的相关文献\", \"(De)hydrogenation\", \"Oxygenate dehydrogenation\", \"Polycrystalline silver\"]",
+    "save_tags": "[\"Polycrystalline silver\"]",
+    "query": "Polycrystalline silver"
+  },
+  {
+    "global_index": 85,
+    "first_row_number": 87,
+    "tag": "Ethyne hydrogenation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 乙炔加氢 (ethyne hydrogenation) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"(De)hydrogenation\", \"Ethyne hydrogenation\", \"Pd/Al2O3\"]",
+    "save_tags": "[\"Ethyne hydrogenation\"]",
+    "query": "Ethyne hydrogenation"
+  },
+  {
+    "global_index": 86,
+    "first_row_number": 88,
+    "tag": "Hydrogenation of acrolein",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 丙烯醛加氢 (hydrogenation of acrolein) 反应，涉及 银 (Ag)、二氧化硅 (SiO2) 催化体系（化学式/英文 Ag/SiO2） 的相关文献\", \"(De)hydrogenation\", \"Hydrogenation of acrolein\", \"Ag/SiO2\", \"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 丙烯醛加氢 (hydrogenation of acrolein) 反应，涉及 Silver catalysts 催化体系（化学式/英文 Silver catalysts） 的相关文献\", \"Silver catalysts\"]",
+    "save_tags": "[\"Hydrogenation of acrolein\"]",
+    "query": "Hydrogenation of acrolein"
+  },
+  {
+    "global_index": 87,
+    "first_row_number": 88,
+    "tag": "Ag/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 丙烯醛加氢 (hydrogenation of acrolein) 反应，涉及 银 (Ag)、二氧化硅 (SiO2) 催化体系（化学式/英文 Ag/SiO2） 的相关文献\", \"(De)hydrogenation\", \"Hydrogenation of acrolein\", \"Ag/SiO2\"]",
+    "save_tags": "[\"Ag/SiO2\"]",
+    "query": "Ag/SiO2"
+  },
+  {
+    "global_index": 88,
+    "first_row_number": 89,
+    "tag": "Silver catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 （脱）氢化 领域 (即 (De)hydrogenation) 研究 丙烯醛加氢 (hydrogenation of acrolein) 反应，涉及 Silver catalysts 催化体系（化学式/英文 Silver catalysts） 的相关文献\", \"(De)hydrogenation\", \"Hydrogenation of acrolein\", \"Silver catalysts\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 Silver catalysts 催化体系（化学式/英文 Silver catalysts） 的相关文献\", \"Nitrogen chemistry\", \"Activation of dihydrogen\"]",
+    "save_tags": "[\"Silver catalysts\"]",
+    "query": "Silver catalysts"
+  },
+  {
+    "global_index": 89,
+    "first_row_number": 90,
+    "tag": "Surface chemistry",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 23,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、Mg(Al)Ox 催化体系（化学式/英文 Pt/Mg(Al)Ox） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"Pt/Mg(Al)Ox\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2)、γ-Al2O3 催化体系（化学式/英文 CuO–CeO2/γ-Al2O3） 的相关文献\", \"CuO–CeO2/γ-Al2O3\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 Nanoporous Au 催化体系（化学式/英文 Nanoporous Au） 的相关文献\", \"Nanoporous Au\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 BIMEVOX membrane 催化体系（化学式/英文 BIMEVOX membrane） 的相关文献\", \"BIMEVOX membrane\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt-Rh/CeO2） 的相关文献\", \"Pt-Rh/CeO2\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 Ce-Pr oxides 催化体系（化学式/英文 Ce–Pr oxides） 的相关文献\", \"Ce–Pr oxides\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、铈锆复合氧化物 (CeO2-ZrO2) 催化体系（化学式/英文 Pt/CeO2-ZrO2） 的相关文献\", \"Pt/CeO2-ZrO2\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气吸附 (H2 adsorption) 反应，涉及 铂 (Pt)、铑 (Rh)、ceria 催化体系（化学式/英文 Pt-Rh/ceria） 的相关文献\", \"H2 adsorption\", \"Pt-Rh/ceria\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气吸附 (H2 adsorption) 反应，涉及 Au catalysts 催化体系（化学式/英文 Au catalysts） 的相关文献\", \"Au catalysts\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气和一氧化碳吸附 (H2 and CO adsorption) 反应，涉及 钴 (Co)、二氧化硅 (SiO2) 催化体系（化学式/英文 Co/SiO2） 的相关文献\", \"H2 and CO adsorption\", \"Co/SiO2\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 铂 (Pt)、Mo2C nanotube 催化体系（化学式/英文 Pt/Mo2C nanotube） 的相关文献\", \"CO adsorption\", \"Pt/Mo2C nanotube\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 金 (Au)、二氧化硅 (SiO2) 催化体系（化学式/英文 Au/SiO2） 的相关文献\", \"Au/SiO2\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 Ag-doped catalysts 催化体系（化学式/英文 Ag-doped catalysts） 的相关文献\", \"Ag-doped catalysts\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 NaX zeolites 催化体系（化学式/英文 NaX zeolites） 的相关文献\", \"NaX zeolites\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 钯 (Pd) 催化体系（化学式/英文 Pd） 的相关文献\", \"Pd\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 金 (Au)、Ti(OH)4* 催化体系（化学式/英文 Au/Ti(OH)4*） 的相关文献\", \"Au/Ti(OH)4*\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 银 (Ag)、MnOx 催化体系（化学式/英文 Ag/MnOx） 的相关文献\", \"Ag/MnOx\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 γ-Al2O3 催化体系（化学式/英文 γ-Al2O3） 的相关文献\", \"γ-Al2O3\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 C4 烃吸附 (adsorption of C4-hydrocarbons) 反应，涉及 γ-Al2O3 催化体系（化学式/英文 γ-Al2O3） 的相关文献\", \"Adsorption of C4-hydrocarbons\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 金属有机框架 Co-MOF 的合成 (synthesis of Co-MOF) 反应，涉及 Co-MOF 催化体系（化学式/英文 Co-MOF） 的相关文献\", \"Synthesis of Co-MOF\", \"Co-MOF\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 正丁烷吸附 (sorption of n-butane) 反应，涉及 Sulfated zirconia 催化体系（化学式/英文 Sulfated zirconia） 的相关文献\", \"Sorption of n-butane\", \"Sulfated zirconia\"]",
+    "save_tags": "[\"Surface chemistry\"]",
+    "query": "Surface chemistry"
+  },
+  {
+    "global_index": 90,
+    "first_row_number": 90,
+    "tag": "Surface oxygen species",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 9,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、Mg(Al)Ox 催化体系（化学式/英文 Pt/Mg(Al)Ox） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"Pt/Mg(Al)Ox\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2)、γ-Al2O3 催化体系（化学式/英文 CuO–CeO2/γ-Al2O3） 的相关文献\", \"CuO–CeO2/γ-Al2O3\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 Nanoporous Au 催化体系（化学式/英文 Nanoporous Au） 的相关文献\", \"Nanoporous Au\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 BIMEVOX membrane 催化体系（化学式/英文 BIMEVOX membrane） 的相关文献\", \"BIMEVOX membrane\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt-Rh/CeO2） 的相关文献\", \"Pt-Rh/CeO2\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 Ce-Pr oxides 催化体系（化学式/英文 Ce–Pr oxides） 的相关文献\", \"Ce–Pr oxides\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、铈锆复合氧化物 (CeO2-ZrO2) 催化体系（化学式/英文 Pt/CeO2-ZrO2） 的相关文献\", \"Pt/CeO2-ZrO2\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\"]",
+    "save_tags": "[\"Surface oxygen species\"]",
+    "query": "Surface oxygen species"
+  },
+  {
+    "global_index": 91,
+    "first_row_number": 90,
+    "tag": "Pt/Mg(Al)Ox",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、Mg(Al)Ox 催化体系（化学式/英文 Pt/Mg(Al)Ox） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"Pt/Mg(Al)Ox\"]",
+    "save_tags": "[\"Pt/Mg(Al)Ox\"]",
+    "query": "Pt/Mg(Al)Ox"
+  },
+  {
+    "global_index": 92,
+    "first_row_number": 92,
+    "tag": "CuO–CeO2/γ-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2)、γ-Al2O3 催化体系（化学式/英文 CuO–CeO2/γ-Al2O3） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"CuO–CeO2/γ-Al2O3\"]",
+    "save_tags": "[\"CuO–CeO2/γ-Al2O3\"]",
+    "query": "CuO–CeO2/γ-Al2O3"
+  },
+  {
+    "global_index": 93,
+    "first_row_number": 93,
+    "tag": "Nanoporous Au",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 Nanoporous Au 催化体系（化学式/英文 Nanoporous Au） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"Nanoporous Au\"]",
+    "save_tags": "[\"Nanoporous Au\"]",
+    "query": "Nanoporous Au"
+  },
+  {
+    "global_index": 94,
+    "first_row_number": 94,
+    "tag": "BIMEVOX membrane",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 BIMEVOX membrane 催化体系（化学式/英文 BIMEVOX membrane） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"BIMEVOX membrane\"]",
+    "save_tags": "[\"BIMEVOX membrane\"]",
+    "query": "BIMEVOX membrane"
+  },
+  {
+    "global_index": 95,
+    "first_row_number": 95,
+    "tag": "Pt-Rh/CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt-Rh/CeO2） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"Pt-Rh/CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt-Rh/CeO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\"]",
+    "save_tags": "[\"Pt-Rh/CeO2\"]",
+    "query": "Pt-Rh/CeO2"
+  },
+  {
+    "global_index": 96,
+    "first_row_number": 96,
+    "tag": "Ce–Pr oxides",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 Ce-Pr oxides 催化体系（化学式/英文 Ce–Pr oxides） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"Ce–Pr oxides\"]",
+    "save_tags": "[\"Ce–Pr oxides\"]",
+    "query": "Ce–Pr oxides"
+  },
+  {
+    "global_index": 97,
+    "first_row_number": 97,
+    "tag": "Pt/CeO2-ZrO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 表面氧物种 (surface oxygen species) 反应，涉及 铂 (Pt)、铈锆复合氧化物 (CeO2-ZrO2) 催化体系（化学式/英文 Pt/CeO2-ZrO2） 的相关文献\", \"Surface chemistry\", \"Surface oxygen species\", \"Pt/CeO2-ZrO2\"]",
+    "save_tags": "[\"Pt/CeO2-ZrO2\"]",
+    "query": "Pt/CeO2-ZrO2"
+  },
+  {
+    "global_index": 98,
+    "first_row_number": 99,
+    "tag": "H2 adsorption",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气吸附 (H2 adsorption) 反应，涉及 铂 (Pt)、铑 (Rh)、ceria 催化体系（化学式/英文 Pt-Rh/ceria） 的相关文献\", \"Surface chemistry\", \"H2 adsorption\", \"Pt-Rh/ceria\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气吸附 (H2 adsorption) 反应，涉及 Au catalysts 催化体系（化学式/英文 Au catalysts） 的相关文献\", \"Au catalysts\"]",
+    "save_tags": "[\"H2 adsorption\"]",
+    "query": "H2 adsorption"
+  },
+  {
+    "global_index": 99,
+    "first_row_number": 99,
+    "tag": "Pt-Rh/ceria",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气吸附 (H2 adsorption) 反应，涉及 铂 (Pt)、铑 (Rh)、ceria 催化体系（化学式/英文 Pt-Rh/ceria） 的相关文献\", \"Surface chemistry\", \"H2 adsorption\", \"Pt-Rh/ceria\"]",
+    "save_tags": "[\"Pt-Rh/ceria\"]",
+    "query": "Pt-Rh/ceria"
+  },
+  {
+    "global_index": 100,
+    "first_row_number": 100,
+    "tag": "Au catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气吸附 (H2 adsorption) 反应，涉及 Au catalysts 催化体系（化学式/英文 Au catalysts） 的相关文献\", \"Surface chemistry\", \"H2 adsorption\", \"Au catalysts\"]",
+    "save_tags": "[\"Au catalysts\"]",
+    "query": "Au catalysts"
+  },
+  {
+    "global_index": 101,
+    "first_row_number": 101,
+    "tag": "H2 and CO adsorption",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气和一氧化碳吸附 (H2 and CO adsorption) 反应，涉及 钴 (Co)、二氧化硅 (SiO2) 催化体系（化学式/英文 Co/SiO2） 的相关文献\", \"Surface chemistry\", \"H2 and CO adsorption\", \"Co/SiO2\"]",
+    "save_tags": "[\"H2 and CO adsorption\"]",
+    "query": "H2 and CO adsorption"
+  },
+  {
+    "global_index": 102,
+    "first_row_number": 101,
+    "tag": "Co/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 氢气和一氧化碳吸附 (H2 and CO adsorption) 反应，涉及 钴 (Co)、二氧化硅 (SiO2) 催化体系（化学式/英文 Co/SiO2） 的相关文献\", \"Surface chemistry\", \"H2 and CO adsorption\", \"Co/SiO2\"]",
+    "save_tags": "[\"Co/SiO2\"]",
+    "query": "Co/SiO2"
+  },
+  {
+    "global_index": 103,
+    "first_row_number": 102,
+    "tag": "CO adsorption",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 8,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 铂 (Pt)、Mo2C nanotube 催化体系（化学式/英文 Pt/Mo2C nanotube） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"Pt/Mo2C nanotube\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 金 (Au)、二氧化硅 (SiO2) 催化体系（化学式/英文 Au/SiO2） 的相关文献\", \"Au/SiO2\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 Ag-doped catalysts 催化体系（化学式/英文 Ag-doped catalysts） 的相关文献\", \"Ag-doped catalysts\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 NaX zeolites 催化体系（化学式/英文 NaX zeolites） 的相关文献\", \"NaX zeolites\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 钯 (Pd) 催化体系（化学式/英文 Pd） 的相关文献\", \"Pd\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 金 (Au)、Ti(OH)4* 催化体系（化学式/英文 Au/Ti(OH)4*） 的相关文献\", \"Au/Ti(OH)4*\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 银 (Ag)、MnOx 催化体系（化学式/英文 Ag/MnOx） 的相关文献\", \"Ag/MnOx\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 γ-Al2O3 催化体系（化学式/英文 γ-Al2O3） 的相关文献\", \"γ-Al2O3\"]",
+    "save_tags": "[\"CO adsorption\"]",
+    "query": "CO adsorption"
+  },
+  {
+    "global_index": 104,
+    "first_row_number": 102,
+    "tag": "Pt/Mo2C nanotube",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 铂 (Pt)、Mo2C nanotube 催化体系（化学式/英文 Pt/Mo2C nanotube） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"Pt/Mo2C nanotube\"]",
+    "save_tags": "[\"Pt/Mo2C nanotube\"]",
+    "query": "Pt/Mo2C nanotube"
+  },
+  {
+    "global_index": 105,
+    "first_row_number": 103,
+    "tag": "Au/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 金 (Au)、二氧化硅 (SiO2) 催化体系（化学式/英文 Au/SiO2） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"Au/SiO2\"]",
+    "save_tags": "[\"Au/SiO2\"]",
+    "query": "Au/SiO2"
+  },
+  {
+    "global_index": 106,
+    "first_row_number": 104,
+    "tag": "Ag-doped catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 Ag-doped catalysts 催化体系（化学式/英文 Ag-doped catalysts） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"Ag-doped catalysts\"]",
+    "save_tags": "[\"Ag-doped catalysts\"]",
+    "query": "Ag-doped catalysts"
+  },
+  {
+    "global_index": 107,
+    "first_row_number": 105,
+    "tag": "NaX zeolites",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 NaX zeolites 催化体系（化学式/英文 NaX zeolites） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"NaX zeolites\"]",
+    "save_tags": "[\"NaX zeolites\"]",
+    "query": "NaX zeolites"
+  },
+  {
+    "global_index": 108,
+    "first_row_number": 106,
+    "tag": "Pd",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 钯 (Pd) 催化体系（化学式/英文 Pd） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"Pd\"]",
+    "save_tags": "[\"Pd\"]",
+    "query": "Pd"
+  },
+  {
+    "global_index": 109,
+    "first_row_number": 107,
+    "tag": "Au/Ti(OH)4*",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 金 (Au)、Ti(OH)4* 催化体系（化学式/英文 Au/Ti(OH)4*） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"Au/Ti(OH)4*\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)4* 催化体系（化学式/英文 Au/Ti(OH)4*） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\"]",
+    "save_tags": "[\"Au/Ti(OH)4*\"]",
+    "query": "Au/Ti(OH)4*"
+  },
+  {
+    "global_index": 110,
+    "first_row_number": 108,
+    "tag": "Ag/MnOx",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 银 (Ag)、MnOx 催化体系（化学式/英文 Ag/MnOx） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"Ag/MnOx\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 银 (Ag)、MnOx 催化体系（化学式/英文 Ag/MnOx） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\"]",
+    "save_tags": "[\"Ag/MnOx\"]",
+    "query": "Ag/MnOx"
+  },
+  {
+    "global_index": 111,
+    "first_row_number": 109,
+    "tag": "γ-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 一氧化碳吸附 (CO adsorption) 反应，涉及 γ-Al2O3 催化体系（化学式/英文 γ-Al2O3） 的相关文献\", \"Surface chemistry\", \"CO adsorption\", \"γ-Al2O3\", \"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 C4 烃吸附 (adsorption of C4-hydrocarbons) 反应，涉及 γ-Al2O3 催化体系（化学式/英文 γ-Al2O3） 的相关文献\", \"Adsorption of C4-hydrocarbons\"]",
+    "save_tags": "[\"γ-Al2O3\"]",
+    "query": "γ-Al2O3"
+  },
+  {
+    "global_index": 112,
+    "first_row_number": 110,
+    "tag": "Adsorption of C4-hydrocarbons",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 C4 烃吸附 (adsorption of C4-hydrocarbons) 反应，涉及 γ-Al2O3 催化体系（化学式/英文 γ-Al2O3） 的相关文献\", \"Surface chemistry\", \"Adsorption of C4-hydrocarbons\", \"γ-Al2O3\"]",
+    "save_tags": "[\"Adsorption of C4-hydrocarbons\"]",
+    "query": "Adsorption of C4-hydrocarbons"
+  },
+  {
+    "global_index": 113,
+    "first_row_number": 111,
+    "tag": "Synthesis of Co-MOF",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 金属有机框架 Co-MOF 的合成 (synthesis of Co-MOF) 反应，涉及 Co-MOF 催化体系（化学式/英文 Co-MOF） 的相关文献\", \"Surface chemistry\", \"Synthesis of Co-MOF\", \"Co-MOF\"]",
+    "save_tags": "[\"Synthesis of Co-MOF\"]",
+    "query": "Synthesis of Co-MOF"
+  },
+  {
+    "global_index": 114,
+    "first_row_number": 111,
+    "tag": "Co-MOF",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 金属有机框架 Co-MOF 的合成 (synthesis of Co-MOF) 反应，涉及 Co-MOF 催化体系（化学式/英文 Co-MOF） 的相关文献\", \"Surface chemistry\", \"Synthesis of Co-MOF\", \"Co-MOF\"]",
+    "save_tags": "[\"Co-MOF\"]",
+    "query": "Co-MOF"
+  },
+  {
+    "global_index": 115,
+    "first_row_number": 112,
+    "tag": "Sorption of n-butane",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 正丁烷吸附 (sorption of n-butane) 反应，涉及 Sulfated zirconia 催化体系（化学式/英文 Sulfated zirconia） 的相关文献\", \"Surface chemistry\", \"Sorption of n-butane\", \"Sulfated zirconia\"]",
+    "save_tags": "[\"Sorption of n-butane\"]",
+    "query": "Sorption of n-butane"
+  },
+  {
+    "global_index": 116,
+    "first_row_number": 112,
+    "tag": "Sulfated zirconia",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 表面化学 领域 (即 Surface chemistry) 研究 正丁烷吸附 (sorption of n-butane) 反应，涉及 Sulfated zirconia 催化体系（化学式/英文 Sulfated zirconia） 的相关文献\", \"Surface chemistry\", \"Sorption of n-butane\", \"Sulfated zirconia\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 异构化 (isomerization) 反应，涉及 Sulfated zirconia 催化体系（化学式/英文 Sulfated zirconia） 的相关文献\", \"Refining chemistry\", \"Isomerization\"]",
+    "save_tags": "[\"Sulfated zirconia\"]",
+    "query": "Sulfated zirconia"
+  },
+  {
+    "global_index": 117,
+    "first_row_number": 113,
+    "tag": "Methane/CO2/CO/C1 chemistry",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 57,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 镍 (Ni) 催化体系（化学式/英文 Ni） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Ni\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 钌 (Ru)、氧化铝 (Al2O3) 催化体系（化学式/英文 Ru/Al2O3） 的相关文献\", \"Ru/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 钌 (Ru)、zeolite 催化体系（化学式/英文 Ru/zeolite） 的相关文献\", \"Ru/zeolite\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Fe-based catalysts 催化体系（化学式/英文 Fe-based catalysts） 的相关文献\", \"Fe-based catalysts\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Bulk Fe2O3 催化体系（化学式/英文 Bulk Fe2O3） 的相关文献\", \"Bulk Fe2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 金 (Au)、氧化锌 (ZnO) 催化体系（化学式/英文 Au/ZnO） 的相关文献\", \"Au/ZnO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Cs-Au、二氧化硅 (SiO2) 催化体系（化学式/英文 Cs-Au/SiO2） 的相关文献\", \"Cs-Au/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 Fe-based catalysts 催化体系（化学式/英文 Fe-based catalysts） 的相关文献\", \"CO2 hydrogenation\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 Cs-Au、二氧化硅 (SiO2) 催化体系（化学式/英文 Cs-Au/SiO2） 的相关文献\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 锰 (Mn)、Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Mn/Na2WO4/SiO2） 的相关文献\", \"Mn/Na2WO4/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 M2WO4、SiO2 (M=Na 催化体系（化学式/英文 M2WO4/SiO2 (M=Na） 的相关文献\", \"OCM--CH4\", \"M2WO4/SiO2 (M=Na\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Mn-Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Mn-Na2WO4/SiO2） 的相关文献\", \"Mn-Na2WO4/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Na2WO4/SiO2） 的相关文献\", \"Na2WO4/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Lanthana catalysts 催化体系（化学式/英文 Lanthana catalysts） 的相关文献\", \"Lanthana catalysts\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 氧化镁 (MgO) 催化体系（化学式/英文 MgO） 的相关文献\", \"MgO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Sm2O3 催化体系（化学式/英文 Sm2O3） 的相关文献\", \"Sm2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Au single crystal catalysts 催化体系（化学式/英文 Au single crystal catalysts） 的相关文献\", \"Methane oxidation\", \"Au single crystal catalysts\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Ba、Sr、Sm2O3 催化体系（化学式/英文 Ba/Sr/Sm2O3） 的相关文献\", \"Ba/Sr/Sm2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Na2O、CaO 催化体系（化学式/英文 Na2O/CaO） 的相关文献\", \"Na2O/CaO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 钯 (Pd)、γ-Al2O3 催化体系（化学式/英文 Pd/γ-Al2O3） 的相关文献\", \"Pd/γ-Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 氧化镍 (NiO)、氧化铝 (Al2O3) 催化体系（化学式/英文 NiO/Al2O3） 的相关文献\", \"NiO/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 铂 (Pt)、CeZrO2 催化体系（化学式/英文 Pt/CeZrO2） 的相关文献\", \"Pt/CeZrO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 五氧化二钒 (V2O5)、二氧化硅 (SiO2) 催化体系（化学式/英文 V2O5/SiO2） 的相关文献\", \"V2O5/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 铑 (Rh)、γ-Al2O3 催化体系（化学式/英文 Rh/γ-Al2O3） 的相关文献\", \"Rh/γ-Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 MgFexAl2−xO4 催化体系（化学式/英文 MgFexAl2−xO4） 的相关文献\", \"Methane Reforming\", \"MgFexAl2−xO4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷干重整 (methane dry reforming) 反应，涉及 铁 (Fe)、镍 (Ni)、MgAl2O4 催化体系（化学式/英文 Fe–Ni/ MgAl2O4） 的相关文献\", \"Methane dry reforming\", \"Fe–Ni/ MgAl2O4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+、4+) 催化体系（化学式/英文 Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)） 的相关文献\", \"Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Pt/ZrO2） 的相关文献\", \"Pt/ZrO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、二氧化硅 (SiO2) 催化体系（化学式/英文 Pt/SiO2） 的相关文献\", \"Pt/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt) 催化体系（化学式/英文 Pt） 的相关文献\", \"Pt\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Pd/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化钛 (TiO2) 催化体系（化学式/英文 Au/TiO2） 的相关文献\", \"CO oxidation\", \"Au/TiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2) 催化体系（化学式/英文 CuO–CeO2） 的相关文献\", \"CuO–CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 钯 (Pd)、PdO 催化体系（化学式/英文 Pd/PdO） 的相关文献\", \"Pd/PdO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、MgAl2O4 催化体系（化学式/英文 Pt/MgAl2O4） 的相关文献\", \"Pt/MgAl2O4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 二氧化钌 (RuO2) 催化体系（化学式/英文 RuO2） 的相关文献\", \"RuO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 银 (Ag)、MnOx 催化体系（化学式/英文 Ag/MnOx） 的相关文献\", \"Ag/MnOx\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 CuMnOx 催化体系（化学式/英文 CuMnOx） 的相关文献\", \"CuMnOx\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、CuMnOx 催化体系（化学式/英文 Au/CuMnOx） 的相关文献\", \"Au/CuMnOx\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、氧化铝 (Al2O3) 催化体系（化学式/英文 Au/Al2O3） 的相关文献\", \"Au/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、氧化锌 (ZnO) 催化体系（化学式/英文 Au/ZnO） 的相关文献\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Au/ZrO2） 的相关文献\", \"Au/ZrO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"Pt/CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)*4 催化体系（化学式/英文 Au/Ti(OH)*4） 的相关文献\", \"Au/Ti(OH)*4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Fe(OH)*3 催化体系（化学式/英文 Au/Fe(OH)*3） 的相关文献\", \"Au/Fe(OH)*3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)4 催化体系（化学式/英文 Au/Ti(OH)4） 的相关文献\", \"Au/Ti(OH)4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化铈 (CeO2) 催化体系（化学式/英文 Au/CeO2） 的相关文献\", \"Au/CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt-Rh/CeO2） 的相关文献\", \"Pt-Rh/CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 La1-xSrxFe(Pd)O3±δ perovskites 催化体系（化学式/英文 La1-xSrxFe(Pd)O3±δ perovskites） 的相关文献\", \"La1-xSrxFe(Pd)O3±δ perovskites\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 supported Ru catalysts （MgO and SiO2） 催化体系（化学式/英文 supported Ru catalysts （MgO and SiO2）） 的相关文献\", \"supported Ru catalysts （MgO and SiO2）\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、三氧化二铁 (Fe2O3) 催化体系（化学式/英文 Au/Fe2O3） 的相关文献\", \"Au/Fe2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)4* 催化体系（化学式/英文 Au/Ti(OH)4*） 的相关文献\", \"Au/Ti(OH)4*\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲酰基 (CHO) 的形成 (formation of CHO) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Formation of CHO\"]",
+    "save_tags": "[\"Methane/CO2/CO/C1 chemistry\"]",
+    "query": "Methane/CO2/CO/C1 chemistry"
+  },
+  {
+    "global_index": 118,
+    "first_row_number": 113,
+    "tag": "CO2 methanation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 7,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 镍 (Ni) 催化体系（化学式/英文 Ni） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Ni\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 钌 (Ru)、氧化铝 (Al2O3) 催化体系（化学式/英文 Ru/Al2O3） 的相关文献\", \"Ru/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 钌 (Ru)、zeolite 催化体系（化学式/英文 Ru/zeolite） 的相关文献\", \"Ru/zeolite\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Fe-based catalysts 催化体系（化学式/英文 Fe-based catalysts） 的相关文献\", \"Fe-based catalysts\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Bulk Fe2O3 催化体系（化学式/英文 Bulk Fe2O3） 的相关文献\", \"Bulk Fe2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 金 (Au)、氧化锌 (ZnO) 催化体系（化学式/英文 Au/ZnO） 的相关文献\", \"Au/ZnO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Cs-Au、二氧化硅 (SiO2) 催化体系（化学式/英文 Cs-Au/SiO2） 的相关文献\", \"Cs-Au/SiO2\"]",
+    "save_tags": "[\"CO2 methanation\"]",
+    "query": "CO2 methanation"
+  },
+  {
+    "global_index": 119,
+    "first_row_number": 113,
+    "tag": "Ni",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 镍 (Ni) 催化体系（化学式/英文 Ni） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Ni\"]",
+    "save_tags": "[\"Ni\"]",
+    "query": "Ni"
+  },
+  {
+    "global_index": 120,
+    "first_row_number": 114,
+    "tag": "Ru/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 钌 (Ru)、氧化铝 (Al2O3) 催化体系（化学式/英文 Ru/Al2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Ru/Al2O3\"]",
+    "save_tags": "[\"Ru/Al2O3\"]",
+    "query": "Ru/Al2O3"
+  },
+  {
+    "global_index": 121,
+    "first_row_number": 115,
+    "tag": "Ru/zeolite",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 钌 (Ru)、zeolite 催化体系（化学式/英文 Ru/zeolite） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Ru/zeolite\"]",
+    "save_tags": "[\"Ru/zeolite\"]",
+    "query": "Ru/zeolite"
+  },
+  {
+    "global_index": 122,
+    "first_row_number": 116,
+    "tag": "Fe-based catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Fe-based catalysts 催化体系（化学式/英文 Fe-based catalysts） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Fe-based catalysts\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 Fe-based catalysts 催化体系（化学式/英文 Fe-based catalysts） 的相关文献\", \"CO2 hydrogenation\"]",
+    "save_tags": "[\"Fe-based catalysts\"]",
+    "query": "Fe-based catalysts"
+  },
+  {
+    "global_index": 123,
+    "first_row_number": 117,
+    "tag": "Bulk Fe2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Bulk Fe2O3 催化体系（化学式/英文 Bulk Fe2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Bulk Fe2O3\"]",
+    "save_tags": "[\"Bulk Fe2O3\"]",
+    "query": "Bulk Fe2O3"
+  },
+  {
+    "global_index": 124,
+    "first_row_number": 118,
+    "tag": "Au/ZnO",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 金 (Au)、氧化锌 (ZnO) 催化体系（化学式/英文 Au/ZnO） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Au/ZnO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、氧化锌 (ZnO) 催化体系（化学式/英文 Au/ZnO） 的相关文献\", \"CO oxidation\"]",
+    "save_tags": "[\"Au/ZnO\"]",
+    "query": "Au/ZnO"
+  },
+  {
+    "global_index": 125,
+    "first_row_number": 119,
+    "tag": "Cs-Au/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳甲烷化 (CO2 methanation) 反应，涉及 Cs-Au、二氧化硅 (SiO2) 催化体系（化学式/英文 Cs-Au/SiO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 methanation\", \"Cs-Au/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 Cs-Au、二氧化硅 (SiO2) 催化体系（化学式/英文 Cs-Au/SiO2） 的相关文献\", \"CO2 hydrogenation\"]",
+    "save_tags": "[\"Cs-Au/SiO2\"]",
+    "query": "Cs-Au/SiO2"
+  },
+  {
+    "global_index": 126,
+    "first_row_number": 120,
+    "tag": "CO2 hydrogenation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 Fe-based catalysts 催化体系（化学式/英文 Fe-based catalysts） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 hydrogenation\", \"Fe-based catalysts\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 Cs-Au、二氧化硅 (SiO2) 催化体系（化学式/英文 Cs-Au/SiO2） 的相关文献\", \"Cs-Au/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 锰 (Mn)、Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Mn/Na2WO4/SiO2） 的相关文献\", \"Mn/Na2WO4/SiO2\"]",
+    "save_tags": "[\"CO2 hydrogenation\"]",
+    "query": "CO2 hydrogenation"
+  },
+  {
+    "global_index": 127,
+    "first_row_number": 122,
+    "tag": "Mn/Na2WO4/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 二氧化碳加氢 (CO2 hydrogenation) 反应，涉及 锰 (Mn)、Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Mn/Na2WO4/SiO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO2 hydrogenation\", \"Mn/Na2WO4/SiO2\"]",
+    "save_tags": "[\"Mn/Na2WO4/SiO2\"]",
+    "query": "Mn/Na2WO4/SiO2"
+  },
+  {
+    "global_index": 128,
+    "first_row_number": 123,
+    "tag": "OCM--CH4",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 6,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 M2WO4、SiO2 (M=Na 催化体系（化学式/英文 M2WO4/SiO2 (M=Na） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"OCM--CH4\", \"M2WO4/SiO2 (M=Na\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Mn-Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Mn-Na2WO4/SiO2） 的相关文献\", \"Mn-Na2WO4/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Na2WO4/SiO2） 的相关文献\", \"Na2WO4/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Lanthana catalysts 催化体系（化学式/英文 Lanthana catalysts） 的相关文献\", \"Lanthana catalysts\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 氧化镁 (MgO) 催化体系（化学式/英文 MgO） 的相关文献\", \"MgO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Sm2O3 催化体系（化学式/英文 Sm2O3） 的相关文献\", \"Sm2O3\"]",
+    "save_tags": "[\"OCM--CH4\"]",
+    "query": "OCM--CH4"
+  },
+  {
+    "global_index": 129,
+    "first_row_number": 123,
+    "tag": "M2WO4/SiO2 (M=Na",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 M2WO4、SiO2 (M=Na 催化体系（化学式/英文 M2WO4/SiO2 (M=Na） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"OCM--CH4\", \"M2WO4/SiO2 (M=Na\"]",
+    "save_tags": "[\"M2WO4/SiO2 (M=Na\"]",
+    "query": "M2WO4/SiO2 (M=Na"
+  },
+  {
+    "global_index": 130,
+    "first_row_number": 124,
+    "tag": "Mn-Na2WO4/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Mn-Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Mn-Na2WO4/SiO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"OCM--CH4\", \"Mn-Na2WO4/SiO2\"]",
+    "save_tags": "[\"Mn-Na2WO4/SiO2\"]",
+    "query": "Mn-Na2WO4/SiO2"
+  },
+  {
+    "global_index": 131,
+    "first_row_number": 125,
+    "tag": "Na2WO4/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Na2WO4、二氧化硅 (SiO2) 催化体系（化学式/英文 Na2WO4/SiO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"OCM--CH4\", \"Na2WO4/SiO2\"]",
+    "save_tags": "[\"Na2WO4/SiO2\"]",
+    "query": "Na2WO4/SiO2"
+  },
+  {
+    "global_index": 132,
+    "first_row_number": 126,
+    "tag": "Lanthana catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 Lanthana catalysts 催化体系（化学式/英文 Lanthana catalysts） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"OCM--CH4\", \"Lanthana catalysts\"]",
+    "save_tags": "[\"Lanthana catalysts\"]",
+    "query": "Lanthana catalysts"
+  },
+  {
+    "global_index": 133,
+    "first_row_number": 127,
+    "tag": "MgO",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 氧化偶联甲烷反应 (OCM–CH4) 反应，涉及 氧化镁 (MgO) 催化体系（化学式/英文 MgO） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"OCM--CH4\", \"MgO\"]",
+    "save_tags": "[\"MgO\"]",
+    "query": "MgO"
+  },
+  {
+    "global_index": 134,
+    "first_row_number": 129,
+    "tag": "Methane oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 8,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Au single crystal catalysts 催化体系（化学式/英文 Au single crystal catalysts） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\", \"Au single crystal catalysts\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Ba、Sr、Sm2O3 催化体系（化学式/英文 Ba/Sr/Sm2O3） 的相关文献\", \"Ba/Sr/Sm2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Na2O、CaO 催化体系（化学式/英文 Na2O/CaO） 的相关文献\", \"Na2O/CaO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 钯 (Pd)、γ-Al2O3 催化体系（化学式/英文 Pd/γ-Al2O3） 的相关文献\", \"Pd/γ-Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 氧化镍 (NiO)、氧化铝 (Al2O3) 催化体系（化学式/英文 NiO/Al2O3） 的相关文献\", \"NiO/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 铂 (Pt)、CeZrO2 催化体系（化学式/英文 Pt/CeZrO2） 的相关文献\", \"Pt/CeZrO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 五氧化二钒 (V2O5)、二氧化硅 (SiO2) 催化体系（化学式/英文 V2O5/SiO2） 的相关文献\", \"V2O5/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 铑 (Rh)、γ-Al2O3 催化体系（化学式/英文 Rh/γ-Al2O3） 的相关文献\", \"Rh/γ-Al2O3\"]",
+    "save_tags": "[\"Methane oxidation\"]",
+    "query": "Methane oxidation"
+  },
+  {
+    "global_index": 135,
+    "first_row_number": 129,
+    "tag": "Au single crystal catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Au single crystal catalysts 催化体系（化学式/英文 Au single crystal catalysts） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\", \"Au single crystal catalysts\"]",
+    "save_tags": "[\"Au single crystal catalysts\"]",
+    "query": "Au single crystal catalysts"
+  },
+  {
+    "global_index": 136,
+    "first_row_number": 130,
+    "tag": "Ba/Sr/Sm2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 Ba、Sr、Sm2O3 催化体系（化学式/英文 Ba/Sr/Sm2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\", \"Ba/Sr/Sm2O3\"]",
+    "save_tags": "[\"Ba/Sr/Sm2O3\"]",
+    "query": "Ba/Sr/Sm2O3"
+  },
+  {
+    "global_index": 137,
+    "first_row_number": 132,
+    "tag": "Pd/γ-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 钯 (Pd)、γ-Al2O3 催化体系（化学式/英文 Pd/γ-Al2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\", \"Pd/γ-Al2O3\"]",
+    "save_tags": "[\"Pd/γ-Al2O3\"]",
+    "query": "Pd/γ-Al2O3"
+  },
+  {
+    "global_index": 138,
+    "first_row_number": 133,
+    "tag": "NiO/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 氧化镍 (NiO)、氧化铝 (Al2O3) 催化体系（化学式/英文 NiO/Al2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\", \"NiO/Al2O3\"]",
+    "save_tags": "[\"NiO/Al2O3\"]",
+    "query": "NiO/Al2O3"
+  },
+  {
+    "global_index": 139,
+    "first_row_number": 134,
+    "tag": "Pt/CeZrO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 铂 (Pt)、CeZrO2 催化体系（化学式/英文 Pt/CeZrO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\", \"Pt/CeZrO2\"]",
+    "save_tags": "[\"Pt/CeZrO2\"]",
+    "query": "Pt/CeZrO2"
+  },
+  {
+    "global_index": 140,
+    "first_row_number": 135,
+    "tag": "V2O5/SiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 五氧化二钒 (V2O5)、二氧化硅 (SiO2) 催化体系（化学式/英文 V2O5/SiO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\", \"V2O5/SiO2\"]",
+    "save_tags": "[\"V2O5/SiO2\"]",
+    "query": "V2O5/SiO2"
+  },
+  {
+    "global_index": 141,
+    "first_row_number": 136,
+    "tag": "Rh/γ-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷氧化 (methane oxidation) 反应，涉及 铑 (Rh)、γ-Al2O3 催化体系（化学式/英文 Rh/γ-Al2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane oxidation\", \"Rh/γ-Al2O3\"]",
+    "save_tags": "[\"Rh/γ-Al2O3\"]",
+    "query": "Rh/γ-Al2O3"
+  },
+  {
+    "global_index": 142,
+    "first_row_number": 137,
+    "tag": "Methane Reforming",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 7,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 MgFexAl2−xO4 催化体系（化学式/英文 MgFexAl2−xO4） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane Reforming\", \"MgFexAl2−xO4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+、4+) 催化体系（化学式/英文 Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)） 的相关文献\", \"Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Pt/ZrO2） 的相关文献\", \"Pt/ZrO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt/Al2O3） 的相关文献\", \"Pt/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、二氧化硅 (SiO2) 催化体系（化学式/英文 Pt/SiO2） 的相关文献\", \"Pt/SiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt) 催化体系（化学式/英文 Pt） 的相关文献\", \"Pt\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Pd/Al2O3\"]",
+    "save_tags": "[\"Methane Reforming\"]",
+    "query": "Methane Reforming"
+  },
+  {
+    "global_index": 143,
+    "first_row_number": 137,
+    "tag": "MgFexAl2−xO4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 MgFexAl2−xO4 催化体系（化学式/英文 MgFexAl2−xO4） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane Reforming\", \"MgFexAl2−xO4\"]",
+    "save_tags": "[\"MgFexAl2−xO4\"]",
+    "query": "MgFexAl2−xO4"
+  },
+  {
+    "global_index": 144,
+    "first_row_number": 138,
+    "tag": "Methane dry reforming",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷干重整 (methane dry reforming) 反应，涉及 铁 (Fe)、镍 (Ni)、MgAl2O4 催化体系（化学式/英文 Fe–Ni/ MgAl2O4） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane dry reforming\", \"Fe–Ni/ MgAl2O4\"]",
+    "save_tags": "[\"Methane dry reforming\"]",
+    "query": "Methane dry reforming"
+  },
+  {
+    "global_index": 145,
+    "first_row_number": 138,
+    "tag": "Fe–Ni/ MgAl2O4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷干重整 (methane dry reforming) 反应，涉及 铁 (Fe)、镍 (Ni)、MgAl2O4 催化体系（化学式/英文 Fe–Ni/ MgAl2O4） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane dry reforming\", \"Fe–Ni/ MgAl2O4\"]",
+    "save_tags": "[\"Fe–Ni/ MgAl2O4\"]",
+    "query": "Fe–Ni/ MgAl2O4"
+  },
+  {
+    "global_index": 146,
+    "first_row_number": 139,
+    "tag": "Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+、4+) 催化体系（化学式/英文 Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane Reforming\", \"Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)\"]",
+    "save_tags": "[\"Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)\"]",
+    "query": "Lnx(Ce0.5Zr0.5)1-xO2-δ (Ln=La3+, Gd3+,Pr3+/4+)"
+  },
+  {
+    "global_index": 147,
+    "first_row_number": 140,
+    "tag": "Pt/ZrO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Pt/ZrO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane Reforming\", \"Pt/ZrO2\"]",
+    "save_tags": "[\"Pt/ZrO2\"]",
+    "query": "Pt/ZrO2"
+  },
+  {
+    "global_index": 148,
+    "first_row_number": 143,
+    "tag": "Pt",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲烷重整 (methane reforming) 反应，涉及 铂 (Pt) 催化体系（化学式/英文 Pt） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Methane Reforming\", \"Pt\"]",
+    "save_tags": "[\"Pt\"]",
+    "query": "Pt"
+  },
+  {
+    "global_index": 149,
+    "first_row_number": 145,
+    "tag": "CO oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 24,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化钛 (TiO2) 催化体系（化学式/英文 Au/TiO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Au/TiO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2) 催化体系（化学式/英文 CuO–CeO2） 的相关文献\", \"CuO–CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 钯 (Pd)、PdO 催化体系（化学式/英文 Pd/PdO） 的相关文献\", \"Pd/PdO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、MgAl2O4 催化体系（化学式/英文 Pt/MgAl2O4） 的相关文献\", \"Pt/MgAl2O4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 二氧化钌 (RuO2) 催化体系（化学式/英文 RuO2） 的相关文献\", \"RuO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 银 (Ag)、MnOx 催化体系（化学式/英文 Ag/MnOx） 的相关文献\", \"Ag/MnOx\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 CuMnOx 催化体系（化学式/英文 CuMnOx） 的相关文献\", \"CuMnOx\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、CuMnOx 催化体系（化学式/英文 Au/CuMnOx） 的相关文献\", \"Au/CuMnOx\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、氧化铝 (Al2O3) 催化体系（化学式/英文 Au/Al2O3） 的相关文献\", \"Au/Al2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、氧化锌 (ZnO) 催化体系（化学式/英文 Au/ZnO） 的相关文献\", \"Au/ZnO\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化锆 (ZrO2) 催化体系（化学式/英文 Au/ZrO2） 的相关文献\", \"Au/ZrO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt/CeO2） 的相关文献\", \"Pt/CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)*4 催化体系（化学式/英文 Au/Ti(OH)*4） 的相关文献\", \"Au/Ti(OH)*4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Fe(OH)*3 催化体系（化学式/英文 Au/Fe(OH)*3） 的相关文献\", \"Au/Fe(OH)*3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)4 催化体系（化学式/英文 Au/Ti(OH)4） 的相关文献\", \"Au/Ti(OH)4\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、二氧化铈 (CeO2) 催化体系（化学式/英文 Au/CeO2） 的相关文献\", \"Au/CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、铑 (Rh)、二氧化铈 (CeO2) 催化体系（化学式/英文 Pt-Rh/CeO2） 的相关文献\", \"Pt-Rh/CeO2\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 La1-xSrxFe(Pd)O3±δ perovskites 催化体系（化学式/英文 La1-xSrxFe(Pd)O3±δ perovskites） 的相关文献\", \"La1-xSrxFe(Pd)O3±δ perovskites\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 supported Ru catalysts （MgO and SiO2） 催化体系（化学式/英文 supported Ru catalysts （MgO and SiO2）） 的相关文献\", \"supported Ru catalysts （MgO and SiO2）\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、三氧化二铁 (Fe2O3) 催化体系（化学式/英文 Au/Fe2O3） 的相关文献\", \"Au/Fe2O3\", \"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)4* 催化体系（化学式/英文 Au/Ti(OH)4*） 的相关文献\", \"Au/Ti(OH)4*\"]",
+    "save_tags": "[\"CO oxidation\"]",
+    "query": "CO oxidation"
+  },
+  {
+    "global_index": 150,
+    "first_row_number": 146,
+    "tag": "CuO–CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2) 催化体系（化学式/英文 CuO–CeO2） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"CuO–CeO2\"]",
+    "save_tags": "[\"CuO–CeO2\"]",
+    "query": "CuO–CeO2"
+  },
+  {
+    "global_index": 151,
+    "first_row_number": 147,
+    "tag": "Pd/PdO",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 钯 (Pd)、PdO 催化体系（化学式/英文 Pd/PdO） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Pd/PdO\"]",
+    "save_tags": "[\"Pd/PdO\"]",
+    "query": "Pd/PdO"
+  },
+  {
+    "global_index": 152,
+    "first_row_number": 148,
+    "tag": "Pt/MgAl2O4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 铂 (Pt)、MgAl2O4 催化体系（化学式/英文 Pt/MgAl2O4） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Pt/MgAl2O4\"]",
+    "save_tags": "[\"Pt/MgAl2O4\"]",
+    "query": "Pt/MgAl2O4"
+  },
+  {
+    "global_index": 153,
+    "first_row_number": 151,
+    "tag": "CuMnOx",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 CuMnOx 催化体系（化学式/英文 CuMnOx） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"CuMnOx\"]",
+    "save_tags": "[\"CuMnOx\"]",
+    "query": "CuMnOx"
+  },
+  {
+    "global_index": 154,
+    "first_row_number": 152,
+    "tag": "Au/CuMnOx",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、CuMnOx 催化体系（化学式/英文 Au/CuMnOx） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Au/CuMnOx\"]",
+    "save_tags": "[\"Au/CuMnOx\"]",
+    "query": "Au/CuMnOx"
+  },
+  {
+    "global_index": 155,
+    "first_row_number": 153,
+    "tag": "Au/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、氧化铝 (Al2O3) 催化体系（化学式/英文 Au/Al2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Au/Al2O3\"]",
+    "save_tags": "[\"Au/Al2O3\"]",
+    "query": "Au/Al2O3"
+  },
+  {
+    "global_index": 156,
+    "first_row_number": 159,
+    "tag": "Au/Ti(OH)*4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)*4 催化体系（化学式/英文 Au/Ti(OH)*4） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Au/Ti(OH)*4\"]",
+    "save_tags": "[\"Au/Ti(OH)*4\"]",
+    "query": "Au/Ti(OH)*4"
+  },
+  {
+    "global_index": 157,
+    "first_row_number": 160,
+    "tag": "Au/Fe(OH)*3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Fe(OH)*3 催化体系（化学式/英文 Au/Fe(OH)*3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Au/Fe(OH)*3\"]",
+    "save_tags": "[\"Au/Fe(OH)*3\"]",
+    "query": "Au/Fe(OH)*3"
+  },
+  {
+    "global_index": 158,
+    "first_row_number": 161,
+    "tag": "Au/Ti(OH)4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、Ti(OH)4 催化体系（化学式/英文 Au/Ti(OH)4） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Au/Ti(OH)4\"]",
+    "save_tags": "[\"Au/Ti(OH)4\"]",
+    "query": "Au/Ti(OH)4"
+  },
+  {
+    "global_index": 159,
+    "first_row_number": 165,
+    "tag": "La1-xSrxFe(Pd)O3±δ perovskites",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 La1-xSrxFe(Pd)O3±δ perovskites 催化体系（化学式/英文 La1-xSrxFe(Pd)O3±δ perovskites） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"La1-xSrxFe(Pd)O3±δ perovskites\"]",
+    "save_tags": "[\"La1-xSrxFe(Pd)O3±δ perovskites\"]",
+    "query": "La1-xSrxFe(Pd)O3±δ perovskites"
+  },
+  {
+    "global_index": 160,
+    "first_row_number": 166,
+    "tag": "supported Ru catalysts （MgO and SiO2）",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 supported Ru catalysts （MgO and SiO2） 催化体系（化学式/英文 supported Ru catalysts （MgO and SiO2）） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"supported Ru catalysts （MgO and SiO2）\"]",
+    "save_tags": "[\"supported Ru catalysts （MgO and SiO2）\"]",
+    "query": "supported Ru catalysts （MgO and SiO2）"
+  },
+  {
+    "global_index": 161,
+    "first_row_number": 167,
+    "tag": "Au/Fe2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 一氧化碳氧化 (CO oxidation) 反应，涉及 金 (Au)、三氧化二铁 (Fe2O3) 催化体系（化学式/英文 Au/Fe2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"CO oxidation\", \"Au/Fe2O3\"]",
+    "save_tags": "[\"Au/Fe2O3\"]",
+    "query": "Au/Fe2O3"
+  },
+  {
+    "global_index": 162,
+    "first_row_number": 169,
+    "tag": "Formation of CHO",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 甲烷/二氧化碳/一氧化碳/C1 化学 领域 (即 Methane/CO2/CO/C1 chemistry) 研究 甲酰基 (CHO) 的形成 (formation of CHO) 反应，涉及 钯 (Pd)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pd/Al2O3） 的相关文献\", \"Methane/CO2/CO/C1 chemistry\", \"Formation of CHO\", \"Pd/Al2O3\"]",
+    "save_tags": "[\"Formation of CHO\"]",
+    "query": "Formation of CHO"
+  },
+  {
+    "global_index": 163,
+    "first_row_number": 170,
+    "tag": "Nitrogen chemistry",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 18,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 一氧化二氮合成 (N2O synthesis) 反应，涉及 铬 (Cr)、二氧化铈 (CeO2) 催化体系（化学式/英文 Cr/CeO2） 的相关文献\", \"Nitrogen chemistry\", \"N2O synthesis\", \"Cr/CeO2\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 CoFe alloy catalysts 催化体系（化学式/英文 CoFe alloy catalysts） 的相关文献\", \"NH3 decomposition\", \"CoFe alloy catalysts\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、AC 催化体系（化学式/英文 Ru/AC） 的相关文献\", \"Ru/AC\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、α-Al2O3 催化体系（化学式/英文 Ru/α-Al2O3） 的相关文献\", \"Ru/α-Al2O3\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、二氧化铈 (CeO2)、二氧化钛 (TiO2) 催化体系（化学式/英文 Ru/CeO2-TiO2） 的相关文献\", \"Ru/CeO2-TiO2\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢氰酸生成 (formation of HCN) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\", \"Formation of HCN\", \"Pt-Rh gauze\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢氰酸生成 (formation of HCN) 反应，涉及 Pt gauze 催化体系（化学式/英文 Pt gauze） 的相关文献\", \"Pt gauze\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 Silver catalysts 催化体系（化学式/英文 Silver catalysts） 的相关文献\", \"Activation of dihydrogen\", \"Silver catalysts\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、α-Al2O3 催化体系（化学式/英文 Pt/α-Al2O3） 的相关文献\", \"Pt/α-Al2O3\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、γ-Al2O3 催化体系（化学式/英文 Pt/γ-Al2O3） 的相关文献\", \"Pt/γ-Al2O3\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2)、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt/CeO2-TiO2） 的相关文献\", \"Pt/CeO2-TiO2\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 LaCoO3 催化体系（化学式/英文 LaCoO3） 的相关文献\", \"LaCoO3\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 PGM wires (Pt-Pd-Rh) 催化体系（化学式/英文 PGM wires (Pt-Pd-Rh)） 的相关文献\", \"PGM wires (Pt-Pd-Rh)\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 Pt catalysts 催化体系（化学式/英文 Pt catalysts） 的相关文献\", \"Ammonia oxidation\", \"Pt catalysts\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 三氧化二铁 (Fe2O3)、Cr2O3、CeO2 multi-oxide 催化体系（化学式/英文 Fe2O3/Cr2O3/CeO2 multi-oxide） 的相关文献\", \"Fe2O3/Cr2O3/CeO2 multi-oxide\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 PGM gauze 催化体系（化学式/英文 PGM gauze） 的相关文献\", \"PGM gauze\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 酰胺和亚酰胺加氢 (hydrogenation of amides and imides) 反应，涉及 铂 (Pt)、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt/TiO2） 的相关文献\", \"Hydrogenation of amides and imides\", \"Pt/TiO2\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 酰胺和亚酰胺加氢 (hydrogenation of amides and imides) 反应，涉及 Pt-MoOx、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt-MoOx/TiO2） 的相关文献\", \"Pt-MoOx/TiO2\"]",
+    "save_tags": "[\"Nitrogen chemistry\"]",
+    "query": "Nitrogen chemistry"
+  },
+  {
+    "global_index": 164,
+    "first_row_number": 170,
+    "tag": "N2O synthesis",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 一氧化二氮合成 (N2O synthesis) 反应，涉及 铬 (Cr)、二氧化铈 (CeO2) 催化体系（化学式/英文 Cr/CeO2） 的相关文献\", \"Nitrogen chemistry\", \"N2O synthesis\", \"Cr/CeO2\"]",
+    "save_tags": "[\"N2O synthesis\"]",
+    "query": "N2O synthesis"
+  },
+  {
+    "global_index": 165,
+    "first_row_number": 170,
+    "tag": "Cr/CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 一氧化二氮合成 (N2O synthesis) 反应，涉及 铬 (Cr)、二氧化铈 (CeO2) 催化体系（化学式/英文 Cr/CeO2） 的相关文献\", \"Nitrogen chemistry\", \"N2O synthesis\", \"Cr/CeO2\"]",
+    "save_tags": "[\"Cr/CeO2\"]",
+    "query": "Cr/CeO2"
+  },
+  {
+    "global_index": 166,
+    "first_row_number": 171,
+    "tag": "NH3 decomposition",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 4,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 CoFe alloy catalysts 催化体系（化学式/英文 CoFe alloy catalysts） 的相关文献\", \"Nitrogen chemistry\", \"NH3 decomposition\", \"CoFe alloy catalysts\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、AC 催化体系（化学式/英文 Ru/AC） 的相关文献\", \"Ru/AC\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、α-Al2O3 催化体系（化学式/英文 Ru/α-Al2O3） 的相关文献\", \"Ru/α-Al2O3\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、二氧化铈 (CeO2)、二氧化钛 (TiO2) 催化体系（化学式/英文 Ru/CeO2-TiO2） 的相关文献\", \"Ru/CeO2-TiO2\"]",
+    "save_tags": "[\"NH3 decomposition\"]",
+    "query": "NH3 decomposition"
+  },
+  {
+    "global_index": 167,
+    "first_row_number": 171,
+    "tag": "CoFe alloy catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 CoFe alloy catalysts 催化体系（化学式/英文 CoFe alloy catalysts） 的相关文献\", \"Nitrogen chemistry\", \"NH3 decomposition\", \"CoFe alloy catalysts\"]",
+    "save_tags": "[\"CoFe alloy catalysts\"]",
+    "query": "CoFe alloy catalysts"
+  },
+  {
+    "global_index": 168,
+    "first_row_number": 172,
+    "tag": "Ru/AC",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、AC 催化体系（化学式/英文 Ru/AC） 的相关文献\", \"Nitrogen chemistry\", \"NH3 decomposition\", \"Ru/AC\"]",
+    "save_tags": "[\"Ru/AC\"]",
+    "query": "Ru/AC"
+  },
+  {
+    "global_index": 169,
+    "first_row_number": 173,
+    "tag": "Ru/α-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、α-Al2O3 催化体系（化学式/英文 Ru/α-Al2O3） 的相关文献\", \"Nitrogen chemistry\", \"NH3 decomposition\", \"Ru/α-Al2O3\"]",
+    "save_tags": "[\"Ru/α-Al2O3\"]",
+    "query": "Ru/α-Al2O3"
+  },
+  {
+    "global_index": 170,
+    "first_row_number": 174,
+    "tag": "Ru/CeO2-TiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨分解 (NH3 decomposition) 反应，涉及 钌 (Ru)、二氧化铈 (CeO2)、二氧化钛 (TiO2) 催化体系（化学式/英文 Ru/CeO2-TiO2） 的相关文献\", \"Nitrogen chemistry\", \"NH3 decomposition\", \"Ru/CeO2-TiO2\"]",
+    "save_tags": "[\"Ru/CeO2-TiO2\"]",
+    "query": "Ru/CeO2-TiO2"
+  },
+  {
+    "global_index": 171,
+    "first_row_number": 175,
+    "tag": "Formation of HCN",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢氰酸生成 (formation of HCN) 反应，涉及 Pt-Rh gauze 催化体系（化学式/英文 Pt-Rh gauze） 的相关文献\", \"Nitrogen chemistry\", \"Formation of HCN\", \"Pt-Rh gauze\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢氰酸生成 (formation of HCN) 反应，涉及 Pt gauze 催化体系（化学式/英文 Pt gauze） 的相关文献\", \"Pt gauze\"]",
+    "save_tags": "[\"Formation of HCN\"]",
+    "query": "Formation of HCN"
+  },
+  {
+    "global_index": 172,
+    "first_row_number": 177,
+    "tag": "Activation of dihydrogen",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 6,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 Silver catalysts 催化体系（化学式/英文 Silver catalysts） 的相关文献\", \"Nitrogen chemistry\", \"Activation of dihydrogen\", \"Silver catalysts\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、α-Al2O3 催化体系（化学式/英文 Pt/α-Al2O3） 的相关文献\", \"Pt/α-Al2O3\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、γ-Al2O3 催化体系（化学式/英文 Pt/γ-Al2O3） 的相关文献\", \"Pt/γ-Al2O3\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2)、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt/CeO2-TiO2） 的相关文献\", \"Pt/CeO2-TiO2\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 LaCoO3 催化体系（化学式/英文 LaCoO3） 的相关文献\", \"LaCoO3\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 PGM wires (Pt-Pd-Rh) 催化体系（化学式/英文 PGM wires (Pt-Pd-Rh)） 的相关文献\", \"PGM wires (Pt-Pd-Rh)\"]",
+    "save_tags": "[\"Activation of dihydrogen\"]",
+    "query": "Activation of dihydrogen"
+  },
+  {
+    "global_index": 173,
+    "first_row_number": 178,
+    "tag": "Pt/α-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、α-Al2O3 催化体系（化学式/英文 Pt/α-Al2O3） 的相关文献\", \"Nitrogen chemistry\", \"Activation of dihydrogen\", \"Pt/α-Al2O3\"]",
+    "save_tags": "[\"Pt/α-Al2O3\"]",
+    "query": "Pt/α-Al2O3"
+  },
+  {
+    "global_index": 174,
+    "first_row_number": 179,
+    "tag": "Pt/γ-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、γ-Al2O3 催化体系（化学式/英文 Pt/γ-Al2O3） 的相关文献\", \"Nitrogen chemistry\", \"Activation of dihydrogen\", \"Pt/γ-Al2O3\"]",
+    "save_tags": "[\"Pt/γ-Al2O3\"]",
+    "query": "Pt/γ-Al2O3"
+  },
+  {
+    "global_index": 175,
+    "first_row_number": 180,
+    "tag": "Pt/CeO2-TiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 铂 (Pt)、二氧化铈 (CeO2)、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt/CeO2-TiO2） 的相关文献\", \"Nitrogen chemistry\", \"Activation of dihydrogen\", \"Pt/CeO2-TiO2\"]",
+    "save_tags": "[\"Pt/CeO2-TiO2\"]",
+    "query": "Pt/CeO2-TiO2"
+  },
+  {
+    "global_index": 176,
+    "first_row_number": 181,
+    "tag": "LaCoO3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 LaCoO3 催化体系（化学式/英文 LaCoO3） 的相关文献\", \"Nitrogen chemistry\", \"Activation of dihydrogen\", \"LaCoO3\"]",
+    "save_tags": "[\"LaCoO3\"]",
+    "query": "LaCoO3"
+  },
+  {
+    "global_index": 177,
+    "first_row_number": 182,
+    "tag": "PGM wires (Pt-Pd-Rh)",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氢气活化 (activation of dihydrogen) 反应，涉及 PGM wires (Pt-Pd-Rh) 催化体系（化学式/英文 PGM wires (Pt-Pd-Rh)） 的相关文献\", \"Nitrogen chemistry\", \"Activation of dihydrogen\", \"PGM wires (Pt-Pd-Rh)\"]",
+    "save_tags": "[\"PGM wires (Pt-Pd-Rh)\"]",
+    "query": "PGM wires (Pt-Pd-Rh)"
+  },
+  {
+    "global_index": 178,
+    "first_row_number": 183,
+    "tag": "Ammonia oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 Pt catalysts 催化体系（化学式/英文 Pt catalysts） 的相关文献\", \"Nitrogen chemistry\", \"Ammonia oxidation\", \"Pt catalysts\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 三氧化二铁 (Fe2O3)、Cr2O3、CeO2 multi-oxide 催化体系（化学式/英文 Fe2O3/Cr2O3/CeO2 multi-oxide） 的相关文献\", \"Fe2O3/Cr2O3/CeO2 multi-oxide\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 PGM gauze 催化体系（化学式/英文 PGM gauze） 的相关文献\", \"PGM gauze\"]",
+    "save_tags": "[\"Ammonia oxidation\"]",
+    "query": "Ammonia oxidation"
+  },
+  {
+    "global_index": 179,
+    "first_row_number": 183,
+    "tag": "Pt catalysts",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 Pt catalysts 催化体系（化学式/英文 Pt catalysts） 的相关文献\", \"Nitrogen chemistry\", \"Ammonia oxidation\", \"Pt catalysts\"]",
+    "save_tags": "[\"Pt catalysts\"]",
+    "query": "Pt catalysts"
+  },
+  {
+    "global_index": 180,
+    "first_row_number": 184,
+    "tag": "Fe2O3/Cr2O3/CeO2 multi-oxide",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 三氧化二铁 (Fe2O3)、Cr2O3、CeO2 multi-oxide 催化体系（化学式/英文 Fe2O3/Cr2O3/CeO2 multi-oxide） 的相关文献\", \"Nitrogen chemistry\", \"Ammonia oxidation\", \"Fe2O3/Cr2O3/CeO2 multi-oxide\"]",
+    "save_tags": "[\"Fe2O3/Cr2O3/CeO2 multi-oxide\"]",
+    "query": "Fe2O3/Cr2O3/CeO2 multi-oxide"
+  },
+  {
+    "global_index": 181,
+    "first_row_number": 185,
+    "tag": "PGM gauze",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 氨氧化 (ammonia oxidation) 反应，涉及 PGM gauze 催化体系（化学式/英文 PGM gauze） 的相关文献\", \"Nitrogen chemistry\", \"Ammonia oxidation\", \"PGM gauze\"]",
+    "save_tags": "[\"PGM gauze\"]",
+    "query": "PGM gauze"
+  },
+  {
+    "global_index": 182,
+    "first_row_number": 186,
+    "tag": "Hydrogenation of amides and imides",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 酰胺和亚酰胺加氢 (hydrogenation of amides and imides) 反应，涉及 铂 (Pt)、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt/TiO2） 的相关文献\", \"Nitrogen chemistry\", \"Hydrogenation of amides and imides\", \"Pt/TiO2\", \"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 酰胺和亚酰胺加氢 (hydrogenation of amides and imides) 反应，涉及 Pt-MoOx、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt-MoOx/TiO2） 的相关文献\", \"Pt-MoOx/TiO2\"]",
+    "save_tags": "[\"Hydrogenation of amides and imides\"]",
+    "query": "Hydrogenation of amides and imides"
+  },
+  {
+    "global_index": 183,
+    "first_row_number": 186,
+    "tag": "Pt/TiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 酰胺和亚酰胺加氢 (hydrogenation of amides and imides) 反应，涉及 铂 (Pt)、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt/TiO2） 的相关文献\", \"Nitrogen chemistry\", \"Hydrogenation of amides and imides\", \"Pt/TiO2\"]",
+    "save_tags": "[\"Pt/TiO2\"]",
+    "query": "Pt/TiO2"
+  },
+  {
+    "global_index": 184,
+    "first_row_number": 187,
+    "tag": "Pt-MoOx/TiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氮化学 领域 (即 Nitrogen chemistry) 研究 酰胺和亚酰胺加氢 (hydrogenation of amides and imides) 反应，涉及 Pt-MoOx、二氧化钛 (TiO2) 催化体系（化学式/英文 Pt-MoOx/TiO2） 的相关文献\", \"Nitrogen chemistry\", \"Hydrogenation of amides and imides\", \"Pt-MoOx/TiO2\"]",
+    "save_tags": "[\"Pt-MoOx/TiO2\"]",
+    "query": "Pt-MoOx/TiO2"
+  },
+  {
+    "global_index": 185,
+    "first_row_number": 188,
+    "tag": "Oxidation & reforming",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 26,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烷氧化 (propane oxidation) 反应，涉及 MoVTeNb oxide 催化体系（化学式/英文 MoVTeNb oxide） 的相关文献\", \"Oxidation & reforming\", \"Propane oxidation\", \"MoVTeNb oxide\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烷氨氧化 (propane ammoxidation) 反应，涉及 VAlONs 催化体系（化学式/英文 VAlONs） 的相关文献\", \"Propane ammoxidation\", \"VAlONs\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丁烷氧化 (butane oxidation) 反应，涉及 VOPO4 催化体系（化学式/英文 VOPO4） 的相关文献\", \"Butane oxidation\", \"VOPO4\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丁烷氧化 (butane oxidation) 反应，涉及 (VO)2P2O7 催化体系（化学式/英文 (VO)2P2O7） 的相关文献\", \"(VO)2P2O7\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 烷烃选择性氧化 (alkane selective oxidation) 反应，涉及 Vanadyl pyrophosphate (VPP) 催化体系（化学式/英文 Vanadyl pyrophosphate (VPP)） 的相关文献\", \"Alkane selective oxidation\", \"Vanadyl pyrophosphate (VPP)\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2)、氧化铝 (Al2O3) 催化体系（化学式/英文 CuO-CeO2/Al2O3） 的相关文献\", \"Toluene oxidation\", \"CuO-CeO2/Al2O3\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 Co3O4、镧 (La)、二氧化铈 (CeO2) 催化体系（化学式/英文 Co3O4/La-CeO2） 的相关文献\", \"Co3O4/La-CeO2\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 镍 (Ni)、Mg(Al)O hydrotalcite 催化体系（化学式/英文 Ni/Mg(Al)O hydrotalcite） 的相关文献\", \"Ni/Mg(Al)O hydrotalcite\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、MgAl2O 催化体系（化学式/英文 Pt/MgAl2O） 的相关文献\", \"Reforming\", \"Pt/MgAl2O\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、K-L 催化体系（化学式/英文 Pt/K-L） 的相关文献\", \"Pt/K-L\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 钯 (Pd)、Mg(Al)O 催化体系（化学式/英文 Pd/Mg(Al)O） 的相关文献\", \"Pd/Mg(Al)O\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、铼 (Re)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt-Re/Al2O3） 的相关文献\", \"Pt-Re/Al2O3\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烯氧化 (ethylene oxidation) 反应，涉及 银 (Ag) 催化体系（化学式/英文 Ag） 的相关文献\", \"Ethylene oxidation\", \"Ag\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烯氧化 (oxidation of propylene) 反应，涉及 Co10Mo12Fe1Bi1Oy 催化体系（化学式/英文 Co10Mo12Fe1Bi1Oy） 的相关文献\", \"oxidation of propylene\", \"Co10Mo12Fe1Bi1Oy\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 邻二甲苯氧化 (oxidation of o-xylene) 反应，涉及 五氧化二钒 (V2O5)、二氧化钛 (TiO2) 催化体系（化学式/英文 V2O5/TiO2） 的相关文献\", \"Oxidation of o-Xylene\", \"V2O5/TiO2\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 2-丁酮氧化 (oxidation of butan-2-one) 反应，涉及 五氧化二钒 (V2O5) 催化体系（化学式/英文 V2O5） 的相关文献\", \"Oxidation of butan-2-one\", \"V2O5\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 FePO4 催化体系（化学式/英文 FePO4） 的相关文献\", \"Ethane & ethene oxychlorination\", \"FePO4\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 EuOCl 催化体系（化学式/英文 EuOCl） 的相关文献\", \"EuOCl\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 LaOCl 催化体系（化学式/英文 LaOCl） 的相关文献\", \"LaOCl\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 CuCl2-KCl-LaCl3、氧化铝 (Al2O3) 催化体系（化学式/英文 CuCl2-KCl-LaCl3/Al2O3） 的相关文献\", \"CuCl2-KCl-LaCl3/Al2O3\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 二氧化钌 (RuO2)、二氧化锆 (ZrO2)、氧化铝 (Al2O3) 催化体系（化学式/英文 RuO2/ZrO2-Al2O3） 的相关文献\", \"HCl oxidation\", \"RuO2/ZrO2-Al2O3\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 氧化铜 (CuO)、CuCl、CuCl2、二氧化钌 (RuO2) 催化体系（化学式/英文 CuO/CuCl/CuCl2/RuO2） 的相关文献\", \"CuO/CuCl/CuCl2/RuO2\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 Cr2O3 催化体系（化学式/英文 Cr2O3） 的相关文献\", \"Cr2O3\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 MnO2 催化体系（化学式/英文 MnO2） 的相关文献\", \"MnO2\"]",
+    "save_tags": "[\"Oxidation & reforming\"]",
+    "query": "Oxidation & reforming"
+  },
+  {
+    "global_index": 186,
+    "first_row_number": 188,
+    "tag": "Propane oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烷氧化 (propane oxidation) 反应，涉及 MoVTeNb oxide 催化体系（化学式/英文 MoVTeNb oxide） 的相关文献\", \"Oxidation & reforming\", \"Propane oxidation\", \"MoVTeNb oxide\"]",
+    "save_tags": "[\"Propane oxidation\"]",
+    "query": "Propane oxidation"
+  },
+  {
+    "global_index": 187,
+    "first_row_number": 188,
+    "tag": "MoVTeNb oxide",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烷氧化 (propane oxidation) 反应，涉及 MoVTeNb oxide 催化体系（化学式/英文 MoVTeNb oxide） 的相关文献\", \"Oxidation & reforming\", \"Propane oxidation\", \"MoVTeNb oxide\"]",
+    "save_tags": "[\"MoVTeNb oxide\"]",
+    "query": "MoVTeNb oxide"
+  },
+  {
+    "global_index": 188,
+    "first_row_number": 189,
+    "tag": "Propane ammoxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烷氨氧化 (propane ammoxidation) 反应，涉及 VAlONs 催化体系（化学式/英文 VAlONs） 的相关文献\", \"Oxidation & reforming\", \"Propane ammoxidation\", \"VAlONs\"]",
+    "save_tags": "[\"Propane ammoxidation\"]",
+    "query": "Propane ammoxidation"
+  },
+  {
+    "global_index": 189,
+    "first_row_number": 189,
+    "tag": "VAlONs",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烷氨氧化 (propane ammoxidation) 反应，涉及 VAlONs 催化体系（化学式/英文 VAlONs） 的相关文献\", \"Oxidation & reforming\", \"Propane ammoxidation\", \"VAlONs\"]",
+    "save_tags": "[\"VAlONs\"]",
+    "query": "VAlONs"
+  },
+  {
+    "global_index": 190,
+    "first_row_number": 190,
+    "tag": "Butane oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丁烷氧化 (butane oxidation) 反应，涉及 VOPO4 催化体系（化学式/英文 VOPO4） 的相关文献\", \"Oxidation & reforming\", \"Butane oxidation\", \"VOPO4\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丁烷氧化 (butane oxidation) 反应，涉及 (VO)2P2O7 催化体系（化学式/英文 (VO)2P2O7） 的相关文献\", \"(VO)2P2O7\"]",
+    "save_tags": "[\"Butane oxidation\"]",
+    "query": "Butane oxidation"
+  },
+  {
+    "global_index": 191,
+    "first_row_number": 190,
+    "tag": "VOPO4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丁烷氧化 (butane oxidation) 反应，涉及 VOPO4 催化体系（化学式/英文 VOPO4） 的相关文献\", \"Oxidation & reforming\", \"Butane oxidation\", \"VOPO4\"]",
+    "save_tags": "[\"VOPO4\"]",
+    "query": "VOPO4"
+  },
+  {
+    "global_index": 192,
+    "first_row_number": 191,
+    "tag": "(VO)2P2O7",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丁烷氧化 (butane oxidation) 反应，涉及 (VO)2P2O7 催化体系（化学式/英文 (VO)2P2O7） 的相关文献\", \"Oxidation & reforming\", \"Butane oxidation\", \"(VO)2P2O7\"]",
+    "save_tags": "[\"(VO)2P2O7\"]",
+    "query": "(VO)2P2O7"
+  },
+  {
+    "global_index": 193,
+    "first_row_number": 192,
+    "tag": "Alkane selective oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 烷烃选择性氧化 (alkane selective oxidation) 反应，涉及 Vanadyl pyrophosphate (VPP) 催化体系（化学式/英文 Vanadyl pyrophosphate (VPP)） 的相关文献\", \"Oxidation & reforming\", \"Alkane selective oxidation\", \"Vanadyl pyrophosphate (VPP)\"]",
+    "save_tags": "[\"Alkane selective oxidation\"]",
+    "query": "Alkane selective oxidation"
+  },
+  {
+    "global_index": 194,
+    "first_row_number": 192,
+    "tag": "Vanadyl pyrophosphate (VPP)",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 烷烃选择性氧化 (alkane selective oxidation) 反应，涉及 Vanadyl pyrophosphate (VPP) 催化体系（化学式/英文 Vanadyl pyrophosphate (VPP)） 的相关文献\", \"Oxidation & reforming\", \"Alkane selective oxidation\", \"Vanadyl pyrophosphate (VPP)\"]",
+    "save_tags": "[\"Vanadyl pyrophosphate (VPP)\"]",
+    "query": "Vanadyl pyrophosphate (VPP)"
+  },
+  {
+    "global_index": 195,
+    "first_row_number": 193,
+    "tag": "Toluene oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2)、氧化铝 (Al2O3) 催化体系（化学式/英文 CuO-CeO2/Al2O3） 的相关文献\", \"Oxidation & reforming\", \"Toluene oxidation\", \"CuO-CeO2/Al2O3\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 Co3O4、镧 (La)、二氧化铈 (CeO2) 催化体系（化学式/英文 Co3O4/La-CeO2） 的相关文献\", \"Co3O4/La-CeO2\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 镍 (Ni)、Mg(Al)O hydrotalcite 催化体系（化学式/英文 Ni/Mg(Al)O hydrotalcite） 的相关文献\", \"Ni/Mg(Al)O hydrotalcite\"]",
+    "save_tags": "[\"Toluene oxidation\"]",
+    "query": "Toluene oxidation"
+  },
+  {
+    "global_index": 196,
+    "first_row_number": 193,
+    "tag": "CuO-CeO2/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 氧化铜 (CuO)、二氧化铈 (CeO2)、氧化铝 (Al2O3) 催化体系（化学式/英文 CuO-CeO2/Al2O3） 的相关文献\", \"Oxidation & reforming\", \"Toluene oxidation\", \"CuO-CeO2/Al2O3\"]",
+    "save_tags": "[\"CuO-CeO2/Al2O3\"]",
+    "query": "CuO-CeO2/Al2O3"
+  },
+  {
+    "global_index": 197,
+    "first_row_number": 194,
+    "tag": "Co3O4/La-CeO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 Co3O4、镧 (La)、二氧化铈 (CeO2) 催化体系（化学式/英文 Co3O4/La-CeO2） 的相关文献\", \"Oxidation & reforming\", \"Toluene oxidation\", \"Co3O4/La-CeO2\"]",
+    "save_tags": "[\"Co3O4/La-CeO2\"]",
+    "query": "Co3O4/La-CeO2"
+  },
+  {
+    "global_index": 198,
+    "first_row_number": 195,
+    "tag": "Ni/Mg(Al)O hydrotalcite",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 甲苯氧化 (toluene oxidation) 反应，涉及 镍 (Ni)、Mg(Al)O hydrotalcite 催化体系（化学式/英文 Ni/Mg(Al)O hydrotalcite） 的相关文献\", \"Oxidation & reforming\", \"Toluene oxidation\", \"Ni/Mg(Al)O hydrotalcite\"]",
+    "save_tags": "[\"Ni/Mg(Al)O hydrotalcite\"]",
+    "query": "Ni/Mg(Al)O hydrotalcite"
+  },
+  {
+    "global_index": 199,
+    "first_row_number": 196,
+    "tag": "Reforming",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 4,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、MgAl2O 催化体系（化学式/英文 Pt/MgAl2O） 的相关文献\", \"Oxidation & reforming\", \"Reforming\", \"Pt/MgAl2O\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、K-L 催化体系（化学式/英文 Pt/K-L） 的相关文献\", \"Pt/K-L\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 钯 (Pd)、Mg(Al)O 催化体系（化学式/英文 Pd/Mg(Al)O） 的相关文献\", \"Pd/Mg(Al)O\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、铼 (Re)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt-Re/Al2O3） 的相关文献\", \"Pt-Re/Al2O3\"]",
+    "save_tags": "[\"Reforming\"]",
+    "query": "Reforming"
+  },
+  {
+    "global_index": 200,
+    "first_row_number": 196,
+    "tag": "Pt/MgAl2O",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、MgAl2O 催化体系（化学式/英文 Pt/MgAl2O） 的相关文献\", \"Oxidation & reforming\", \"Reforming\", \"Pt/MgAl2O\"]",
+    "save_tags": "[\"Pt/MgAl2O\"]",
+    "query": "Pt/MgAl2O"
+  },
+  {
+    "global_index": 201,
+    "first_row_number": 197,
+    "tag": "Pt/K-L",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、K-L 催化体系（化学式/英文 Pt/K-L） 的相关文献\", \"Oxidation & reforming\", \"Reforming\", \"Pt/K-L\"]",
+    "save_tags": "[\"Pt/K-L\"]",
+    "query": "Pt/K-L"
+  },
+  {
+    "global_index": 202,
+    "first_row_number": 198,
+    "tag": "Pd/Mg(Al)O",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 钯 (Pd)、Mg(Al)O 催化体系（化学式/英文 Pd/Mg(Al)O） 的相关文献\", \"Oxidation & reforming\", \"Reforming\", \"Pd/Mg(Al)O\"]",
+    "save_tags": "[\"Pd/Mg(Al)O\"]",
+    "query": "Pd/Mg(Al)O"
+  },
+  {
+    "global_index": 203,
+    "first_row_number": 199,
+    "tag": "Pt-Re/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 重整 (reforming) 反应，涉及 铂 (Pt)、铼 (Re)、氧化铝 (Al2O3) 催化体系（化学式/英文 Pt-Re/Al2O3） 的相关文献\", \"Oxidation & reforming\", \"Reforming\", \"Pt-Re/Al2O3\"]",
+    "save_tags": "[\"Pt-Re/Al2O3\"]",
+    "query": "Pt-Re/Al2O3"
+  },
+  {
+    "global_index": 204,
+    "first_row_number": 200,
+    "tag": "Ethylene oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烯氧化 (ethylene oxidation) 反应，涉及 银 (Ag) 催化体系（化学式/英文 Ag） 的相关文献\", \"Oxidation & reforming\", \"Ethylene oxidation\", \"Ag\"]",
+    "save_tags": "[\"Ethylene oxidation\"]",
+    "query": "Ethylene oxidation"
+  },
+  {
+    "global_index": 205,
+    "first_row_number": 200,
+    "tag": "Ag",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烯氧化 (ethylene oxidation) 反应，涉及 银 (Ag) 催化体系（化学式/英文 Ag） 的相关文献\", \"Oxidation & reforming\", \"Ethylene oxidation\", \"Ag\"]",
+    "save_tags": "[\"Ag\"]",
+    "query": "Ag"
+  },
+  {
+    "global_index": 206,
+    "first_row_number": 201,
+    "tag": "oxidation of propylene",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烯氧化 (oxidation of propylene) 反应，涉及 Co10Mo12Fe1Bi1Oy 催化体系（化学式/英文 Co10Mo12Fe1Bi1Oy） 的相关文献\", \"Oxidation & reforming\", \"oxidation of propylene\", \"Co10Mo12Fe1Bi1Oy\"]",
+    "save_tags": "[\"oxidation of propylene\"]",
+    "query": "oxidation of propylene"
+  },
+  {
+    "global_index": 207,
+    "first_row_number": 201,
+    "tag": "Co10Mo12Fe1Bi1Oy",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 丙烯氧化 (oxidation of propylene) 反应，涉及 Co10Mo12Fe1Bi1Oy 催化体系（化学式/英文 Co10Mo12Fe1Bi1Oy） 的相关文献\", \"Oxidation & reforming\", \"oxidation of propylene\", \"Co10Mo12Fe1Bi1Oy\"]",
+    "save_tags": "[\"Co10Mo12Fe1Bi1Oy\"]",
+    "query": "Co10Mo12Fe1Bi1Oy"
+  },
+  {
+    "global_index": 208,
+    "first_row_number": 202,
+    "tag": "Oxidation of o-Xylene",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 邻二甲苯氧化 (oxidation of o-xylene) 反应，涉及 五氧化二钒 (V2O5)、二氧化钛 (TiO2) 催化体系（化学式/英文 V2O5/TiO2） 的相关文献\", \"Oxidation & reforming\", \"Oxidation of o-Xylene\", \"V2O5/TiO2\"]",
+    "save_tags": "[\"Oxidation of o-Xylene\"]",
+    "query": "Oxidation of o-Xylene"
+  },
+  {
+    "global_index": 209,
+    "first_row_number": 202,
+    "tag": "V2O5/TiO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 邻二甲苯氧化 (oxidation of o-xylene) 反应，涉及 五氧化二钒 (V2O5)、二氧化钛 (TiO2) 催化体系（化学式/英文 V2O5/TiO2） 的相关文献\", \"Oxidation & reforming\", \"Oxidation of o-Xylene\", \"V2O5/TiO2\"]",
+    "save_tags": "[\"V2O5/TiO2\"]",
+    "query": "V2O5/TiO2"
+  },
+  {
+    "global_index": 210,
+    "first_row_number": 203,
+    "tag": "Oxidation of butan-2-one",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 2-丁酮氧化 (oxidation of butan-2-one) 反应，涉及 五氧化二钒 (V2O5) 催化体系（化学式/英文 V2O5） 的相关文献\", \"Oxidation & reforming\", \"Oxidation of butan-2-one\", \"V2O5\"]",
+    "save_tags": "[\"Oxidation of butan-2-one\"]",
+    "query": "Oxidation of butan-2-one"
+  },
+  {
+    "global_index": 211,
+    "first_row_number": 203,
+    "tag": "V2O5",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 2-丁酮氧化 (oxidation of butan-2-one) 反应，涉及 五氧化二钒 (V2O5) 催化体系（化学式/英文 V2O5） 的相关文献\", \"Oxidation & reforming\", \"Oxidation of butan-2-one\", \"V2O5\"]",
+    "save_tags": "[\"V2O5\"]",
+    "query": "V2O5"
+  },
+  {
+    "global_index": 212,
+    "first_row_number": 204,
+    "tag": "Ethane & ethene oxychlorination",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 5,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 FePO4 催化体系（化学式/英文 FePO4） 的相关文献\", \"Oxidation & reforming\", \"Ethane & ethene oxychlorination\", \"FePO4\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 EuOCl 催化体系（化学式/英文 EuOCl） 的相关文献\", \"EuOCl\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 LaOCl 催化体系（化学式/英文 LaOCl） 的相关文献\", \"LaOCl\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 CuCl2-KCl-LaCl3、氧化铝 (Al2O3) 催化体系（化学式/英文 CuCl2-KCl-LaCl3/Al2O3） 的相关文献\", \"CuCl2-KCl-LaCl3/Al2O3\"]",
+    "save_tags": "[\"Ethane & ethene oxychlorination\"]",
+    "query": "Ethane & ethene oxychlorination"
+  },
+  {
+    "global_index": 213,
+    "first_row_number": 204,
+    "tag": "FePO4",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 FePO4 催化体系（化学式/英文 FePO4） 的相关文献\", \"Oxidation & reforming\", \"Ethane & ethene oxychlorination\", \"FePO4\"]",
+    "save_tags": "[\"FePO4\"]",
+    "query": "FePO4"
+  },
+  {
+    "global_index": 214,
+    "first_row_number": 206,
+    "tag": "EuOCl",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 EuOCl 催化体系（化学式/英文 EuOCl） 的相关文献\", \"Oxidation & reforming\", \"Ethane & ethene oxychlorination\", \"EuOCl\"]",
+    "save_tags": "[\"EuOCl\"]",
+    "query": "EuOCl"
+  },
+  {
+    "global_index": 215,
+    "first_row_number": 207,
+    "tag": "LaOCl",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 LaOCl 催化体系（化学式/英文 LaOCl） 的相关文献\", \"Oxidation & reforming\", \"Ethane & ethene oxychlorination\", \"LaOCl\"]",
+    "save_tags": "[\"LaOCl\"]",
+    "query": "LaOCl"
+  },
+  {
+    "global_index": 216,
+    "first_row_number": 208,
+    "tag": "CuCl2-KCl-LaCl3/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 乙烷和乙烯氧氯化 (ethane & ethene oxychlorination) 反应，涉及 CuCl2-KCl-LaCl3、氧化铝 (Al2O3) 催化体系（化学式/英文 CuCl2-KCl-LaCl3/Al2O3） 的相关文献\", \"Oxidation & reforming\", \"Ethane & ethene oxychlorination\", \"CuCl2-KCl-LaCl3/Al2O3\"]",
+    "save_tags": "[\"CuCl2-KCl-LaCl3/Al2O3\"]",
+    "query": "CuCl2-KCl-LaCl3/Al2O3"
+  },
+  {
+    "global_index": 217,
+    "first_row_number": 209,
+    "tag": "HCl oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 5,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 二氧化钌 (RuO2)、二氧化锆 (ZrO2)、氧化铝 (Al2O3) 催化体系（化学式/英文 RuO2/ZrO2-Al2O3） 的相关文献\", \"Oxidation & reforming\", \"HCl oxidation\", \"RuO2/ZrO2-Al2O3\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 氧化铜 (CuO)、CuCl、CuCl2、二氧化钌 (RuO2) 催化体系（化学式/英文 CuO/CuCl/CuCl2/RuO2） 的相关文献\", \"CuO/CuCl/CuCl2/RuO2\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 Cr2O3 催化体系（化学式/英文 Cr2O3） 的相关文献\", \"Cr2O3\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"CeO2\", \"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 MnO2 催化体系（化学式/英文 MnO2） 的相关文献\", \"MnO2\"]",
+    "save_tags": "[\"HCl oxidation\"]",
+    "query": "HCl oxidation"
+  },
+  {
+    "global_index": 218,
+    "first_row_number": 209,
+    "tag": "RuO2/ZrO2-Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 二氧化钌 (RuO2)、二氧化锆 (ZrO2)、氧化铝 (Al2O3) 催化体系（化学式/英文 RuO2/ZrO2-Al2O3） 的相关文献\", \"Oxidation & reforming\", \"HCl oxidation\", \"RuO2/ZrO2-Al2O3\"]",
+    "save_tags": "[\"RuO2/ZrO2-Al2O3\"]",
+    "query": "RuO2/ZrO2-Al2O3"
+  },
+  {
+    "global_index": 219,
+    "first_row_number": 210,
+    "tag": "CuO/CuCl/CuCl2/RuO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 氧化铜 (CuO)、CuCl、CuCl2、二氧化钌 (RuO2) 催化体系（化学式/英文 CuO/CuCl/CuCl2/RuO2） 的相关文献\", \"Oxidation & reforming\", \"HCl oxidation\", \"CuO/CuCl/CuCl2/RuO2\"]",
+    "save_tags": "[\"CuO/CuCl/CuCl2/RuO2\"]",
+    "query": "CuO/CuCl/CuCl2/RuO2"
+  },
+  {
+    "global_index": 220,
+    "first_row_number": 211,
+    "tag": "Cr2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 Cr2O3 催化体系（化学式/英文 Cr2O3） 的相关文献\", \"Oxidation & reforming\", \"HCl oxidation\", \"Cr2O3\"]",
+    "save_tags": "[\"Cr2O3\"]",
+    "query": "Cr2O3"
+  },
+  {
+    "global_index": 221,
+    "first_row_number": 213,
+    "tag": "MnO2",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 氧化与重整 领域 (即 Oxidation & reforming) 研究 氯化氢氧化 (HCl oxidation) 反应，涉及 MnO2 催化体系（化学式/英文 MnO2） 的相关文献\", \"Oxidation & reforming\", \"HCl oxidation\", \"MnO2\"]",
+    "save_tags": "[\"MnO2\"]",
+    "query": "MnO2"
+  },
+  {
+    "global_index": 222,
+    "first_row_number": 214,
+    "tag": "Refining chemistry",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 11,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Dy2O3、C 催化体系（化学式/英文 Dy2O3/C） 的相关文献\", \"Refining chemistry\", \"Butanol synthesis\", \"Dy2O3/C\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Eu2O3、C 催化体系（化学式/英文 Eu2O3/C） 的相关文献\", \"Eu2O3/C\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Er2O3、C 催化体系（化学式/英文 Er2O3/C） 的相关文献\", \"Er2O3/C\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 甲醇制烯烃 (methanol-to-olefin) 反应，涉及 ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 ZSM-5） 的相关文献\", \"Methanol-to-olefin\", \"ZSM-5\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 乙烯氧氯化 (ethylene oxychlorination) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"Ethylene oxychlorination\", \"CeO2\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 过氧化氢生产 (H2O2 production) 反应，涉及 AuPd 催化体系（化学式/英文 AuPd） 的相关文献\", \"Production of H2O2\", \"AuPd\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 异构化 (isomerization) 反应，涉及 Sulfated zirconia 催化体系（化学式/英文 Sulfated zirconia） 的相关文献\", \"Isomerization\", \"Sulfated zirconia\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 二甲醚转化 (conversion of dimethyl ether) 反应，涉及 ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 ZSM-5） 的相关文献\", \"Conversion of dimethyl ether\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 线性与支链己烷转化 (linear and branched hexanes) 反应，涉及 FCC catalyst 催化体系（化学式/英文 FCC catalyst） 的相关文献\", \"Linear and branched hexanes\", \"FCC catalyst\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 线性与支链己烷转化 (linear and branched hexanes) 反应，涉及 Nanoporous gold 催化体系（化学式/英文 Nanoporous gold） 的相关文献\", \"Nanoporous gold\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 甲醇氧化 (methanol oxidation) 反应，涉及 Fe-Cr-Mo oxide 催化体系（化学式/英文 Fe-Cr-Mo oxide） 的相关文献\", \"Methanol oxidation\", \"Fe-Cr-Mo oxide\"]",
+    "save_tags": "[\"Refining chemistry\"]",
+    "query": "Refining chemistry"
+  },
+  {
+    "global_index": 223,
+    "first_row_number": 214,
+    "tag": "Butanol synthesis",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Dy2O3、C 催化体系（化学式/英文 Dy2O3/C） 的相关文献\", \"Refining chemistry\", \"Butanol synthesis\", \"Dy2O3/C\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Eu2O3、C 催化体系（化学式/英文 Eu2O3/C） 的相关文献\", \"Eu2O3/C\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Er2O3、C 催化体系（化学式/英文 Er2O3/C） 的相关文献\", \"Er2O3/C\"]",
+    "save_tags": "[\"Butanol synthesis\"]",
+    "query": "Butanol synthesis"
+  },
+  {
+    "global_index": 224,
+    "first_row_number": 214,
+    "tag": "Dy2O3/C",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Dy2O3、C 催化体系（化学式/英文 Dy2O3/C） 的相关文献\", \"Refining chemistry\", \"Butanol synthesis\", \"Dy2O3/C\"]",
+    "save_tags": "[\"Dy2O3/C\"]",
+    "query": "Dy2O3/C"
+  },
+  {
+    "global_index": 225,
+    "first_row_number": 215,
+    "tag": "Eu2O3/C",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Eu2O3、C 催化体系（化学式/英文 Eu2O3/C） 的相关文献\", \"Refining chemistry\", \"Butanol synthesis\", \"Eu2O3/C\"]",
+    "save_tags": "[\"Eu2O3/C\"]",
+    "query": "Eu2O3/C"
+  },
+  {
+    "global_index": 226,
+    "first_row_number": 216,
+    "tag": "Er2O3/C",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 丁醇合成 (butanol synthesis) 反应，涉及 Er2O3、C 催化体系（化学式/英文 Er2O3/C） 的相关文献\", \"Refining chemistry\", \"Butanol synthesis\", \"Er2O3/C\"]",
+    "save_tags": "[\"Er2O3/C\"]",
+    "query": "Er2O3/C"
+  },
+  {
+    "global_index": 227,
+    "first_row_number": 217,
+    "tag": "Methanol-to-olefin",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 甲醇制烯烃 (methanol-to-olefin) 反应，涉及 ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 ZSM-5） 的相关文献\", \"Refining chemistry\", \"Methanol-to-olefin\", \"ZSM-5\"]",
+    "save_tags": "[\"Methanol-to-olefin\"]",
+    "query": "Methanol-to-olefin"
+  },
+  {
+    "global_index": 228,
+    "first_row_number": 217,
+    "tag": "ZSM-5",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 甲醇制烯烃 (methanol-to-olefin) 反应，涉及 ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 ZSM-5） 的相关文献\", \"Refining chemistry\", \"Methanol-to-olefin\", \"ZSM-5\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 二甲醚转化 (conversion of dimethyl ether) 反应，涉及 ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 ZSM-5） 的相关文献\", \"Conversion of dimethyl ether\"]",
+    "save_tags": "[\"ZSM-5\"]",
+    "query": "ZSM-5"
+  },
+  {
+    "global_index": 229,
+    "first_row_number": 218,
+    "tag": "Ethylene oxychlorination",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 乙烯氧氯化 (ethylene oxychlorination) 反应，涉及 二氧化铈 (CeO2) 催化体系（化学式/英文 CeO2） 的相关文献\", \"Refining chemistry\", \"Ethylene oxychlorination\", \"CeO2\"]",
+    "save_tags": "[\"Ethylene oxychlorination\"]",
+    "query": "Ethylene oxychlorination"
+  },
+  {
+    "global_index": 230,
+    "first_row_number": 219,
+    "tag": "Production of H2O2",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 过氧化氢生产 (H2O2 production) 反应，涉及 AuPd 催化体系（化学式/英文 AuPd） 的相关文献\", \"Refining chemistry\", \"Production of H2O2\", \"AuPd\"]",
+    "save_tags": "[\"Production of H2O2\"]",
+    "query": "Production of H2O2"
+  },
+  {
+    "global_index": 231,
+    "first_row_number": 219,
+    "tag": "AuPd",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 过氧化氢生产 (H2O2 production) 反应，涉及 AuPd 催化体系（化学式/英文 AuPd） 的相关文献\", \"Refining chemistry\", \"Production of H2O2\", \"AuPd\"]",
+    "save_tags": "[\"AuPd\"]",
+    "query": "AuPd"
+  },
+  {
+    "global_index": 232,
+    "first_row_number": 220,
+    "tag": "Isomerization",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 异构化 (isomerization) 反应，涉及 Sulfated zirconia 催化体系（化学式/英文 Sulfated zirconia） 的相关文献\", \"Refining chemistry\", \"Isomerization\", \"Sulfated zirconia\"]",
+    "save_tags": "[\"Isomerization\"]",
+    "query": "Isomerization"
+  },
+  {
+    "global_index": 233,
+    "first_row_number": 221,
+    "tag": "Conversion of dimethyl ether",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 二甲醚转化 (conversion of dimethyl ether) 反应，涉及 ZSM-5 分子筛 (ZSM-5) 催化体系（化学式/英文 ZSM-5） 的相关文献\", \"Refining chemistry\", \"Conversion of dimethyl ether\", \"ZSM-5\"]",
+    "save_tags": "[\"Conversion of dimethyl ether\"]",
+    "query": "Conversion of dimethyl ether"
+  },
+  {
+    "global_index": 234,
+    "first_row_number": 222,
+    "tag": "Linear and branched hexanes",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 2,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 线性与支链己烷转化 (linear and branched hexanes) 反应，涉及 FCC catalyst 催化体系（化学式/英文 FCC catalyst） 的相关文献\", \"Refining chemistry\", \"Linear and branched hexanes\", \"FCC catalyst\", \"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 线性与支链己烷转化 (linear and branched hexanes) 反应，涉及 Nanoporous gold 催化体系（化学式/英文 Nanoporous gold） 的相关文献\", \"Nanoporous gold\"]",
+    "save_tags": "[\"Linear and branched hexanes\"]",
+    "query": "Linear and branched hexanes"
+  },
+  {
+    "global_index": 235,
+    "first_row_number": 222,
+    "tag": "FCC catalyst",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 线性与支链己烷转化 (linear and branched hexanes) 反应，涉及 FCC catalyst 催化体系（化学式/英文 FCC catalyst） 的相关文献\", \"Refining chemistry\", \"Linear and branched hexanes\", \"FCC catalyst\"]",
+    "save_tags": "[\"FCC catalyst\"]",
+    "query": "FCC catalyst"
+  },
+  {
+    "global_index": 236,
+    "first_row_number": 223,
+    "tag": "Nanoporous gold",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 线性与支链己烷转化 (linear and branched hexanes) 反应，涉及 Nanoporous gold 催化体系（化学式/英文 Nanoporous gold） 的相关文献\", \"Refining chemistry\", \"Linear and branched hexanes\", \"Nanoporous gold\"]",
+    "save_tags": "[\"Nanoporous gold\"]",
+    "query": "Nanoporous gold"
+  },
+  {
+    "global_index": 237,
+    "first_row_number": 224,
+    "tag": "Methanol oxidation",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 甲醇氧化 (methanol oxidation) 反应，涉及 Fe-Cr-Mo oxide 催化体系（化学式/英文 Fe-Cr-Mo oxide） 的相关文献\", \"Refining chemistry\", \"Methanol oxidation\", \"Fe-Cr-Mo oxide\"]",
+    "save_tags": "[\"Methanol oxidation\"]",
+    "query": "Methanol oxidation"
+  },
+  {
+    "global_index": 238,
+    "first_row_number": 224,
+    "tag": "Fe-Cr-Mo oxide",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 精炼化学 领域 (即 Refining chemistry) 研究 甲醇氧化 (methanol oxidation) 反应，涉及 Fe-Cr-Mo oxide 催化体系（化学式/英文 Fe-Cr-Mo oxide） 的相关文献\", \"Refining chemistry\", \"Methanol oxidation\", \"Fe-Cr-Mo oxide\"]",
+    "save_tags": "[\"Fe-Cr-Mo oxide\"]",
+    "query": "Fe-Cr-Mo oxide"
+  },
+  {
+    "global_index": 239,
+    "first_row_number": 225,
+    "tag": "Theory and model",
+    "source_levels": "[\"Level1\"]",
+    "occurrence_count": 3,
+    "query_contexts": "[\"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 烃的输运 (hydrocarbon transport) 反应，涉及 Zeolites 催化体系（化学式/英文 Zeolites） 的相关文献\", \"Theory and model\", \"Hydrocarbon transport\", \"Zeolites\", \"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 正丁烷制顺丁烯二酸酐 (n-butane to maleic anhydride) 反应，涉及 VPP 催化体系（化学式/英文 VPP） 的相关文献\", \"N-butane to maleic anhydride\", \"VPP\", \"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 甲烷反应 (CH4 reaction) 反应，涉及 Oxidised Pd、氧化铝 (Al2O3) 催化体系（化学式/英文 Oxidised Pd/Al2O3） 的相关文献\", \"CH4 reaction\", \"Oxidised Pd/Al2O3\"]",
+    "save_tags": "[\"Theory and model\"]",
+    "query": "Theory and model"
+  },
+  {
+    "global_index": 240,
+    "first_row_number": 225,
+    "tag": "Hydrocarbon transport",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 烃的输运 (hydrocarbon transport) 反应，涉及 Zeolites 催化体系（化学式/英文 Zeolites） 的相关文献\", \"Theory and model\", \"Hydrocarbon transport\", \"Zeolites\"]",
+    "save_tags": "[\"Hydrocarbon transport\"]",
+    "query": "Hydrocarbon transport"
+  },
+  {
+    "global_index": 241,
+    "first_row_number": 225,
+    "tag": "Zeolites",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 烃的输运 (hydrocarbon transport) 反应，涉及 Zeolites 催化体系（化学式/英文 Zeolites） 的相关文献\", \"Theory and model\", \"Hydrocarbon transport\", \"Zeolites\"]",
+    "save_tags": "[\"Zeolites\"]",
+    "query": "Zeolites"
+  },
+  {
+    "global_index": 242,
+    "first_row_number": 226,
+    "tag": "N-butane to maleic anhydride",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 正丁烷制顺丁烯二酸酐 (n-butane to maleic anhydride) 反应，涉及 VPP 催化体系（化学式/英文 VPP） 的相关文献\", \"Theory and model\", \"N-butane to maleic anhydride\", \"VPP\"]",
+    "save_tags": "[\"N-butane to maleic anhydride\"]",
+    "query": "N-butane to maleic anhydride"
+  },
+  {
+    "global_index": 243,
+    "first_row_number": 226,
+    "tag": "VPP",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 正丁烷制顺丁烯二酸酐 (n-butane to maleic anhydride) 反应，涉及 VPP 催化体系（化学式/英文 VPP） 的相关文献\", \"Theory and model\", \"N-butane to maleic anhydride\", \"VPP\"]",
+    "save_tags": "[\"VPP\"]",
+    "query": "VPP"
+  },
+  {
+    "global_index": 244,
+    "first_row_number": 227,
+    "tag": "CH4 reaction",
+    "source_levels": "[\"Level2\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 甲烷反应 (CH4 reaction) 反应，涉及 Oxidised Pd、氧化铝 (Al2O3) 催化体系（化学式/英文 Oxidised Pd/Al2O3） 的相关文献\", \"Theory and model\", \"CH4 reaction\", \"Oxidised Pd/Al2O3\"]",
+    "save_tags": "[\"CH4 reaction\"]",
+    "query": "CH4 reaction"
+  },
+  {
+    "global_index": 245,
+    "first_row_number": 227,
+    "tag": "Oxidised Pd/Al2O3",
+    "source_levels": "[\"Level3\"]",
+    "occurrence_count": 1,
+    "query_contexts": "[\"查找采用 TAP 方法在 理论与模型 领域 (即 Theory and model) 研究 甲烷反应 (CH4 reaction) 反应，涉及 Oxidised Pd、氧化铝 (Al2O3) 催化体系（化学式/英文 Oxidised Pd/Al2O3） 的相关文献\", \"Theory and model\", \"CH4 reaction\", \"Oxidised Pd/Al2O3\"]",
+    "save_tags": "[\"Oxidised Pd/Al2O3\"]",
+    "query": "Oxidised Pd/Al2O3"
+  }
+]

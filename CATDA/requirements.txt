@@ -1,0 +1,25 @@
+# Core agent/runtime dependencies (extract_main.py + launch_gradio.py)
+langchain
+langchain-core
+langchain-openai
+langchain-google-genai
+langgraph
+langgraph
+openai
+gradio
+neo4j
+pydantic
+json5
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+lmdb
+networkx
+tavily-python
+
+# You will need to install dependencies for preprocessing:
+bs4
+# And other dependencies for OCR according to the official guide (client side for python env:
+# https://paddleocr.ai/latest/en/version3.x/pipeline_usage/PaddleOCR-VL.html
+# However, it requires some dependencies that conflicts with torch cuda, so maybe you will consider to use a alternative environment for preprocessing.
