@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "benpdfmd-api"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "alembic>=1.13.0",
+    "fastapi>=0.115.0",
+    "itsdangerous>=2.2.0",
+    "jinja2>=3.1.4",
+    "pydantic-settings>=2.4.0",
+    "PyPDF2>=3.0.1",
+    "python-multipart>=0.0.9",
+    "sqlalchemy>=2.0.30",
+    "uvicorn[standard]>=0.30.0",
+]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.27.0", "pytest>=8.0.0"]
+engines = [
+    "magic-pdf>=1.3.12",
+    "marker-pdf>=1.10.2",
+    "pymupdf4llm>=0.3.4",
+]
+
+[project.scripts]
+benpdfmd_api = "benpdfmd_api.main:run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/benpdfmd_api"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/"]

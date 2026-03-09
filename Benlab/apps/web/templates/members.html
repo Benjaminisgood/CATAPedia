@@ -1,0 +1,262 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h3 class="mb-0">人物档案总览</h3>
+  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#followManageModal">
+    管理关注
+  </button>
+</div>
+<div class="position-relative mb-3">
+  <input type="text" class="form-control" id="membersFilterInput" placeholder="输入姓名 / 昵称 / 用户名 / 关系 / 初见地点即时筛选">
+</div>
+<div class="table-responsive">
+  <table class="table table-hover align-middle" id="membersTable">
+    <thead class="table-light">
+      <tr>
+        <th class="col-member-username">人物档案</th>
+        <th class="col-member-contact">{{ '联系方式 / 关系' if directory_private_mode else '联系方式' }}</th>
+        <th class="col-member-count text-center">{{ '物品关联数' if directory_private_mode else '负责物品数' }}</th>
+        <th class="col-member-count text-center">{{ '地点关联数' if directory_private_mode else '负责位置数' }}</th>
+        <th class="col-member-contact">{{ '生日 / 初见 / 关系链' if directory_private_mode else '补充信息' }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for card in member_cards %}
+      {% set mem = card.member %}
+      {% set overview = card.overview %}
+      {% set row_class = '' %}
+      {% if mem.id == current_user.id %}
+        {% set row_class = 'member-row-self' %}
+      {% elif card.is_following %}
+        {% set row_class = 'member-row-followed' %}
+      {% endif %}
+      <tr class="{{ row_class }}" data-search="{{ card.search_blob }}">
+        <td class="member-cell-username col-member-username">
+          <div class="d-flex flex-column gap-1">
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <a class="fw-semibold text-decoration-none" href="{{ url_for('profile', member_id=mem.id) }}">
+                {{ mem.name or mem.username }}
+              </a>
+              {% if mem.id == current_user.id %}
+              <span class="badge bg-primary-subtle text-primary-emphasis border">我</span>
+              {% elif card.is_following %}
+              <span class="badge bg-light text-dark border">关注中</span>
+              {% endif %}
+              {% if overview.relationship_label and directory_private_mode %}
+              <span class="badge bg-warning-subtle text-warning-emphasis border">{{ overview.relationship_label }}</span>
+              {% endif %}
+            </div>
+            <div class="small text-muted">
+              @{{ mem.username }}
+              {% if overview.nickname %}
+                <span class="ms-2">昵称：{{ overview.nickname }}</span>
+              {% endif %}
+              {% if overview.gender_label and directory_private_mode %}
+                <span class="ms-2">{{ overview.gender_label }}</span>
+              {% endif %}
+            </div>
+          </div>
+        </td>
+        <td class="member-cell-contact col-member-contact">
+          {% if mem.contact %}
+          <div>{{ mem.contact }}</div>
+          {% else %}
+          <div class="text-muted">-</div>
+          {% endif %}
+          {% if overview.relationship_label and directory_private_mode %}
+          <div class="small text-muted mt-1">关系：{{ overview.relationship_label }}</div>
+          {% endif %}
+        </td>
+        <td class="col-member-count text-center">{{ card.item_count }}</td>
+        <td class="col-member-count text-center">{{ card.location_count }}</td>
+        <td class="col-member-contact">
+          {% if directory_private_mode and overview.birthday_label %}
+          <div>{{ overview.birthday_label }}</div>
+          {% else %}
+          <div class="text-muted">-</div>
+          {% endif %}
+          {% if overview.first_met_summary and directory_private_mode %}
+          <div class="small text-muted mt-1">初见：{{ overview.first_met_summary }}</div>
+          {% endif %}
+          {% if directory_private_mode %}
+          <div class="small text-muted mt-1">关系链：{{ card.connection_count }}</div>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+      <tr id="membersEmptyRow" class="text-center text-muted {% if member_cards|length > 0 %}d-none{% endif %}">
+        <td colspan="5">暂无成员</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="modal fade" id="followManageModal" tabindex="-1" aria-labelledby="followManageModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content">
+      <form id="followManageForm">
+        <div class="modal-header">
+          <h5 class="modal-title" id="followManageModalLabel">管理关注成员</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭"></button>
+        </div>
+        <div class="modal-body">
+          <p class="small text-muted mb-2">勾选后保存即可置顶显示；取消勾选将移出关注列表。</p>
+          <div class="list-group follow-manage-list">
+            {% for mem in members if mem.id != current_user.id %}
+              <label class="list-group-item d-flex justify-content-between align-items-center">
+                <span>{{ mem.name or mem.username }}</span>
+                <input class="form-check-input ms-3 follow-manage-checkbox" type="checkbox"
+                       value="{{ mem.id }}"
+                       data-toggle-url="{{ url_for('toggle_follow', member_id=mem.id) }}"
+                       {% if mem.id in followed_ids %}checked{% endif %}>
+              </label>
+            {% endfor %}
+            {% if members|length <= 1 %}
+              <p class="text-muted mb-0">暂无其他成员可关注。</p>
+            {% endif %}
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+          <button type="submit" class="btn btn-primary">保存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    function toggleFollow(url) {
+      return fetch(url, {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'X-Requested-With': 'XMLHttpRequest' }
+      }).then(function (response) {
+        if (!response.ok) {
+          return response.json().catch(function () { return {}; }).then(function (data) {
+            if (data.error) {
+              alert(data.error);
+            }
+            throw new Error('Toggle failed');
+          });
+        }
+        return response.json();
+      });
+    }
+
+    var followModalEl = document.getElementById('followManageModal');
+    var followForm = document.getElementById('followManageForm');
+    if (followModalEl && followForm) {
+      var initialFollowed = new Set({{ followed_ids | list | tojson }});
+      followModalEl.addEventListener('show.bs.modal', function () {
+        followForm.querySelectorAll('.follow-manage-checkbox').forEach(function (cb) {
+          cb.checked = initialFollowed.has(Number(cb.value));
+          cb.disabled = false;
+        });
+        var submitBtn = followForm.querySelector('button[type="submit"]');
+        if (submitBtn) {
+          submitBtn.disabled = false;
+        }
+      });
+      followForm.addEventListener('submit', function (evt) {
+        evt.preventDefault();
+        var submitBtn = followForm.querySelector('button[type="submit"]');
+        if (submitBtn) {
+          submitBtn.disabled = true;
+        }
+        var checkboxes = Array.prototype.slice.call(followForm.querySelectorAll('.follow-manage-checkbox'));
+        var selected = new Set();
+        checkboxes.forEach(function (cb) {
+          if (cb.checked) {
+            selected.add(Number(cb.value));
+          }
+        });
+        var operations = [];
+        selected.forEach(function (id) {
+          if (!initialFollowed.has(id)) {
+            var cb = followForm.querySelector('.follow-manage-checkbox[value="' + id + '"]');
+            var url = cb ? cb.dataset.toggleUrl : null;
+            if (url) {
+              cb.disabled = true;
+              operations.push(toggleFollow(url));
+            }
+          }
+        });
+        initialFollowed.forEach(function (id) {
+          if (!selected.has(id)) {
+            var cb = followForm.querySelector('.follow-manage-checkbox[value="' + id + '"]');
+            var url = cb ? cb.dataset.toggleUrl : null;
+            if (url) {
+              cb.disabled = true;
+              operations.push(toggleFollow(url));
+            }
+          }
+        });
+        if (operations.length === 0) {
+          var modalInstance = bootstrap.Modal.getInstance(followModalEl);
+          if (modalInstance) {
+            modalInstance.hide();
+          }
+          if (submitBtn) {
+            submitBtn.disabled = false;
+          }
+          return;
+        }
+        Promise.all(operations).then(function () {
+          window.location.reload();
+        }).catch(function () {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+          }
+          checkboxes.forEach(function (cb) { cb.disabled = false; });
+        });
+      });
+    }
+  })();
+
+  (function () {
+    var filterInput = document.getElementById('membersFilterInput');
+    if (!filterInput) {
+      return;
+    }
+    var rows = Array.prototype.slice.call(document.querySelectorAll('#membersTable tbody tr[data-search]'));
+    var emptyRow = document.getElementById('membersEmptyRow');
+    filterInput.addEventListener('input', function () {
+      var keyword = (this.value || '').trim().toLowerCase();
+      var visible = 0;
+      rows.forEach(function (row) {
+        var haystack = row.getAttribute('data-search') || '';
+        var match = !keyword || haystack.indexOf(keyword) !== -1;
+        if (match) {
+          row.classList.remove('d-none');
+          visible += 1;
+        } else {
+          row.classList.add('d-none');
+        }
+      });
+      if (emptyRow) {
+        var cell = emptyRow.querySelector('td');
+        if (rows.length === 0) {
+          emptyRow.classList.remove('d-none');
+          if (cell) {
+            cell.textContent = '暂无成员';
+          }
+          return;
+        }
+        if (visible === 0) {
+          emptyRow.classList.remove('d-none');
+          if (cell) {
+            cell.textContent = '未找到匹配的成员';
+          }
+        } else {
+          emptyRow.classList.add('d-none');
+          if (cell) {
+            cell.textContent = '暂无成员';
+          }
+        }
+      }
+    });
+  })();
+</script>
+{% endblock %}

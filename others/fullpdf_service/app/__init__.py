@@ -1,1 +1,0 @@
-"""CATAPEDIA fullpdf service package."""

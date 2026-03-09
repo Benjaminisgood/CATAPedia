@@ -1,0 +1,142 @@
+version: 1
+purpose: new_project_standard_registry
+workspace_root: /Users/ben/Desktop/myapp/CATAPedia
+
+notes:
+  - This registry is used to keep CATAPedia project metadata and new-project onboarding consistency.
+  - It is not a per-task execution playbook for existing sub-projects.
+
+apps:
+  - id: benbot
+    name: Benbot
+    mission: unified portal and SSO hub
+    port: 80
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benbot
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benbot/AGENTS.md
+  - id: benoss
+    name: Benoss
+    mission: collaborative study and work support
+    port: 8000
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benoss
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benoss/AGENTS.md
+  - id: benusy
+    name: Benusy
+    mission: influencer operations and settlement support
+    port: 8100
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benusy
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benusy/AGENTS.md
+  - id: benome
+    name: Benome
+    mission: lodging rental and booking operations
+    port: 8200
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benome
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benome/AGENTS.md
+  - id: benlab
+    name: Benlab
+    mission: social and life management
+    port: 9000
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benlab
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benlab/AGENTS.md
+  - id: bensci
+    name: Bensci
+    mission: document metadata extraction and aggregation
+    port: 8300
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Bensci
+  - id: benfer
+    name: Benfer
+    mission: clipboard and file transfer utility
+    port: 8500
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benfer
+  - id: benben
+    name: Benben
+    mission: markdown editing and note authoring
+    port: 8600
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benben
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benben/AGENTS.md
+  - id: benfast
+    name: Benfast
+    mission: fastapi backend template with rbac and benbot sso integration
+    port: 8700
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benfast
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benfast/AGENTS.md
+  - id: benprefs
+    name: Benprefs
+    mission: preference archive and curation dashboard
+    port: 8800
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benprefs
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benprefs/AGENTS.md
+  - id: benhealth
+    name: Benhealth
+    mission: personal health dashboard and check-in workspace
+    port: 8900
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benhealth
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benhealth/AGENTS.md
+  - id: benfinance
+    name: Benfinance
+    mission: finance cockpit and decision logging workspace
+    port: 9100
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benfinance
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benfinance/AGENTS.md
+  - id: bencred
+    name: Bencred
+    mission: private credential and fixed-fact vault with manual review
+    port: 9600
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Bencred
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Bencred/AGENTS.md
+    sso_entry_path: /
+  - id: benlink
+    name: Benlink
+    mission: reviewed link inbox and knowledge curation workspace
+    port: 9700
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benlink
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benlink/AGENTS.md
+    sso_entry_path: /
+  - id: benself
+    name: Benself
+    mission: personal ai self-context hub with graphiti-backed memory sync
+    port: 9800
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benself
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benself/AGENTS.md
+  - id: benjournal
+    name: Benjournal
+    mission: daily voice journal capture and transcript archive
+    port: 9200
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benjournal
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benjournal/AGENTS.md
+  - id: benphoto
+    name: Benphoto
+    mission: personal photo desk with daily random OSS showcase and trash-bin recovery
+    port: 9300
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benphoto
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benphoto/AGENTS.md
+  - id: benreel
+    name: Benreel
+    mission: daily retro-video showcase with film-reel switching and trash-bin recovery
+    port: 9500
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benreel
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benreel/AGENTS.md
+  - id: benvinyl
+    name: Benvinyl
+    mission: daily vinyl-style audio showcase with trash-and-restore curation
+    port: 9400
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benvinyl
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benvinyl/AGENTS.md
+  - id: benpdfmd
+    name: Benpdfmd
+    mission: local pdf-to-markdown conversion hub with pluggable engines
+    port: 9950
+    workdir: /Users/ben/Desktop/myapp/CATAPedia/Benpdfmd
+    agent_instructions: /Users/ben/Desktop/myapp/CATAPedia/Benpdfmd/AGENTS.md
+
+new_app_onboarding_template:
+  required_fields:
+    - id
+    - name
+    - mission
+    - port
+    - workdir
+    - agent_instructions
+  recommended_fields:
+    - api_base_url
+    - sso_entry_path
+    - automation_assets

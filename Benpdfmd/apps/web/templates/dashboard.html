@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="experience-shell" style="--primary: {{ theme.primary }}; --secondary: {{ theme.secondary }}; --canvas: {{ theme.canvas }}; --ink: {{ theme.ink }};">
+  <div class="bg-glow glow-a"></div>
+  <div class="bg-glow glow-b"></div>
+
+  <header class="hero-board">
+    <div class="hero-copy">
+      <p class="eyebrow">Paper Conversion Studio</p>
+      <h1>PDF -> Markdown, 极速可追踪</h1>
+      <p class="hero-subtitle">上传即转，命中历史内容自动秒回，支持一键下载 MD。</p>
+      <div class="hero-chips">
+        <span>内容哈希去重</span>
+        <span>多引擎插拔</span>
+        <span>本地落盘</span>
+      </div>
+    </div>
+    <div class="hero-user">
+      <span class="user-name">{{ current_user.username }}</span>
+      <a class="logout-link" href="/logout">退出</a>
+    </div>
+  </header>
+
+  <section class="grid-zone">
+    <article class="panel upload-panel">
+      <div class="panel-title-row">
+        <h2>上传转换</h2>
+        <p>默认优先科研论文模型，未安装时自动切换可用引擎。</p>
+      </div>
+      <form id="convertForm" class="convert-form">
+        <label class="field-block file-field visually-hidden" for="pdfFile">PDF 文件</label>
+        <input type="file" id="pdfFile" name="file" accept="application/pdf" required />
+
+        <div id="dropZone" class="drop-zone" tabindex="0" role="button" aria-label="拖拽 PDF 到此上传">
+          <p class="drop-zone-title">拖拽 PDF 到这里</p>
+          <p class="drop-zone-subtitle">或点击下方按钮选择文件</p>
+          <button type="button" id="pickFileButton" class="ghost-btn">选择 PDF</button>
+          <p id="fileMeta" class="file-meta">尚未选择文件</p>
+        </div>
+
+        <div class="inline-fields">
+          <label class="field-block">
+            <span>转换引擎</span>
+            <select id="engineSelect" name="engine">
+              {% for converter in converters %}
+              <option value="{{ converter.name }}" {% if converter.name == default_converter %}selected{% endif %}>
+                {{ converter.label }}{% if converter.recommended_for_research %} (科研首选){% endif %}{% if not converter.is_available %} [未安装]{% endif %}
+              </option>
+              {% endfor %}
+            </select>
+          </label>
+          <label class="field-block">
+            <span>扩展参数 JSON</span>
+            <textarea id="optionsJson" name="options_json" rows="3">{}</textarea>
+          </label>
+        </div>
+
+        <div class="progress-shell">
+          <div class="upload-progress" id="uploadProgressTrack">
+            <div class="upload-progress-bar" id="uploadProgressBar"></div>
+          </div>
+          <p class="upload-progress-text" id="uploadProgressText">等待上传</p>
+        </div>
+
+        <button class="primary-btn" type="submit" id="submitButton">开始转换</button>
+      </form>
+
+      <div id="convertResult" class="result-box">等待上传...</div>
+      <div id="resultActions" class="result-actions"></div>
+    </article>
+
+    <article class="panel metrics-panel">
+      <h2>实时指标</h2>
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <span>总任务</span>
+          <strong id="metricTotal">0</strong>
+        </div>
+        <div class="metric-card">
+          <span>成功</span>
+          <strong id="metricSucceeded">0</strong>
+        </div>
+        <div class="metric-card">
+          <span>失败</span>
+          <strong id="metricFailed">0</strong>
+        </div>
+        <div class="metric-card">
+          <span>缓存命中</span>
+          <strong id="metricCacheHits">0</strong>
+        </div>
+      </div>
+
+      <div class="engine-grid">
+        {% for converter in converters %}
+        <article class="engine-card {% if converter.is_available %}ok{% else %}off{% endif %}">
+          <h3>{{ converter.label }}</h3>
+          <p>{{ converter.description }}</p>
+          <p class="meta">{% if converter.is_available %}可用{% else %}未安装{% endif %}</p>
+          {% if converter.install_hint %}
+          <code>{{ converter.install_hint }}</code>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </article>
+  </section>
+
+  <section class="panel jobs-panel">
+    <div class="panel-title-row">
+      <h2>转换历史</h2>
+      <button class="ghost-btn" type="button" id="refreshJobsButton">刷新列表</button>
+    </div>
+
+    <div class="jobs-toolbar">
+      <label class="field-block compact-field">
+        <span>搜索</span>
+        <input id="jobsSearchInput" type="text" placeholder="按文件名、任务号、错误信息搜索" />
+      </label>
+      <label class="field-block compact-field">
+        <span>状态</span>
+        <select id="jobsStatusFilter">
+          <option value="">全部状态</option>
+          <option value="succeeded">succeeded</option>
+          <option value="failed">failed</option>
+        </select>
+      </label>
+      <label class="field-block compact-field">
+        <span>引擎</span>
+        <select id="jobsEngineFilter">
+          <option value="">全部引擎</option>
+          {% for converter in converters %}
+          <option value="{{ converter.name }}">{{ converter.name }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <button class="ghost-btn" type="button" id="clearFiltersButton">清空筛选</button>
+    </div>
+
+    <p id="jobsFilterSummary" class="jobs-filter-summary">显示全部记录</p>
+
+    <div id="jobsList" class="jobs-list">
+      {% if jobs %}
+        {% for item in jobs %}
+        <article class="job-card {{ item.status }}">
+          <div class="job-top-row">
+            <div class="job-title-group">
+              <strong>#{{ item.id }}</strong>
+              <span class="chip">{{ item.engine_name }}</span>
+              <span class="chip {{ item.status }}">{{ item.status }}</span>
+            </div>
+            {% if item.stored_md_path and item.status == "succeeded" %}
+            <a class="download-btn" href="/api/conversions/{{ item.id }}/markdown">下载 MD</a>
+            {% endif %}
+          </div>
+          <p class="job-name">{{ item.original_filename }}</p>
+          {% if item.stored_md_path %}
+          <p class="path">{{ item.stored_md_path }}</p>
+          {% endif %}
+          {% if item.markdown_excerpt %}
+          <pre class="preview">{{ item.markdown_excerpt }}</pre>
+          {% endif %}
+          {% if item.error_detail %}
+          <p class="error-tip">{{ item.error_detail }}</p>
+          {% endif %}
+        </article>
+        {% endfor %}
+      {% else %}
+      <p class="empty">还没有转换记录。</p>
+      {% endif %}
+    </div>
+  </section>
+</div>
+{% endblock %}
